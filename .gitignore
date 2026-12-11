@@ -1,0 +1,20 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# macOS / app files
+.DS_Store
+.claude/
+
+# Raw downloads (re-create with download_winter.py, fetch_nclimgrid.py, neon_download.py)
+data/winter/
+data/noaa/
+data/DP1.*/
+data/sentinel2/run.log
+data/sentinel2/*_scl_only.csv
+
+# Never commit credentials (the NEON token lives in ~/.neon_token)
+.neon_token
+*.token
+.env

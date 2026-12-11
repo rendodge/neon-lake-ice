@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Under-ice conditions: Crampton & Little Rock Lakes (NEON)</title>
+<style>
+.viz-root{
+  color-scheme:light;
+  --page:#f9f9f9; --surface-1:#ffffff; --text-primary:#191919; --text-secondary:#666666;
+  --grid:#e7e7e7; --axis:#c2c2c2; --border:rgba(11,11,11,0.10);
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s7:#6a4ce2;
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])) .viz-root{
+    color-scheme:dark; --page:#0b0b0b; --surface-1:#191919; --text-primary:#efefef; --text-secondary:#9c9c9c;
+    --grid:#303030; --axis:#474747; --border:rgba(255,255,255,0.10);
+    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s7:#9887ef;
+  }
+}
+:root[data-theme="dark"] .viz-root{
+  color-scheme:dark; --page:#0b0b0b; --surface-1:#191919; --text-primary:#efefef; --text-secondary:#9c9c9c;
+  --grid:#303030; --axis:#474747; --border:rgba(255,255,255,0.10);
+  --s1:#338ced; --s2:#e76624; --s3:#00a888; --s7:#9887ef;
+}
+*{box-sizing:border-box}
+body{margin:0}
+.viz-root{background:var(--page);color:var(--text-primary);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;padding:24px 16px 48px}
+.wrap{max-width:1120px;margin:0 auto}
+h1{font-size:22px;font-weight:600;margin:0 0 4px}
+.sub{color:var(--text-secondary);font-size:13px;margin:0 0 16px;line-height:1.45}
+.filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 16px;position:sticky;top:0;background:var(--page);padding:8px 0;z-index:5}
+.filters span{font-size:13px;color:var(--text-secondary);margin-right:4px}
+.filters button{font:inherit;font-size:13px;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);border-radius:6px;padding:4px 10px;cursor:pointer;font-variant-numeric:tabular-nums}
+.filters button[aria-pressed="true"]{border-color:var(--text-primary);font-weight:600}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:16px;margin-bottom:16px}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:16px}
+.card h2{font-size:15px;font-weight:600;margin:0 0 2px}
+.card .note{font-size:12px;color:var(--text-secondary);margin:0 0 10px;line-height:1.4}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--text-secondary);margin:0 0 6px}
+.legend i{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.legend i.dot{width:9px;height:9px;border-radius:50%}
+.legend i.ramp{width:120px;height:9px;border-radius:2px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:inherit;font-size:11px;fill:var(--text-secondary);font-variant-numeric:tabular-nums}
+svg .title{fill:var(--text-primary);font-size:12px;font-weight:600}
+.empty{fill:var(--text-secondary);font-size:12px}
+#tip{position:fixed;pointer-events:none;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.45;box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;z-index:20;max-width:260px}
+#tip b{font-weight:600}
+details{margin-top:8px;font-size:12px}
+details summary{cursor:pointer;color:var(--text-secondary)}
+table{border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
+td,th{padding:3px 10px;border-bottom:1px solid var(--grid);text-align:right}
+th{color:var(--text-secondary);font-weight:500}
+td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
+.steps{display:flex;gap:8px;align-items:stretch;margin:4px 0 12px;flex-wrap:wrap}
+.step{flex:1 1 200px;border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.4;color:var(--text-secondary)}
+.step b{display:block;color:var(--text-primary);font-weight:600;margin-bottom:2px}
+.arrow{align-self:center;color:var(--text-secondary);font-size:18px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.trio{grid-template-columns:1fr}}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:560px){.pair{grid-template-columns:1fr}}
+footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="viz-root"><div class="wrap">
+  <h1>Under-ice conditions at Crampton Lake (CRAM) and Little Rock Lake (LIRO)</h1>
+  <p class="sub">NEON winter data (Dec–Mar), Vilas County, WI. A winter is labelled by its January year (Dec 2023 – Mar 2024 = winter 2024). Only sensor values that passed NEON's final quality flag are shown.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Ice thickness at each winter field visit</h2>
+      <p class="note">Total ice (NEON doesn't split black and white ice). Each dot is one visit, usually in Jan, Feb or Mar.</p>
+      <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+      <div id="ice"></div>
+    </div>
+    <div class="card">
+      <h2>Snow depth on the ice at each winter field visit</h2>
+      <p class="note">LIRO Jan 2024 (recorded as 6.50 m) is left out as a likely entry error.</p>
+      <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+      <div id="snow"></div>
+      <details><summary>Table: ice and snow by visit</summary><div id="iceTable"></div></details>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Ice timing vs air temperature at UNDE, one dot per lake per winter</h2>
+    <p class="note">Ice dates come from Sentinel-2 and air temperature from the UNDERC tower (about 26 m, above the canopy). Each panel pairs an ice measure with the months that drive it: ice duration with the November–April mean, ice-on with the November mean, and ice-off with the March–April mean. Lines are least-squares fits per lake, and r, p and the slope are shown in each panel. There are only 9–10 winters: ice-off includes 2016–17, which has no Sentinel-2 ice-on date, so it is missing from the other two panels. Treat the fits as indicative. Hover a dot for details.</p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+    <div class="trio"><div id="sc_dur"></div><div id="sc_on"></div><div id="sc_off"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Ice duration and ice-off vs snow on land, one dot per lake per winter</h2>
+    <p class="note">Ice duration comes from Sentinel-2. Snow depth is the mean daily depth on land, December–March, at each lake's NOAA station: Land O Lakes 11.7 W for Crampton and Minocqua for Little Rock. The two stations differ, so compare slopes within a lake, not dot positions between lakes. Snowy winters were also colder (snow vs air temperature r ≈ −0.6 to −0.7), so part of these relationships is temperature. Each partial r holds the matching air temperature constant: November–April for duration, March–April for ice-off. The ice-off panel uses mean March–April snow depth and includes 2016–17. Melt-out is the first day from 1 March with zero snow on 3 reported days in a row. Ice-off and melt-out both respond to spring warmth, so this is a predictor, not evidence of cause. The dashed line marks the same day for both.</p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+    <div class="trio"><div id="sc_snow"></div><div id="sc_snowoff"></div><div id="sc_melt"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>White ice vs black ice by winter (modelled)</h2>
+    <p class="note" id="whiteNote"></p>
+    <div class="legend"><span><i style="background:#0f4a96;height:9px;width:12px"></i>Black ice</span><span><i style="background:#519ced;height:9px;width:12px"></i>White ice from snow load (flooding)</span><span><i style="background:#b6d5f8;height:9px;width:12px"></i>White ice from rain and meltwater (refrozen slush)</span><span><i class="dot" style="background:var(--text-primary)"></i>NEON measured total (thickest visit that winter)</span></div>
+    <div class="pair"><div id="whCRAM"></div><div id="whLIRO"></div></div>
+    <h2 style="margin-top:16px">White-ice share vs freeze–thaw days, one dot per lake per winter</h2>
+    <p class="note">Freeze–thaw days are days at UNDE whose minimum was below 0 °C and whose maximum was above, counted from each lake's Sentinel-2 ice-on date to the day of thickest modelled ice (the day the white share refers to). Left: the count of those days. Right: the share of days with data, which removes the effect of season length. Longer seasons have more freeze–thaw days and more snow, which inflates the left panel. The white share is modelled, and the model itself uses air temperature, so this tests the model's behaviour, not independent measurements.</p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+    <div class="pair"><div id="sc_wft"></div><div id="sc_wfts"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Ice thickness vs cold and snow, one dot per NEON field visit</h2>
+    <p class="note" id="thickNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i style="background:var(--axis)"></i>Stefan's law fit</span></div>
+    <div class="pair"><div id="th_fdd"></div><div id="th_snow"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Days when air temperature crossed 0 °C at UNDE, per winter</h2>
+    <p class="note">A day counts when its minimum was below 0 °C and its maximum above 0 °C (Dec–Mar, measured above the canopy at the UNDERC tower, about 26 m). Swings around freezing are linked to white-ice formation (Weyhenmeyer et al. 2022). The bars show the share of days with data, since some winters have gaps. Hover a bar for the counts.</p>
+    <div id="ftDays"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Ice cover period from Sentinel-2, per winter</h2>
+    <p class="note">The bar runs from ice-on to ice-off. Each end is the midpoint between the last clear Sentinel-2 image before the change and the first one after it. The thin whiskers show ± half that gap, so wide whiskers mean cloudy weeks. A scene counts as ice when the lake's green and near-infrared reflectance are above a seasonal threshold. That catches bare ice, which Sentinel-2's built-in classifier mislabels as water. Very new, clear black ice can still be missed for a few days. Winter 2023–24: both lakes opened around 13 March and refroze in the 17–28 March cold snap before the final ice-off. Hover for dates.</p>
+    <div class="legend"><span><i style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+    <div id="s2gantt"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>How much have winters warmed here? Raw station vs NOAA's corrected (homogenized) record</h2>
+    <p class="note" id="warmNote"></p>
+    <div class="steps">
+      <div class="step"><b>1 · Collect</b><span>Daily max/min temperatures from every weather station in and around the county: cooperative volunteers, airports and others.</span></div>
+      <div class="arrow">→</div>
+      <div class="step"><b>2 · Find and fix jumps</b><span>Each station is compared with its neighbours. A sudden, lasting shift at one station only, from a move, new instrument or new reading time, is a station problem, not climate, and is removed.</span></div>
+      <div class="arrow">→</div>
+      <div class="step"><b>3 · Grid and average</b><span>The corrected data is put on a ~5 km grid and averaged over the county, giving one Dec–Mar temperature per winter since 1895 (NOAA nClimDiv).</span></div>
+    </div>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>NOAA Vilas County, homogenized</span><span><i style="background:var(--s1)"></i>Trend since 1951</span><span><i style="background:var(--s1);opacity:.45"></i>Trend since 1896</span><span><i class="dot" style="background:var(--text-secondary)"></i>NOAA Minocqua station, raw</span><span><i style="background:var(--text-secondary)"></i>Minocqua raw trend since 1951</span></div>
+    <div id="warmTS"></div>
+    <div class="pair" style="margin-top:8px"><div id="warmDiff"></div><div id="warmBars"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Freeze–thaw days per winter: NOAA homogenized (Vilas County, since 1951) vs raw Minocqua station (since 1904)</h2>
+    <p class="note" id="ftLongNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Vilas County, NOAA homogenized (nClimGrid-Daily)</span><span><i style="background:var(--s1)"></i>Its 11-winter mean</span><span><i style="background:var(--s1);opacity:.6;height:2px"></i>Its trend since 1951 (dashed)</span><span><i class="dot" style="background:var(--text-secondary)"></i>Minocqua station, raw</span><span><i style="background:var(--axis)"></i>Raw trend (dashed gray)</span><span><i class="dot" style="background:var(--s7)"></i>NEON UNDE tower</span></div>
+    <div id="ftLong"></div>
+  </div>
+
+  <div class="filters" role="group" aria-label="Winter"><span>Winter shown below:</span><div id="winterBtns" style="display:contents"></div></div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Lake surface brightness in each clear Sentinel-2 image (Oct–May)</h2>
+    <p class="note">Median green reflectance over the lake (log scale). Filled dots were classified as ice, hollow dots as open water. Open water is darker than 0.01–0.10, depending on the season; bare black ice is about 0.03 and snow or white ice 0.2–1. The stepped line is the threshold for calling a scene ice (0.02 Oct–Jan, 0.05 Feb–Mar, 0.10 Apr–May). Dashed lines mark the estimated ice-on and ice-off dates. Sentinel-2 agreed with all 24 NEON ice-visit measurements that had a clear image within 3 days.</p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+    <div id="s2frac"></div>
+    <h2 style="margin-top:14px">Sentinel-1 radar backscatter over the lake (VV, dB)</h2>
+    <p class="note">This is an independent check that sees through cloud, but it isn't used to set the dates. Ice usually reads brighter than about −18 dB (dashed gray line), but new smooth black ice is as dark as calm water, and wind-roughened water can read bright. Radar agreed with Sentinel-2 in about 80% of paired dates. There are no Sentinel-1 images of these lakes in winters 2023–2024 and only 2 in 2025, because Sentinel-1B failed in 2021.</p>
+    <div id="s1vv"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Air temperature at UNDE (daily mean, with daily min–max range)</h2>
+    <p class="note">UNDERC tower, top level (about 26 m, above the canopy), about 6 km northwest of Crampton and 29 km northeast of Little Rock.</p>
+    <div id="airLine"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Snow depth on land near each lake (NOAA), with snow on the ice from NEON field visits</h2>
+    <p class="note">Lines: daily snow depth on the ground from NOAA GHCN-Daily stations. Crampton uses LAND O LAKES 11.7 W (CoCoRaHS volunteer, about 2 km away); Little Rock uses MINOCQUA (NOAA COOP, about 13 km away). Dots: snow measured on the lake ice at NEON field visits. Wind usually leaves less snow on ice than on land. One-day spikes (likely typos) were removed.</p>
+    <div class="legend"><span><i style="background:var(--s1)"></i>Crampton: land station</span><span><i style="background:var(--s2)"></i>Little Rock: land station</span><span><i class="dot" style="background:var(--s1)"></i><i class="dot" style="background:var(--s2);margin-left:-2px"></i>Snow on ice (NEON visit)</span></div>
+    <div id="snowLine"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Under-ice water temperature by depth (moored temperature chain, daily mean)</h2>
+    <p class="note">Temperature chain records start with winter 2022. Water at about 4 °C is at its maximum density and sinks to the bottom, so the bottom stays near 4 °C while water just under the ice is colder.</p>
+    <div class="legend"><span>0 °C <i class="ramp" id="rampKey"></i> 6 °C</span></div>
+    <div class="pair"><div id="hmCRAM"></div><div id="hmLIRO"></div></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Dissolved oxygen profiles at winter field visits</h2>
+      <p class="note">Oxygen (mg/L) against depth. Darker lines are later visits in the winter. Bottom water that drops toward 0 is going anoxic under the ice.</p>
+      <div id="doLegend" class="legend"></div>
+      <div class="pair"><div id="doCRAM"></div><div id="doLIRO"></div></div>
+    </div>
+    <div class="card">
+      <h2>Under-water light (PAR) at the littoral sensors, daily mean</h2>
+      <p class="note">µmol m⁻² s⁻¹, averaged over 24 h including night. NEON replaced the sensors in winter 2024 (older units 130/140, low-profile units 170/180), so don't compare levels across that change.</p>
+      <div class="legend"><span><i style="background:var(--s3)"></i>Littoral sensor 1</span><span><i style="background:var(--s7)"></i>Littoral sensor 2</span></div>
+      <div id="parCRAM"></div><div id="parLIRO"></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>CO₂ in headspace equilibrated with lake water (all winters)</h2>
+      <p class="note">ppmv in the headspace gas, not converted to dissolved concentration. Mean of replicate samples per visit.</p>
+      <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+      <div id="co2"></div>
+    </div>
+    <div class="card">
+      <h2>CH₄ in headspace equilibrated with lake water (all winters)</h2>
+      <p class="note">ppmv in the headspace gas. Surface samples. Methane builds up under ice and is released at ice-off.</p>
+      <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+      <div id="ch4"></div>
+    </div>
+  </div>
+
+  <footer>Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
+</div></div>
+<div id="tip" role="tooltip"></div>
+<script>
+const DATA = /*__DATA__*/null;
+const NS = "http://www.w3.org/2000/svg";
+const SITES = ["CRAM", "LIRO"];
+const SITE_NAME = {CRAM: "Crampton (CRAM)", LIRO: "Little Rock (LIRO)"};
+const SITE_VAR = {CRAM: "var(--s1)", LIRO: "var(--s2)"};
+const SENSOR_VAR = {"130.1": "var(--s3)", "170.1": "var(--s3)", "140.1": "var(--s7)", "180.1": "var(--s7)"};
+const SENSOR_NAME = {"130.1": "Littoral 1 (130)", "140.1": "Littoral 2 (140)", "170.1": "Littoral 1 low-profile (170)", "180.1": "Littoral 2 low-profile (180)"};
+const BLUE = ["#cce3fd","#b6d5f8","#9dc8f7","#84b9f3","#6aabf1","#519ced","#338ced","#257de0","#2370cd","#1b64be","#1757ac","#0f4a96","#0e3d7e"];
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+const el = (tag, attrs = {}, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+const lin = (d0, d1, r0, r1) => v => r0 + (v - d0) / (d1 - d0 || 1) * (r1 - r0);
+function niceTicks(lo, hi, n = 5) {
+  const span = hi - lo || 1, step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => span / s <= n) || 10 * mag;
+  const out = []; for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(+v.toFixed(6)); return out;
+}
+const fmt = (v, d = 2) => v == null ? "–" : (+v).toLocaleString(undefined, {maximumFractionDigits: d});
+const tip = document.getElementById("tip");
+function showTip(ev, html) { tip.innerHTML = html; tip.style.display = "block"; const x = ev.clientX + 14, y = ev.clientY + 14; tip.style.left = Math.min(x, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = Math.min(y, innerHeight - tip.offsetHeight - 8) + "px"; }
+const hideTip = () => tip.style.display = "none";
+const dateLabel = s => { const [y, m, d] = s.split("-"); return `${+d} ${MONTHS[+m - 1]} ${y}`; };
+const winterDay = (w, i) => { const t = new Date(Date.UTC(w - 1, 11, 1 + i)); return `${t.getUTCDate()} ${MONTHS[t.getUTCMonth()]} ${t.getUTCFullYear()}`; };
+function winterTicks(w) { const out = []; for (const [y, m] of [[w - 1, 11], [w, 0], [w, 1], [w, 2], [w, 3]]) out.push([Math.round((Date.UTC(y, m, 1) - Date.UTC(w - 1, 11, 1)) / 864e5), MONTHS[m]]); return out; }
+
+function frame(host, W, H, m) { host.innerHTML = ""; const svg = el("svg", {viewBox: `0 0 ${W} ${H}`, role: "img"}, host); return {svg, x0: m.l, x1: W - m.r, y0: m.t, y1: H - m.b}; }
+function yAxis(f, ticks, y, label, fmtT = v => fmt(v)) {
+  for (const t of ticks) { el("line", {x1: f.x0, x2: f.x1, y1: y(t), y2: y(t), stroke: "var(--grid)", "stroke-width": 1}, f.svg); el("text", {x: f.x0 - 6, y: y(t) + 4, "text-anchor": "end"}, f.svg).textContent = fmtT(t); }
+  if (label) el("text", {x: f.x0 - 6, y: f.y0 - 8, "text-anchor": "end"}, f.svg).textContent = label;
+}
+function xTicks(f, ticks, x, baseY) { for (const [v, lab] of ticks) { el("line", {x1: x(v), x2: x(v), y1: baseY, y2: baseY + 4, stroke: "var(--axis)"}, f.svg); el("text", {x: x(v), y: baseY + 16, "text-anchor": "middle"}, f.svg).textContent = lab; } }
+
+
+// ---------- 0. UNDE air temperature ----------
+function ftColumns() {
+  const by = {}; for (const r of DATA.air) { const o = by[r[0]] ||= {n: 0, ft: 0, thaw: 0, sum: 0}; o.n++; o.sum += r[2]; if (r[4] > 0) o.thaw++; if (r[4] > 0 && r[3] < 0) o.ft++; }
+  const ws = Object.keys(by).map(Number).sort();
+  const f = frame(document.getElementById("ftDays"), 1040, 200, {l: 44, r: 10, t: 22, b: 26});
+  const y = lin(0, 50, f.y1, f.y0);
+  yAxis(f, [0, 10, 20, 30, 40, 50], y, "% of days", v => v + "%");
+  el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+  const band = (f.x1 - f.x0) / ws.length, bw = Math.min(24, band * 0.6);
+  ws.forEach((w, k) => {
+    const o = by[w], pct = 100 * o.ft / o.n, cx = f.x0 + band * (k + 0.5), top = y(pct), h = f.y1 - top, rr = Math.min(4, h);
+    el("path", {d: `M${cx - bw / 2},${f.y1}V${top + rr}Q${cx - bw / 2},${top} ${cx - bw / 2 + rr},${top}H${cx + bw / 2 - rr}Q${cx + bw / 2},${top} ${cx + bw / 2},${top + rr}V${f.y1}Z`, fill: "var(--s1)"}, f.svg);
+    el("text", {x: cx, y: top - 5, "text-anchor": "middle"}, f.svg).textContent = Math.round(pct) + "%";
+    el("text", {x: cx, y: f.y1 + 16, "text-anchor": "middle"}, f.svg).textContent = w;
+    const hit = el("rect", {x: cx - band / 2, y: f.y0, width: band, height: f.y1 - f.y0, fill: "transparent"}, f.svg);
+    hit.addEventListener("mousemove", ev => showTip(ev, `<b>Winter ${w}</b><br>Freeze–thaw days: <b>${o.ft}</b> of ${o.n} days with data (${Math.round(pct)}%)<br>Days with max above 0 °C: ${o.thaw}<br>Mean daily temperature: ${fmt(o.sum / o.n, 1)} °C` + (o.n < 100 ? "<br><i>Partial winter: data gaps</i>" : "")));
+    hit.addEventListener("mouseleave", hideTip);
+  });
+}
+
+function airLine(w) {
+  const rows = DATA.air.filter(r => r[0] === w).sort((a, b) => a[1] - b[1]);
+  const f = frame(document.getElementById("airLine"), 1040, 220, {l: 44, r: 10, t: 22, b: 26});
+  if (!rows.length) { el("text", {x: (f.x0 + f.x1) / 2, y: (f.y0 + f.y1) / 2, "text-anchor": "middle", class: "empty"}, f.svg).textContent = "No air temperature data this winter"; return; }
+  const x = lin(0, 122, f.x0, f.x1), y = lin(-35, 20, f.y1, f.y0);
+  yAxis(f, [-30, -20, -10, 0, 10, 20], y, "°C", v => v);
+  el("line", {x1: f.x0, x2: f.x1, y1: y(0), y2: y(0), stroke: "var(--axis)", "stroke-width": 1}, f.svg);
+  xTicks(f, winterTicks(w), x, f.y1);
+  // split into runs of consecutive days so gaps stay gaps
+  const runs = []; let cur = [];
+  for (const r of rows) { if (cur.length && r[1] - cur[cur.length - 1][1] !== 1) { runs.push(cur); cur = []; } cur.push(r); }
+  if (cur.length) runs.push(cur);
+  for (const run of runs) {
+    const top = run.map(r => `${x(r[1])},${y(r[4])}`), bot = run.slice().reverse().map(r => `${x(r[1])},${y(r[3])}`);
+    el("path", {d: "M" + top.join("L") + "L" + bot.join("L") + "Z", fill: "var(--s1)", "fill-opacity": 0.12}, f.svg);
+    el("path", {d: "M" + run.map(r => `${x(r[1])},${y(r[2])}`).join("L"), fill: "none", stroke: "var(--s1)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round"}, f.svg);
+  }
+  const cross = el("line", {y1: f.y0, y2: f.y1, stroke: "var(--axis)", visibility: "hidden"}, f.svg);
+  const hit = el("rect", {x: f.x0, y: f.y0, width: f.x1 - f.x0, height: f.y1 - f.y0, fill: "transparent"}, f.svg);
+  hit.addEventListener("mousemove", ev => {
+    const bb = f.svg.getBoundingClientRect(), i = Math.round(((ev.clientX - bb.left) / bb.width * 1040 - f.x0) / (f.x1 - f.x0) * 122);
+    const r = rows.find(q => q[1] === i);
+    cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("visibility", "visible");
+    showTip(ev, `<b>UNDE</b> · ${winterDay(w, i)}<br>` + (r ? `Mean <b>${fmt(r[2], 1)} °C</b><br>Min ${fmt(r[3], 1)} · Max ${fmt(r[4], 1)} °C` + (r[3] < 0 && r[4] > 0 ? "<br>Freeze–thaw day" : "") : "no data"));
+  });
+  hit.addEventListener("mouseleave", () => { hideTip(); cross.setAttribute("visibility", "hidden"); });
+}
+
+function snowLine(w) {
+  const rows = DATA.snow.filter(r => r[1] === w);
+  const f = frame(document.getElementById("snowLine"), 1040, 220, {l: 44, r: 10, t: 22, b: 26});
+  if (!rows.length) { el("text", {x: (f.x0 + f.x1) / 2, y: (f.y0 + f.y1) / 2, "text-anchor": "middle", class: "empty"}, f.svg).textContent = "No NOAA snow data this winter"; return; }
+  const visits = DATA.ice.filter(r => r[1] === w && r[4] != null).map(r => [r[0], Math.round((Date.parse(r[2]) - Date.UTC(w - 1, 11, 1)) / 864e5), r[4] * 100, r[2]]);
+  const ymax = Math.max(20, ...rows.map(r => r[3]), ...visits.map(v => v[2])) * 1.08;
+  const x = lin(0, 122, f.x0, f.x1), y = lin(0, ymax, f.y1, f.y0);
+  yAxis(f, niceTicks(0, ymax, 4), y, "cm", v => fmt(v, 0));
+  el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+  xTicks(f, winterTicks(w), x, f.y1);
+  for (const site of SITES) {
+    const pts = rows.filter(r => r[0] === site).sort((a, b) => a[2] - b[2]);
+    let d = "", prev = null;
+    for (const p of pts) { d += `${prev != null && p[2] - prev === 1 ? "L" : "M"}${x(p[2])},${y(p[3])}`; prev = p[2]; }
+    el("path", {d, fill: "none", stroke: SITE_VAR[site], "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round"}, f.svg);
+  }
+  for (const v of visits) {
+    el("circle", {cx: x(v[1]), cy: y(v[2]), r: 5, fill: SITE_VAR[v[0]], stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
+  }
+  const cross = el("line", {y1: f.y0, y2: f.y1, stroke: "var(--axis)", visibility: "hidden"}, f.svg);
+  const hit = el("rect", {x: f.x0, y: f.y0, width: f.x1 - f.x0, height: f.y1 - f.y0, fill: "transparent"}, f.svg);
+  hit.addEventListener("mousemove", ev => {
+    const bb = f.svg.getBoundingClientRect(), i = Math.round(((ev.clientX - bb.left) / bb.width * 1040 - f.x0) / (f.x1 - f.x0) * 122);
+    cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("visibility", "visible");
+    const lines = SITES.map(s => { const r = rows.find(q => q[0] === s && q[2] === i); return `${s === "CRAM" ? "Land O Lakes 11.7 W" : "Minocqua"} (${s}): <b>${r ? fmt(r[3], 1) + " cm" : "–"}</b>`; });
+    const vis = visits.filter(v => Math.abs(v[1] - i) <= 1).map(v => `NEON ${v[0]} snow on ice: <b>${fmt(v[2], 0)} cm</b>`);
+    showTip(ev, `<b>${winterDay(w, i)}</b><br>` + lines.concat(vis).join("<br>"));
+  });
+  hit.addEventListener("mouseleave", () => { hideTip(); cross.setAttribute("visibility", "hidden"); });
+}
+
+// ---------- Sentinel-2 ice ----------
+const SEASON_DAYS = 243; // Oct 1 -> May 31
+const seasonIdx = (w, s) => Math.round((Date.parse(s) - Date.UTC(w - 1, 9, 1)) / 864e5);
+function seasonTicks(w) { const out = []; for (const [y, m] of [[w - 1, 9], [w - 1, 10], [w - 1, 11], [w, 0], [w, 1], [w, 2], [w, 3], [w, 4]]) out.push([Math.round((Date.UTC(y, m, 1) - Date.UTC(w - 1, 9, 1)) / 864e5), MONTHS[m]]); return out; }
+
+function s2Gantt() {
+  const host = document.getElementById("s2gantt");
+  const rows = DATA.s2dates;
+  if (!rows.length) { host.textContent = "No Sentinel-2 results yet: run s2_ice.py."; return; }
+  const ws = [...new Set(rows.map(r => r[1]))].sort();
+  const rowH = 24, f = frame(host, 1040, 30 + ws.length * rowH + 26, {l: 60, r: 10, t: 22, b: 26});
+  const x = lin(0, SEASON_DAYS, f.x0, f.x1);
+  for (const [v, lab] of seasonTicks(2001)) { el("line", {x1: x(v), x2: x(v), y1: f.y0, y2: f.y1, stroke: "var(--grid)"}, f.svg); el("text", {x: x(v) + 3, y: f.y1 + 16}, f.svg).textContent = lab; }
+  ws.forEach((w, k) => {
+    const yc = f.y0 + k * rowH + rowH / 2;
+    el("text", {x: f.x0 - 8, y: yc + 4, "text-anchor": "end"}, f.svg).textContent = `${w - 1}–${String(w).slice(2)}`;
+    for (const site of SITES) {
+      const r = rows.find(q => q[0] === site && q[1] === w); if (!r) continue;
+      const y = yc + (site === "CRAM" ? -5 : 5);
+      const on = r[2] ? seasonIdx(w, r[2]) : null, off = r[4] ? seasonIdx(w, r[4]) : null;
+      const color = SITE_VAR[site];
+      if (on != null && off != null) el("rect", {x: x(on), y: y - 3.5, width: Math.max(2, x(off) - x(on)), height: 7, rx: 3, fill: color}, f.svg);
+      for (const [d, pm] of [[on, r[3]], [off, r[5]]]) if (d != null) { el("line", {x1: x(d - pm), x2: x(d + pm), y1: y, y2: y, stroke: color, "stroke-width": 1.5}, f.svg); el("line", {x1: x(d - pm), x2: x(d - pm), y1: y - 3, y2: y + 3, stroke: color, "stroke-width": 1.5}, f.svg); el("line", {x1: x(d + pm), x2: x(d + pm), y1: y - 3, y2: y + 3, stroke: color, "stroke-width": 1.5}, f.svg); }
+      if (on == null && off != null) el("circle", {cx: x(off), cy: y, r: 4, fill: color, stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
+      if (off == null && on != null) el("circle", {cx: x(on), cy: y, r: 4, fill: color, stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
+      const hit = el("rect", {x: f.x0, y: y - 5, width: f.x1 - f.x0, height: 10, fill: "transparent"}, f.svg);
+      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b> · winter ${w}<br>Ice-on: <b>${r[2] ? dateLabel(r[2]) + " ± " + fmt(r[3], 0) + " d" : "not determined"}</b><br>Ice-off: <b>${r[4] ? dateLabel(r[4]) + " ± " + fmt(r[5], 0) + " d" : "not determined"}</b>` + (r[6] != null ? `<br>Duration: ${r[6]} days` : "") + `<br>${r[7]} clear images Oct–May` + (r[8] ? `<br>Open mid-season on: ${r[8].split(";").map(dateLabel).join(", ")} (then refroze)` : "")));
+      hit.addEventListener("mouseleave", hideTip);
+    }
+  });
+}
+
+function s2Frac(w) {
+  const host = document.getElementById("s2frac");
+  const rows = DATA.s2scenes.filter(r => { const t = Date.parse(r[1]); return t >= Date.UTC(w - 1, 9, 1) && t < Date.UTC(w, 5, 1); });
+  const f = frame(host, 1040, 210, {l: 44, r: 10, t: 22, b: 26});
+  if (!rows.length) { el("text", {x: (f.x0 + f.x1) / 2, y: (f.y0 + f.y1) / 2, "text-anchor": "middle", class: "empty"}, f.svg).textContent = "No Sentinel-2 images this winter"; return; }
+  const L = v => Math.log10(Math.max(v, 0.003));
+  const x = lin(0, SEASON_DAYS, f.x0, f.x1), yl = lin(L(0.003), L(1.5), f.y1, f.y0), y = v => yl(L(v));
+  yAxis(f, [0.003, 0.01, 0.03, 0.1, 0.3, 1], y, "green refl.", v => v);
+  xTicks(f, seasonTicks(w), x, f.y1);
+  // threshold step line
+  const thr = m => [9, 10, 11, 0].includes(m) ? 0.02 : (m === 1 || m === 2) ? 0.05 : 0.10;
+  let dth = "";
+  for (let i = 0; i <= SEASON_DAYS; i++) { const m = new Date(Date.UTC(w - 1, 9, 1 + i)).getUTCMonth(); dth += `${i ? "L" : "M"}${x(i)},${y(thr(m))}`; }
+  el("path", {d: dth, fill: "none", stroke: "var(--axis)", "stroke-width": 1.5}, f.svg);
+  for (const site of SITES) {
+    const d = DATA.s2dates.find(q => q[0] === site && q[1] === w);
+    if (d) for (const k of [2, 4]) if (d[k]) el("line", {x1: x(seasonIdx(w, d[k])), x2: x(seasonIdx(w, d[k])), y1: f.y0, y2: f.y1, stroke: SITE_VAR[site], "stroke-width": 1.5, "stroke-dasharray": "4 3"}, f.svg);
+    const pts = rows.filter(r => r[0] === site).sort((a, b) => a[1] < b[1] ? -1 : 1);
+    el("path", {d: pts.map((p, j) => `${j ? "L" : "M"}${x(seasonIdx(w, p[1]))},${y(p[3])}`).join(""), fill: "none", stroke: SITE_VAR[site], "stroke-width": 1, "stroke-opacity": 0.45}, f.svg);
+    for (const p of pts) {
+      const cx = x(seasonIdx(w, p[1])) + (site === "CRAM" ? -1.5 : 1.5), cy = y(p[3]);
+      el("circle", {cx, cy, r: 4, fill: p[2] ? SITE_VAR[site] : "var(--surface-1)", stroke: SITE_VAR[site], "stroke-width": 2}, f.svg);
+      const hit = el("circle", {cx, cy, r: 8, fill: "transparent"}, f.svg);
+      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b> · ${dateLabel(p[1])}<br>Green reflectance ${fmt(p[3], 3)}<br>Classified: <b>${p[2] ? "ice" : "open water"}</b>`));
+      hit.addEventListener("mouseleave", hideTip);
+    }
+  }
+}
+
+function s1Chart(w) {
+  const host = document.getElementById("s1vv");
+  const rows = DATA.s1.filter(r => { const t = Date.parse(r[1]); return t >= Date.UTC(w - 1, 9, 1) && t < Date.UTC(w, 5, 1); });
+  const f = frame(host, 1040, 180, {l: 44, r: 10, t: 22, b: 26});
+  if (!rows.length) { el("text", {x: (f.x0 + f.x1) / 2, y: (f.y0 + f.y1) / 2, "text-anchor": "middle", class: "empty"}, f.svg).textContent = "No Sentinel-1 images this winter"; return; }
+  const x = lin(0, SEASON_DAYS, f.x0, f.x1), y = lin(-26, -6, f.y1, f.y0);
+  yAxis(f, [-25, -20, -15, -10], y, "VV dB", v => v);
+  xTicks(f, seasonTicks(w), x, f.y1);
+  el("line", {x1: f.x0, x2: f.x1, y1: y(-18), y2: y(-18), stroke: "var(--axis)", "stroke-width": 1.5, "stroke-dasharray": "4 3"}, f.svg);
+  for (const site of SITES) {
+    const d = DATA.s2dates.find(q => q[0] === site && q[1] === w);
+    if (d) for (const k of [2, 4]) if (d[k]) el("line", {x1: x(seasonIdx(w, d[k])), x2: x(seasonIdx(w, d[k])), y1: f.y0, y2: f.y1, stroke: SITE_VAR[site], "stroke-width": 1.5, "stroke-dasharray": "4 3"}, f.svg);
+    const pts = rows.filter(r => r[0] === site).sort((a, b) => a[1] < b[1] ? -1 : 1);
+    el("path", {d: pts.map((p, j) => `${j ? "L" : "M"}${x(seasonIdx(w, p[1]))},${y(p[2])}`).join(""), fill: "none", stroke: SITE_VAR[site], "stroke-width": 2, "stroke-linejoin": "round"}, f.svg);
+    for (const p of pts) {
+      const cx = x(seasonIdx(w, p[1])), cy = y(Math.max(-26, Math.min(-6, p[2])));
+      el("circle", {cx, cy, r: 4, fill: SITE_VAR[site], stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
+      const hit = el("circle", {cx, cy, r: 8, fill: "transparent"}, f.svg);
+      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b> · ${dateLabel(p[1])}<br>VV <b>${fmt(p[2], 1)} dB</b> · VH ${fmt(p[3], 1)} dB`));
+      hit.addEventListener("mouseleave", hideTip);
+    }
+  }
+}
+
+// ---------- ice timing vs air temperature ----------
+function iceVsTemp(key, hostId, title, xlab, ylab, getX, getY, yFmt, yTip, unit = "°C", W = 340, opt = {}) {
+  const pts = [];
+  for (const d of DATA.s2dates) { const a = DATA.airSeason.find(q => q[0] === d[1]); if (!a) continue; const xv = getX(a, d), yv = getY(d); if (xv != null && yv != null) pts.push({site: d[0], w: d[1], x: xv, y: yv, d}); }
+  const f = frame(document.getElementById(hostId), W, 290, {l: 46, r: 10, t: 62, b: 34});
+  el("text", {x: f.x0 - 40, y: 12, class: "title"}, f.svg).textContent = title;
+  if (pts.length < 3) return;
+  const xs = pts.map(p => p.x), ys = pts.map(p => p.y);
+  const xlo = Math.floor(Math.min(...xs) - 0.5), xhi = Math.ceil(Math.max(...xs) + 0.5), ylo = Math.min(...ys), yhi = Math.max(...ys), pad = (yhi - ylo) * 0.12 || 5;
+  const x = lin(xlo, xhi, f.x0, f.x1), y = lin(ylo - pad, yhi + pad, f.y1, f.y0);
+  yAxis(f, niceTicks(ylo - pad, yhi + pad, 4), y, ylab, yFmt);
+  el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+  xTicks(f, niceTicks(xlo, xhi, opt.xTicks || 5).map(v => [v, opt.xFmt ? opt.xFmt(v) : String(v)]), x, f.y1);
+  if (opt.oneToOne) {   // dashed 1:1 line (y = x) over the shared range
+    const lo = Math.max(xlo, ylo - pad), hi = Math.min(xhi, yhi + pad);
+    if (hi > lo) { el("line", {x1: x(lo), x2: x(hi), y1: y(lo), y2: y(hi), stroke: "var(--axis)", "stroke-width": 1.5, "stroke-dasharray": "4 3"}, f.svg); const lm = lo + (hi - lo) * 0.55; el("text", {x: x(lm) + 6, y: y(lm) + 4, "text-anchor": "start"}, f.svg).textContent = "same day"; }
+  }
+  el("text", {x: f.x1, y: f.y1 + 30, "text-anchor": "end"}, f.svg).textContent = xlab;
+  const stats = [];
+  SITES.forEach((site, k) => {
+    const q = pts.filter(p => p.site === site); if (q.length < 3) return;
+    const fit = DATA.iceFits[`${key}|${site}`]; if (!fit) return;   // computed with scipy in build_dashboard.py
+    const qx0 = Math.min(...q.map(p => p.x)), qx1 = Math.max(...q.map(p => p.x));   // fit only over this lake's data
+    el("line", {x1: x(qx0), x2: x(qx1), y1: y(fit.a0 + fit.b * qx0), y2: y(fit.a0 + fit.b * qx1), stroke: SITE_VAR[site], "stroke-width": 2, "stroke-opacity": 0.8}, f.svg);
+    stats.push([site, fit]);
+  });
+  stats.forEach(([site, fit], k) => { el("text", {x: f.x0 - 40, y: 25 + k * 12}, f.svg).textContent = `${site}: r = ${fit.r.toFixed(2)}, ${fit.p < 0.001 ? "p < 0.001" : "p = " + fit.p.toFixed(3)}, ` + (opt.statFmt ? opt.statFmt(fit) : `${fit.b > 0 ? "+" : ""}${fit.b.toFixed(1)} d/${unit}`) + (fit.partial_r != null ? `, partial r = ${fit.partial_r.toFixed(2)}` : ""); });
+  for (const p of pts) {
+    const cx = x(p.x), cy = y(p.y);
+    el("circle", {cx, cy, r: 4.5, fill: SITE_VAR[p.site], stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
+    if (p.w === 2024 && p.site === "CRAM") el("text", {x: cx + 7, y: cy - 6}, f.svg).textContent = "2023–24";
+    const hit = el("circle", {cx, cy, r: 9, fill: "transparent"}, f.svg);
+    hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[p.site]}</b> · winter ${p.w - 1}–${String(p.w).slice(2)}<br>${xlab}: <b>${opt.xTip ? opt.xTip(p) : fmt(p.x, 1) + " " + unit}</b><br>${yTip(p)}`));
+    hit.addEventListener("mouseleave", hideTip);
+  }
+}
+const doyLabel = (w, i, base) => { const t = new Date(base + i * 864e5); return `${t.getUTCDate()} ${MONTHS[t.getUTCMonth()]}`; };
+function iceTempCharts() {
+  iceVsTemp("dur", "sc_dur", "Ice duration", "Nov–Apr mean air temp (°C)", "days", a => a[1], d => d[6], v => fmt(v, 0), p => `Ice duration: <b>${p.y} days</b>`);
+  // ice-on as days after 1 Oct; ice-off as days after 1 Jan
+  iceVsTemp("on", "sc_on", "Ice-on date", "November mean air temp (°C)", "", a => a[3], d => d[2] ? (Date.parse(d[2]) - Date.UTC(d[1] - 1, 9, 1)) / 864e5 : null,
+    v => doyLabel(0, v, Date.UTC(2001, 9, 1)), p => `Ice-on: <b>${dateLabel(p.d[2])}</b> ± ${fmt(p.d[3], 0)} d`);
+  iceVsTemp("off", "sc_off", "Ice-off date", "March–April mean air temp (°C)", "", a => a[5], d => d[4] ? (Date.parse(d[4]) - Date.UTC(d[1], 0, 1)) / 864e5 : null,
+    v => doyLabel(0, v, Date.UTC(2001, 0, 1)), p => `Ice-off: <b>${dateLabel(p.d[4])}</b> ± ${fmt(p.d[5], 0)} d`);
+  iceVsTemp("snowdur", "sc_snow", "Ice duration vs snow depth", "Dec–Mar mean snow depth on land (cm)", "days",
+    (a, d) => { const r = DATA.snowSeason.find(q => q[0] === d[0] && q[1] === d[1]); return r ? r[2] : null; },
+    d => d[6], v => fmt(v, 0), p => `Ice duration: <b>${p.y} days</b>`, "cm", 340);
+  iceVsTemp("snowoff", "sc_snowoff", "Ice-off date vs March–April snow depth", "March–April mean snow depth on land (cm)", "",
+    (a, d) => { const r = DATA.snowSeason.find(q => q[0] === d[0] && q[1] === d[1]); return r ? r[5] : null; },
+    d => d[4] ? (Date.parse(d[4]) - Date.UTC(d[1], 0, 1)) / 864e5 : null,
+    v => doyLabel(0, v, Date.UTC(2001, 0, 1)), p => `Ice-off: <b>${dateLabel(p.d[4])}</b> ± ${fmt(p.d[5], 0)} d`, "cm", 340);
+  iceVsTemp("meltoff", "sc_melt", "Ice-off vs snow melt-out on land", "Snow melt-out date", "",
+    (a, d) => { const r = DATA.snowSeason.find(q => q[0] === d[0] && q[1] === d[1]); return r && r[6] ? (Date.parse(r[6]) - Date.UTC(d[1], 0, 1)) / 864e5 : null; },
+    d => d[4] ? (Date.parse(d[4]) - Date.UTC(d[1], 0, 1)) / 864e5 : null,
+    v => doyLabel(0, v, Date.UTC(2001, 0, 1)),
+    p => `Ice-off: <b>${dateLabel(p.d[4])}</b> ± ${fmt(p.d[5], 0)} d<br>Ice-off ${Math.round(p.y - p.x)} days after melt-out`, "", 340,
+    {xFmt: v => doyLabel(0, v, Date.UTC(2001, 0, 1)), xTicks: 4, oneToOne: true,
+     xTip: p => doyLabel(0, p.x, Date.UTC(2001, 0, 1)) + " " + p.w,
+     statFmt: fit => `median lag ${Math.round(fit.lag)} d`});
+}
+
+// ---------- ice thickness vs cold and snow ----------
+function thickCharts() {
+  const M = DATA.thickModel, rows = DATA.thick;
+  document.getElementById("thickNote").innerHTML = `Ice thickness is total ice (black plus white) measured at NEON winter visits. Cold is the freezing degree-days at UNDE from the Sentinel-2 ice-on date to the visit (the sum of daily mean temperature below 0 °C). Left: thicker ice with more cold, following Stefan's law (thickness = ${M.k.toFixed(2)} × √FDD cm). Right: thickness above (+) or below (−) that fit, against mean snow depth on land since ice-on. Snow is usually expected to insulate ice and make it thinner, but here snowier periods had <b>thicker</b> ice: about <b>${M.snow_coef.toFixed(2)} cm more ice per cm of snow</b> (95% CI ${M.ci[0].toFixed(2)}–${M.ci[1].toFixed(2)}, bootstrap over ${M.n_winters} lake-winters, ${M.n} visits). A likely reason is white ice: heavy snow pushes the ice down, slush forms, and it freezes onto the top. Visits in the same winter aren't independent, and snow comes from the land stations, not the ice.`;
+  const panel = (hostId, title, xlab, ylab, xi, yi, fitKey, curve) => {
+    const f = frame(document.getElementById(hostId), 520, 312, {l: 46, r: 10, t: 62, b: 34});
+    el("text", {x: f.x0 - 40, y: 12, class: "title"}, f.svg).textContent = title;
+    const xs = rows.map(r => r[xi]), ys = rows.map(r => r[yi]);
+    const xlo = 0, xhi = Math.max(...xs) * 1.05, ylo = Math.min(0, ...ys) - 3, yhi = Math.max(...ys) + 3;
+    const x = lin(xlo, xhi, f.x0, f.x1), y = lin(ylo, yhi, f.y1, f.y0);
+    yAxis(f, niceTicks(ylo, yhi, 5), y, ylab, v => fmt(v, 0));
+    el("line", {x1: f.x0, x2: f.x1, y1: y(Math.max(0, ylo)), y2: y(Math.max(0, ylo)), stroke: "var(--axis)"}, f.svg);
+    xTicks(f, niceTicks(xlo, xhi, 5).map(v => [v, fmt(v, 0)]), x, f.y1);
+    el("text", {x: f.x1, y: f.y1 + 30, "text-anchor": "end"}, f.svg).textContent = xlab;
+    if (curve) { let d = ""; for (let i = 0; i <= 60; i++) { const xv = xlo + (xhi - xlo) * i / 60; d += `${i ? "L" : "M"}${x(xv)},${y(curve(xv))}`; } el("path", {d, fill: "none", stroke: "var(--axis)", "stroke-width": 2}, f.svg); }
+    SITES.forEach((site, k) => {
+      const fit = fitKey && DATA.iceFits[`${fitKey}|${site}`];
+      if (!fit) return;
+      const q = rows.filter(r => r[0] === site), q0 = Math.min(...q.map(r => r[xi])), q1 = Math.max(...q.map(r => r[xi]));
+      el("line", {x1: x(q0), x2: x(q1), y1: y(fit.a0 + fit.b * q0), y2: y(fit.a0 + fit.b * q1), stroke: SITE_VAR[site], "stroke-width": 2, "stroke-opacity": 0.8}, f.svg);
+      el("text", {x: f.x0 - 40, y: 25 + k * 12}, f.svg).textContent = `${site}: r = ${fit.r.toFixed(2)}, ${fit.p < 0.001 ? "p < 0.001" : "p = " + fit.p.toFixed(3)}, ${fit.b > 0 ? "+" : ""}${fit.b.toFixed(2)} cm ice per cm snow (n = ${fit.n} visits)`;
+    });
+    for (const r of rows) {
+      const cx = x(r[xi]), cy = y(r[yi]);
+      el("circle", {cx, cy, r: 4.5, fill: SITE_VAR[r[0]], stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
+      const hit = el("circle", {cx, cy, r: 9, fill: "transparent"}, f.svg);
+      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[r[0]]}</b> · ${dateLabel(r[2])}<br>Ice <b>${fmt(r[3], 0)} cm</b> · snow on ice ${r[4] == null ? "–" : fmt(r[4], 0) + " cm"}<br>Freezing degree-days since ice-on: ${fmt(r[6], 0)} °C·d<br>Mean land snow since ice-on: ${fmt(r[5], 1)} cm<br>Ice vs Stefan fit: ${r[7] > 0 ? "+" : ""}${fmt(r[7], 1)} cm`));
+      hit.addEventListener("mouseleave", hideTip);
+    }
+  };
+  panel("th_fdd", "Ice thickness vs cold since ice-on", "freezing degree-days since ice-on (°C·d)", "ice (cm)", 6, 3, null, v => M.k * Math.sqrt(Math.max(0, v)));
+  panel("th_snow", "Ice above/below Stefan fit vs snow", "mean snow depth on land since ice-on (cm)", "cm vs fit", 5, 7, "thick", null);
+}
+
+// ---------- modelled white vs black ice ----------
+function whiteCharts() {
+  const C = DATA.whiteCal; if (!C || !DATA.white.length) return;
+  document.getElementById("whiteNote").innerHTML = `NEON measures only total ice, so the black/white split comes from a simple daily ice model (<code>ice_model.py</code>), driven by UNDE air temperature and the NOAA stations' snow depth and precipitation. <b>Black ice</b> grows from below with cold, slowed by snow insulation. <b>White ice from snow load:</b> heavy snow pushes the ice below water level, so water floods the snow and it freezes. <b>White ice from rain and meltwater:</b> rain (precipitation on days above 0 °C) and snowmelt soak the snow, or pool on bare ice, where part drains through cracks; when it turns cold again that water refreezes as slush ice or a superimposed layer. Snow on the ice is taken as ${C.snow_ratio.CRAM.toFixed(2)}× (Crampton) and ${C.snow_ratio.LIRO.toFixed(2)}× (Little Rock) the land snow depth. The model runs from each Sentinel-2 ice-on date and was calibrated against the 41 NEON thickness measurements: RMSE ${C.rmse.toFixed(1)} cm, bias ${C.bias > 0 ? "+" : ""}${C.bias.toFixed(1)} cm, r = ${C.r.toFixed(2)}. Columns show the split on the day of the season's thickest modelled ice; the % above each column is the white share, and the whisker shows its range across the ${C.n_ensemble} parameter sets that fit NEON about equally well. Refreeze rate and drainage are uncertain, and NEON doesn't measure the black/white split, so treat the white share as an estimate.`;
+  for (const site of SITES) {
+    const rows = DATA.white.filter(r => r[0] === site).sort((a, b) => a[1] - b[1]);
+    const f = frame(document.getElementById("wh" + site), 520, 270, {l: 44, r: 10, t: 30, b: 26});
+    el("text", {x: f.x0 - 38, y: 12, class: "title"}, f.svg).textContent = SITE_NAME[site];
+    const ymax = Math.max(...rows.map(r => Math.max(r[3] + r[4], r[8] || 0))) * 1.15;
+    const y = lin(0, ymax, f.y1, f.y0);
+    yAxis(f, niceTicks(0, ymax, 4), y, "ice (cm)", v => fmt(v, 0));
+    const band = (f.x1 - f.x0) / rows.length, bw = Math.min(24, band * 0.6);
+    el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+    rows.forEach((r, k) => {
+      const cx = f.x0 + band * (k + 0.5), xb = cx - bw / 2, tot = r[3] + r[4];
+      const yb = y(r[3]), yt = y(tot);
+      el("rect", {x: xb, y: yb, width: bw, height: Math.max(0, f.y1 - yb), fill: "#0f4a96"}, f.svg);
+      // white segments: flooding (middle), slush (top); 2px surface gaps; rounded top on the uppermost
+      const segs = [[r[9], "#519ced"], [r[10], "#b6d5f8"]].filter(sg => sg[0] > 0.05);
+      let base = r[3];
+      segs.forEach(([v, col], j) => {
+        const bot = y(base) - 2, top = y(base + v), h = Math.max(0, bot - top), last = j === segs.length - 1, rr = last ? Math.min(4, h) : 0;
+        if (h > 0) el("path", {d: `M${xb},${bot}V${top + rr}Q${xb},${top} ${xb + rr},${top}H${xb + bw - rr}Q${xb + bw},${top} ${xb + bw},${top + rr}V${bot}Z`, fill: col}, f.svg);
+        base += v;
+      });
+      // uncertainty of white share, drawn as a whisker on the white/black boundary converted to cm
+      const lo = r[6] * tot, hi = r[7] * tot;
+      if (hi - lo > 0.3) { const wx = xb + bw + 4; el("line", {x1: wx, x2: wx, y1: y(tot - hi), y2: y(tot - lo), stroke: "var(--text-secondary)", "stroke-width": 1.5}, f.svg); }
+      el("text", {x: cx, y: yt - 5, "text-anchor": "middle"}, f.svg).textContent = Math.round(r[5] * 100) + "%";
+      el("text", {x: cx, y: f.y1 + 16, "text-anchor": "middle"}, f.svg).textContent = `’${String(r[1]).slice(2)}`;
+      if (r[8] != null) el("circle", {cx: cx - bw / 2 - 5, cy: y(r[8]), r: 4, fill: "var(--text-primary)", stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
+      const hit = el("rect", {x: cx - band / 2, y: f.y0, width: band, height: f.y1 - f.y0, fill: "transparent"}, f.svg);
+      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b> · winter ${r[1] - 1}–${String(r[1]).slice(2)}<br>Thickest modelled ice: ${dateLabel(r[2])}<br>Black ${fmt(r[3], 1)} cm + white <b>${fmt(r[4], 1)} cm</b> = ${fmt(tot, 1)} cm<br>White from snow load ${fmt(r[9], 1)} cm · from rain/meltwater ${fmt(r[10], 1)} cm<br>Rain on the ice this season: ${fmt(r[11], 0)} mm<br>White share <b>${Math.round(r[5] * 100)}%</b> (range ${Math.round(r[6] * 100)}–${Math.round(r[7] * 100)}%)` + (r[8] != null ? `<br>NEON thickest measured: ${fmt(r[8], 0)} cm` : "<br>No NEON thickness measurement this winter")));
+      hit.addEventListener("mouseleave", hideTip);
+    });
+  }
+}
+
+function whiteFtCharts() {
+  if (!DATA.white.length) return;
+  const ftOf = d => DATA.ftSeason.find(q => q[0] === d[0] && q[1] === d[1]);
+  const wOf = d => DATA.white.find(q => q[0] === d[0] && q[1] === d[1]);
+  const tip = p => { const w = wOf(p.d), f = ftOf(p.d); return `White share <b>${Math.round(w[5] * 100)}%</b> (range ${Math.round(w[6] * 100)}–${Math.round(w[7] * 100)}%)<br>Freeze–thaw days: ${f[2]} of ${f[3]} days with data (${Math.round(f[4] * 100)}%)<br>White from snow load ${fmt(w[9], 1)} cm · from rain/meltwater ${fmt(w[10], 1)} cm`; };
+  iceVsTemp("wft", "sc_wft", "White share vs freeze–thaw days", "freeze–thaw days, ice-on → peak", "white %",
+    (a, d) => { const f = ftOf(d); return f ? f[2] : null; }, d => { const w = wOf(d); return w ? w[5] * 100 : null; },
+    v => fmt(v, 0) + "%", tip, "", 520, {statFmt: fit => `${fit.b > 0 ? "+" : ""}${fit.b.toFixed(1)} pts per day`, xTip: p => `${p.x} days`});
+  iceVsTemp("wfts", "sc_wfts", "White share vs share of freeze–thaw days", "share of days that were freeze–thaw (%)", "white %",
+    (a, d) => { const f = ftOf(d); return f && f[4] != null ? f[4] * 100 : null; }, d => { const w = wOf(d); return w ? w[5] * 100 : null; },
+    v => fmt(v, 0) + "%", tip, "", 520, {statFmt: fit => `${fit.b > 0 ? "+" : ""}${fit.b.toFixed(1)} pts per % of days`, xTip: p => `${fmt(p.x, 0)}% of days`});
+}
+
+// ---------- long-term freeze-thaw days ----------
+function ftLongChart() {
+  const rows = DATA.ftLong, S = DATA.ftLongStats, H = DATA.ftHomog, HS = DATA.ftHomogStats; if (!rows.length) return;
+  const pv = p => p < 0.001 ? "p < 0.001" : "p = " + p.toFixed(2);
+  document.getElementById("ftLongNote").innerHTML = `Days in December–March when the minimum was below 0 °C and the maximum above, scaled to a 121-day season. ` +
+    (HS ? `<b>NOAA's homogenized daily data (blue) show a clear increase:</b> ${HS.slope >= 0 ? "+" : ""}${(HS.slope * 10).toFixed(1)} days per decade since ${HS.start} (95% CI ${(HS.lo * 10).toFixed(1)} to ${(HS.hi * 10).toFixed(1)}, ${pv(HS.p)}). Decade averages went from about ${Math.round(HS.first_dec[1])} days in the ${HS.first_dec[0]}s to about ${Math.round(HS.last_dec[1])} in the ${HS.last_dec[0]}s. This is the Vilas County average of nClimGrid-Daily ("scaled", meaning each month is adjusted to match the homogenized monthly record), so the count refers to the county-average daily maximum and minimum, not a single point. Neighbouring Oneida, Iron and Gogebic counties show +2.0 to +2.3 days per decade (all p < 0.001). ` : "") +
+    `<b>The raw Minocqua record (gray) shows no trend</b> (${S.slope >= 0 ? "+" : ""}${(S.slope * 10).toFixed(1)} days per decade since 1904, ${pv(S.p)}), because the same 1970s–80s artificial cooling shown above hides the increase: relative to the homogenized data it drifts by about −1.6 days per decade. The purple dots are NEON's UNDE tower, a consistent automated record since 2016.`;
+  const allW = rows.map(r => r[0]).concat(H.map(r => r[0]));
+  const w0 = Math.min(...allW), w1 = Math.max(...allW);
+  const f = frame(document.getElementById("ftLong"), 1040, 250, {l: 44, r: 10, t: 22, b: 26});
+  const x = lin(w0 - 1, w1 + 1, f.x0, f.x1), y = lin(0, 70, f.y1, f.y0);
+  yAxis(f, [0, 10, 20, 30, 40, 50, 60, 70], y, "days", v => v);
+  el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+  const ticks = []; for (let yr = 1910; yr <= 2026; yr += 10) ticks.push([yr, String(yr)]); xTicks(f, ticks, x, f.y1);
+  // raw Minocqua: faint background
+  for (const r of rows) el("circle", {cx: x(r[0]), cy: y(r[3]), r: 3, fill: "var(--text-secondary)", "fill-opacity": 0.45}, f.svg);
+  const rw0 = Math.min(...rows.map(r => r[0])), rw1 = Math.max(...rows.map(r => r[0]));
+  el("line", {x1: x(rw0), x2: x(rw1), y1: y(S.intercept + S.slope * rw0), y2: y(S.intercept + S.slope * rw1), stroke: "var(--axis)", "stroke-width": 2, "stroke-dasharray": "6 4"}, f.svg);
+  // homogenized Vilas: foreground
+  if (HS) {
+    for (const r of H) el("circle", {cx: x(r[0]), cy: y(r[3]), r: 4, fill: "var(--s1)", stroke: "var(--surface-1)", "stroke-width": 1.5}, f.svg);
+    let d = "", prev = null; for (const r of H) { if (r[5] == null) { prev = null; continue; } d += `${prev != null && r[0] - prev === 1 ? "L" : "M"}${x(r[0])},${y(r[5])}`; prev = r[0]; }
+    el("path", {d, fill: "none", stroke: "var(--s1)", "stroke-width": 2.5, "stroke-linejoin": "round"}, f.svg);
+    el("line", {x1: x(HS.start), x2: x(HS.end), y1: y(HS.intercept + HS.slope * HS.start), y2: y(HS.intercept + HS.slope * HS.end), stroke: "var(--s1)", "stroke-width": 2, "stroke-dasharray": "6 4", "stroke-opacity": 0.8}, f.svg);
+    el("text", {x: x(HS.end) - 4, y: y(HS.intercept + HS.slope * HS.end) - 10, "text-anchor": "end"}, f.svg).textContent = `homogenized: +${(HS.slope * 10).toFixed(1)} days/decade`;
+  }
+  const by = {}; for (const r of DATA.air) { const o = by[r[0]] ||= {n: 0, ft: 0}; o.n++; if (r[3] < 0 && r[4] > 0) o.ft++; }
+  for (const [w, o] of Object.entries(by)) if (o.n >= 90) el("circle", {cx: x(+w), cy: y(o.ft / o.n * 121), r: 4, fill: "var(--s7)", stroke: "var(--surface-1)", "stroke-width": 1.5}, f.svg);
+  const cross = el("line", {y1: f.y0, y2: f.y1, stroke: "var(--axis)", visibility: "hidden"}, f.svg);
+  const hit = el("rect", {x: f.x0, y: f.y0, width: f.x1 - f.x0, height: f.y1 - f.y0, fill: "transparent"}, f.svg);
+  hit.addEventListener("mousemove", ev => {
+    const bb = f.svg.getBoundingClientRect(), sx = (ev.clientX - bb.left) / bb.width * 1040;
+    const w = Math.round(w0 - 1 + (sx - f.x0) / (f.x1 - f.x0) * (w1 - w0 + 2)), r = rows.find(q => q[0] === w), h = H.find(q => q[0] === w), u = by[w];
+    cross.setAttribute("x1", x(w)); cross.setAttribute("x2", x(w)); cross.setAttribute("visibility", "visible");
+    showTip(ev, `<b>Winter ${w - 1}–${String(w).slice(2)}</b>` + (h ? `<br>Vilas homogenized: <b>${fmt(h[3], 0)}</b> freeze–thaw days` + (h[5] != null ? ` (11-winter mean ${fmt(h[5], 1)})` : "") : "") + (r ? `<br>Minocqua raw: ${fmt(r[3], 0)} days` : "") + (u && u.n >= 90 ? `<br>NEON UNDE: ${fmt(u.ft / u.n * 121, 0)} days` : ""));
+  });
+  hit.addEventListener("mouseleave", () => { hideTip(); cross.setAttribute("visibility", "hidden"); });
+}
+
+// ---------- winter warming: raw vs homogenized ----------
+function warmCharts() {
+  const W = DATA.warm; if (!W) return;
+  const T51 = W.vilasTrend51, T96 = W.vilasTrend1896, M51 = W.minoTrend51;
+  const pv = p => p < 0.001 ? "p < 0.001" : "p = " + p.toFixed(2);
+  document.getElementById("warmNote").innerHTML = `Average December–March temperature each winter. NOAA's <b>homogenized Vilas County series</b> (where both lakes are) has warmed <b>${T51.slope >= 0 ? "+" : ""}${T51.slope.toFixed(1)} °C per century since 1951</b> (95% CI ${T51.lo.toFixed(1)} to ${T51.hi.toFixed(1)}, ${pv(T51.p)}). That rate is the slope of the trend line; over the ${T51.end - T51.start} years since 1951 it adds up to about <b>+${(T51.slope * (T51.end - T51.start) / 100).toFixed(1)} °C</b>. The raw Minocqua station shows only ${M51.slope >= 0 ? "+" : ""}${M51.slope.toFixed(1)} °C per century (${pv(M51.p)}), although the two agree closely from winter to winter (r = ${W.r.toFixed(2)}). The bottom-left panel shows why: the raw station <b>stepped down</b> relative to the corrected record in the 1970s–80s, when many volunteer stations switched from reading in the afternoon to the morning. That artificial cooling cancels much of the real trend. Trends use the Theil–Sen line; p-values come from a Kendall trend test.`;
+  // time series
+  const f = frame(document.getElementById("warmTS"), 1040, 260, {l: 44, r: 10, t: 22, b: 26});
+  const all = W.vilas.concat(W.mino), x0 = Math.min(...all.map(r => r[0])) - 1, x1 = Math.max(...all.map(r => r[0])) + 1;
+  const ylo = Math.floor(Math.min(...all.map(r => r[1]))) - 1, yhi = Math.ceil(Math.max(...all.map(r => r[1]))) + 1;
+  const x = lin(x0, x1, f.x0, f.x1), y = lin(ylo, yhi, f.y1, f.y0);
+  yAxis(f, niceTicks(ylo, yhi, 5), y, "°C", v => fmt(v, 0));
+  const ticks = []; for (let yr = 1900; yr <= 2026; yr += 10) ticks.push([yr, String(yr)]); xTicks(f, ticks, x, f.y1);
+  el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+  for (const r of W.mino) el("circle", {cx: x(r[0]), cy: y(r[1]), r: 3, fill: "var(--text-secondary)", "fill-opacity": 0.6}, f.svg);
+  for (const r of W.vilas) el("circle", {cx: x(r[0]), cy: y(r[1]), r: 3.5, fill: "var(--s1)", stroke: "var(--surface-1)", "stroke-width": 1}, f.svg);
+  const tl = (T, col, op, dash) => el("line", {x1: x(T.start), x2: x(T.end), y1: y(T.intercept + T.slope / 100 * T.start), y2: y(T.intercept + T.slope / 100 * T.end), stroke: col, "stroke-width": 2.5, "stroke-opacity": op, ...(dash ? {"stroke-dasharray": dash} : {})}, f.svg);
+  tl(T96, "var(--s1)", 0.45); tl(M51, "var(--text-secondary)", 1, "6 4"); tl(T51, "var(--s1)", 1);
+  el("text", {x: x(T51.end) - 4, y: y(T51.intercept + T51.slope / 100 * T51.end) - 8, "text-anchor": "end"}, f.svg).textContent = `+${T51.slope.toFixed(1)} °C/century since 1951`;
+  const cross = el("line", {y1: f.y0, y2: f.y1, stroke: "var(--axis)", visibility: "hidden"}, f.svg);
+  const hit = el("rect", {x: f.x0, y: f.y0, width: f.x1 - f.x0, height: f.y1 - f.y0, fill: "transparent"}, f.svg);
+  hit.addEventListener("mousemove", ev => {
+    const bb = f.svg.getBoundingClientRect(), w = Math.round(x0 + ((ev.clientX - bb.left) / bb.width * 1040 - f.x0) / (f.x1 - f.x0) * (x1 - x0));
+    const v = W.vilas.find(r => r[0] === w), m = W.mino.find(r => r[0] === w);
+    cross.setAttribute("x1", x(w)); cross.setAttribute("x2", x(w)); cross.setAttribute("visibility", "visible");
+    showTip(ev, `<b>Winter ${w - 1}–${String(w).slice(2)}</b> (Dec–Mar)<br>Vilas County, homogenized: <b>${v ? fmt(v[1], 1) + " °C" : "–"}</b><br>Minocqua, raw: ${m ? fmt(m[1], 1) + " °C" : "–"}` + (v && m ? `<br>Raw − homogenized: ${fmt(m[1] - v[1], 2)} °C` : ""));
+  });
+  hit.addEventListener("mouseleave", () => { hideTip(); cross.setAttribute("visibility", "hidden"); });
+
+  // difference panel
+  const g = frame(document.getElementById("warmDiff"), 520, 280, {l: 44, r: 10, t: 40, b: 26});
+  el("text", {x: g.x0 - 38, y: 12, class: "title"}, g.svg).textContent = "Why the raw station shows less warming";
+  el("text", {x: g.x0 - 38, y: 26}, g.svg).textContent = "Minocqua raw minus Vilas homogenized (°C); line = decade mean";
+  const dx0 = Math.min(...W.diff.map(r => r[0])) - 1, dx1 = Math.max(...W.diff.map(r => r[0])) + 1;
+  const gx = lin(dx0, dx1, g.x0, g.x1), gy = lin(-2.5, 3, g.y1, g.y0);
+  yAxis(g, [-2, -1, 0, 1, 2, 3], gy, "", v => (v > 0 ? "+" : "") + v);
+  el("line", {x1: g.x0, x2: g.x1, y1: gy(0), y2: gy(0), stroke: "var(--axis)", "stroke-width": 1.5}, g.svg);
+  const t2 = []; for (let yr = 1910; yr <= 2026; yr += 20) t2.push([yr, String(yr)]); xTicks(g, t2, gx, g.y1);
+  for (const r of W.diff) el("circle", {cx: gx(r[0]), cy: gy(r[1]), r: 3, fill: "var(--text-secondary)", "fill-opacity": 0.6}, g.svg);
+  let dd = ""; for (const [dec, v] of Object.entries(W.diffDecade)) { const a = Math.max(+dec, dx0 + 1), b = Math.min(+dec + 9.99, dx1 - 1); dd += `M${gx(a)},${gy(v)}H${gx(b)}`; }
+  el("path", {d: dd, stroke: "var(--s1)", "stroke-width": 3, fill: "none", "stroke-linecap": "round"}, g.svg);
+  el("text", {x: gx(1935), y: gy(2.4)}, g.svg).textContent = "raw reads warmer";
+  el("text", {x: gx(1935), y: gy(-2.2)}, g.svg).textContent = "raw reads cooler";
+  for (const [dec, v] of Object.entries(W.diffDecade)) {
+    const hit2 = el("rect", {x: gx(+dec), y: g.y0, width: gx(+dec + 10) - gx(+dec), height: g.y1 - g.y0, fill: "transparent"}, g.svg);
+    hit2.addEventListener("mousemove", ev => showTip(ev, `<b>${dec}s</b><br>Raw Minocqua minus homogenized Vilas: <b>${v > 0 ? "+" : ""}${fmt(v, 2)} °C</b> on average`));
+    hit2.addEventListener("mouseleave", hideTip);
+  }
+
+  // trend comparison bars
+  const B = W.bars, rowH = 19;
+  const h = frame(document.getElementById("warmBars"), 520, 40 + B.length * rowH + 26, {l: 196, r: 16, t: 40, b: 26});
+  el("text", {x: 8, y: 12, class: "title"}, h.svg).textContent = "Winter warming 1951–2026, °C per century";
+  el("text", {x: 8, y: 26}, h.svg).textContent = "Bar = trend; whisker = 95% range";
+  const hx = lin(-4, 6, h.x0, h.x1);
+  for (const v of [-4, -2, 0, 2, 4, 6]) { el("line", {x1: hx(v), x2: hx(v), y1: h.y0, y2: h.y1, stroke: v === 0 ? "var(--axis)" : "var(--grid)"}, h.svg); el("text", {x: hx(v), y: h.y1 + 14, "text-anchor": "middle"}, h.svg).textContent = (v > 0 ? "+" : "") + v; }
+  const col = {homog: "var(--s1)", raw: "var(--text-secondary)", global: "var(--s7)"};
+  B.forEach((b, k) => {
+    const yc = h.y0 + k * rowH + rowH / 2;
+    el("text", {x: h.x0 - 8, y: yc + 4, "text-anchor": "end"}, h.svg).textContent = b.label;
+    const a = Math.min(0, b.slope), c = Math.max(0, b.slope);
+    el("rect", {x: hx(a), y: yc - 5, width: Math.max(1, hx(c) - hx(a)), height: 10, rx: 3, fill: col[b.kind]}, h.svg);
+    el("line", {x1: hx(Math.max(-4, b.lo)), x2: hx(Math.min(6, b.hi)), y1: yc, y2: yc, stroke: "var(--text-primary)", "stroke-width": 1, "stroke-opacity": 0.6}, h.svg);
+    const hit3 = el("rect", {x: 0, y: yc - rowH / 2, width: 520, height: rowH, fill: "transparent"}, h.svg);
+    hit3.addEventListener("mousemove", ev => showTip(ev, `<b>${b.label}</b><br>${b.slope >= 0 ? "+" : ""}${fmt(b.slope, 1)} °C per century (95% range ${fmt(b.lo, 1)} to ${fmt(b.hi, 1)})<br>${pv(b.p)}, ${b.n} winters`));
+    hit3.addEventListener("mouseleave", hideTip);
+  });
+}
+
+// ---------- 1. ice & snow dot strips (x = winter, jittered by visit date) ----------
+function visitDots(hostId, valueIdx, label) {
+  const rows = DATA.ice.filter(r => r[valueIdx] != null);
+  const winters = [...new Set(DATA.ice.map(r => r[1]))].sort();
+  const f = frame(document.getElementById(hostId), 520, 240, {l: 44, r: 10, t: 22, b: 28});
+  const vmax = Math.max(...rows.map(r => r[valueIdx])) * 1.08;
+  const y = lin(0, vmax, f.y1, f.y0);
+  yAxis(f, niceTicks(0, vmax, 4), y, label, v => fmt(v, 2));
+  const band = (f.x1 - f.x0) / winters.length;
+  const xw = w => f.x0 + band * (winters.indexOf(w) + 0.5);
+  el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+  winters.forEach(w => el("text", {x: xw(w), y: f.y1 + 16, "text-anchor": "middle"}, f.svg).textContent = "’" + String(w).slice(2));
+  for (const r of rows) {
+    const m = +r[2].slice(5, 7), off = ({12: -0.3, 1: -0.15, 2: 0.05, 3: 0.25})[m] ?? 0;
+    const cx = xw(r[1]) + band * off + (r[0] === "CRAM" ? -3 : 3);
+    const c = el("circle", {cx, cy: y(r[valueIdx]), r: 4.5, fill: SITE_VAR[r[0]], stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
+    const hit = el("circle", {cx, cy: y(r[valueIdx]), r: 10, fill: "transparent"}, f.svg);
+    hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[r[0]]}</b><br>${dateLabel(r[2])}<br>Ice ${fmt(r[3])} m · Snow ${fmt(r[4])} m`));
+    hit.addEventListener("mouseleave", hideTip);
+  }
+}
+
+function iceTable() {
+  let h = "<table><tr><th>Lake</th><th>Date</th><th>Ice (m)</th><th>Snow (m)</th></tr>";
+  for (const r of DATA.ice) h += `<tr><td>${r[0]}</td><td>${r[2]}</td><td>${fmt(r[3])}</td><td>${fmt(r[4])}</td></tr>`;
+  document.getElementById("iceTable").innerHTML = h + "</table>";
+}
+
+// ---------- 2. temperature heatmap ----------
+const TMAX = 6;
+const tColor = t => BLUE[Math.max(0, Math.min(BLUE.length - 1, Math.round(t / TMAX * (BLUE.length - 1))))];
+function heatmap(site, w) {
+  const host = document.getElementById("hm" + site);
+  const rows = [];
+  for (const c of DATA.chain) if (c[0] === site && c[1] === w) c[4].forEach((v, k) => { if (v) rows.push([site, w, c[3] + k, c[2], v[1], v[0]]); });
+  const f = frame(host, 520, 260, {l: 44, r: 10, t: 26, b: 28});
+  el("text", {x: f.x0, y: 12, class: "title"}, f.svg).textContent = SITE_NAME[site];
+  if (!rows.length) { el("text", {x: (f.x0 + f.x1) / 2, y: (f.y0 + f.y1) / 2, "text-anchor": "middle", class: "empty"}, f.svg).textContent = "No temperature-chain data this winter"; return; }
+  const sensors = {}; for (const r of rows) (sensors[r[3]] ||= []).push(r[4]);
+  const sd = Object.entries(sensors).map(([hv, ds]) => [hv, ds.reduce((a, b) => a + b, 0) / ds.length]).sort((a, b) => a[1] - b[1]);
+  const depths = sd.map(s => s[1]);
+  const edges = depths.map((d, i) => [i ? (depths[i - 1] + d) / 2 : Math.max(0, d - (depths[1] - d) / 2 || d - 0.25), i < depths.length - 1 ? (d + depths[i + 1]) / 2 : d + (d - depths[i - 1] || 0.5) / 2]);
+  const dmax = edges[edges.length - 1][1];
+  const y = lin(0, dmax, f.y0, f.y1), x = lin(0, 122, f.x0, f.x1), cw = (f.x1 - f.x0) / 122;
+  const idx = Object.fromEntries(sd.map((s, i) => [s[0], i]));
+  for (const r of rows) {
+    const [a, b] = edges[idx[r[3]]];
+    const rect = el("rect", {x: x(r[2]), y: y(a), width: cw + 0.4, height: y(b) - y(a) + 0.4, fill: tColor(r[5])}, f.svg);
+    rect.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b><br>${winterDay(w, r[2])}<br>${fmt(r[4], 1)} m depth: <b>${fmt(r[5], 2)} °C</b>`));
+    rect.addEventListener("mouseleave", hideTip);
+  }
+  for (const t of niceTicks(0, dmax, 4)) el("text", {x: f.x0 - 6, y: y(t) + 4, "text-anchor": "end"}, f.svg).textContent = fmt(t, 1);
+  el("text", {x: f.x0 - 6, y: f.y0 - 8, "text-anchor": "end"}, f.svg).textContent = "depth (m)";
+  xTicks(f, winterTicks(w), x, f.y1);
+}
+
+// ---------- 3. DO profiles ----------
+function doProfiles(site, w) {
+  const host = document.getElementById("do" + site);
+  const rows = DATA.prof.filter(r => r[0] === site && r[1] === w);
+  const f = frame(host, 260, 300, {l: 36, r: 10, t: 34, b: 30});
+  el("text", {x: f.x0, y: 12, class: "title"}, f.svg).textContent = SITE_NAME[site];
+  if (!rows.length) { el("text", {x: (f.x0 + f.x1) / 2, y: (f.y0 + f.y1) / 2, "text-anchor": "middle", class: "empty"}, f.svg).textContent = "No profiles this winter"; return []; }
+  const dates = [...new Set(rows.map(r => r[2]))].sort();
+  const dmax = Math.max(...rows.map(r => r[3])), xmax = Math.max(16, ...rows.map(r => r[5]));
+  const x = lin(0, xmax, f.x0, f.x1), y = lin(0, dmax * 1.04, f.y0, f.y1);
+  for (const t of niceTicks(0, xmax, 4)) { el("line", {x1: x(t), x2: x(t), y1: f.y0, y2: f.y1, stroke: "var(--grid)"}, f.svg); el("text", {x: x(t), y: f.y1 + 14, "text-anchor": "middle"}, f.svg).textContent = t; }
+  el("text", {x: f.x1, y: f.y1 + 27, "text-anchor": "end"}, f.svg).textContent = "DO (mg/L)";
+  for (const t of niceTicks(0, dmax, 4)) el("text", {x: f.x0 - 6, y: y(t) + 4, "text-anchor": "end"}, f.svg).textContent = t;
+  el("text", {x: f.x0 - 6, y: f.y0 - 8, "text-anchor": "end"}, f.svg).textContent = "depth (m)";
+  const steps = dates.length === 1 ? [7] : dates.map((_, i) => 3 + Math.round(i * 9 / (dates.length - 1)));
+  dates.forEach((d, i) => {
+    const pts = rows.filter(r => r[2] === d).sort((a, b) => a[3] - b[3]);
+    el("path", {d: pts.map((p, j) => `${j ? "L" : "M"}${x(p[5])},${y(p[3])}`).join(""), fill: "none", stroke: BLUE[steps[i]], "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round"}, f.svg);
+    for (const p of pts) {
+      el("circle", {cx: x(p[5]), cy: y(p[3]), r: 4, fill: BLUE[steps[i]], stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
+      const hit = el("circle", {cx: x(p[5]), cy: y(p[3]), r: 9, fill: "transparent"}, f.svg);
+      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b> · ${dateLabel(d)}<br>${fmt(p[3], 1)} m: DO <b>${fmt(p[5], 1)} mg/L</b>, ${fmt(p[4], 1)} °C`));
+      hit.addEventListener("mouseleave", hideTip);
+    }
+  });
+  return dates.map((d, i) => [d, BLUE[steps[i]]]);
+}
+
+// ---------- 4. PAR lines with crosshair ----------
+function parLines(site, w) {
+  const host = document.getElementById("par" + site);
+  const rows = DATA.par.filter(r => r[0] === site && r[1] === w);
+  const f = frame(host, 520, 170, {l: 44, r: 10, t: 26, b: 26});
+  el("text", {x: f.x0, y: 12, class: "title"}, f.svg).textContent = SITE_NAME[site];
+  if (!rows.length) { el("text", {x: (f.x0 + f.x1) / 2, y: (f.y0 + f.y1) / 2, "text-anchor": "middle", class: "empty"}, f.svg).textContent = "No PAR data this winter"; return; }
+  const ymax = Math.max(1, ...rows.map(r => r[4])) * 1.05;
+  const x = lin(0, 122, f.x0, f.x1), y = lin(0, ymax, f.y1, f.y0);
+  yAxis(f, niceTicks(0, ymax, 3), y, "PAR");
+  el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+  xTicks(f, winterTicks(w), x, f.y1);
+  const bySensor = {}; for (const r of rows) (bySensor[r[3]] ||= []).push(r);
+  for (const [hv, pts] of Object.entries(bySensor)) {
+    pts.sort((a, b) => a[2] - b[2]);
+    let d = "", prev = null;
+    for (const p of pts) { d += `${prev != null && p[2] - prev === 1 ? "L" : "M"}${x(p[2])},${y(p[4])}`; prev = p[2]; }
+    el("path", {d, fill: "none", stroke: SENSOR_VAR[hv] || "var(--text-secondary)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round"}, f.svg);
+  }
+  const cross = el("line", {y1: f.y0, y2: f.y1, stroke: "var(--axis)", visibility: "hidden"}, f.svg);
+  const hit = el("rect", {x: f.x0, y: f.y0, width: f.x1 - f.x0, height: f.y1 - f.y0, fill: "transparent"}, f.svg);
+  hit.addEventListener("mousemove", ev => {
+    const bb = f.svg.getBoundingClientRect(), sx = (ev.clientX - bb.left) / bb.width * 520;
+    const i = Math.round((sx - f.x0) / (f.x1 - f.x0) * 122);
+    cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("visibility", "visible");
+    const here = rows.filter(r => r[2] === i);
+    showTip(ev, `<b>${SITE_NAME[site]}</b> · ${winterDay(w, i)}<br>` + (here.length ? here.map(r => `${SENSOR_NAME[r[3]] || r[3]}: mean <b>${fmt(r[4], 1)}</b>, max ${fmt(r[5], 0)}`).join("<br>") : "no data"));
+  });
+  hit.addEventListener("mouseleave", () => { hideTip(); cross.setAttribute("visibility", "hidden"); });
+}
+
+// ---------- 5. gases over time ----------
+function gasDots(hostId, vi, label) {
+  const rows = DATA.gas.filter(r => r[vi] != null);
+  const f = frame(document.getElementById(hostId), 520, 220, {l: 50, r: 10, t: 22, b: 26});
+  const t = s => Date.parse(s);
+  const tmin = Date.UTC(Math.min(...rows.map(r => r[1])) - 1, 6, 1), tmax = Date.UTC(Math.max(...rows.map(r => r[1])), 6, 1);
+  const vmax = Math.max(...rows.map(r => r[vi])) * 1.05;
+  const x = lin(tmin, tmax, f.x0, f.x1), y = lin(0, vmax, f.y1, f.y0);
+  yAxis(f, niceTicks(0, vmax, 4), y, label, v => fmt(v, 0));
+  el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+  const years = []; for (let yr = new Date(tmin).getUTCFullYear() + 1; yr <= new Date(tmax).getUTCFullYear(); yr++) years.push([Date.UTC(yr, 0, 1), (yr % 2 === 0) ? String(yr) : ""]);
+  xTicks(f, years, x, f.y1);
+  for (const r of rows) {
+    const cx = x(t(r[2])), cy = y(r[vi]);
+    el("circle", {cx, cy, r: 4.5, fill: SITE_VAR[r[0]], stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
+    const hit = el("circle", {cx, cy, r: 9, fill: "transparent"}, f.svg);
+    hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[r[0]]}</b> · ${dateLabel(r[2])}<br>CO₂ ${fmt(r[4], 0)} ppmv · CH₄ ${fmt(r[3], 1)} ppmv`));
+    hit.addEventListener("mouseleave", hideTip);
+  }
+}
+
+// ---------- winter selector ----------
+const winters = [...new Set([...DATA.prof, ...DATA.par, ...DATA.chain].map(r => r[1]))].sort();
+let current = Math.max(...DATA.chain.map(r => r[1]));
+function renderWinter() {
+  for (const b of document.querySelectorAll("#winterBtns button")) b.setAttribute("aria-pressed", +b.dataset.w === current);
+  s2Frac(current);
+  s1Chart(current);
+  airLine(current);
+  snowLine(current);
+  SITES.forEach(s => { heatmap(s, current); parLines(s, current); });
+  const keys = [...doProfiles("CRAM", current), ...doProfiles("LIRO", current)];
+  const months = {}; for (const [d, c] of keys) months[d.slice(5, 7)] ||= c;
+  document.getElementById("doLegend").innerHTML = Object.keys(months).length ? Object.entries(months).sort((a, b) => ((+a[0] + 1) % 12) - ((+b[0] + 1) % 12)).map(([m, c]) => `<span><i style="background:${c}"></i>${MONTHS[+m - 1]} visit</span>`).join("") : "";
+}
+const btnHost = document.getElementById("winterBtns");
+for (const w of winters) { const b = document.createElement("button"); b.textContent = w; b.dataset.w = w; b.onclick = () => { current = w; renderWinter(); }; btnHost.appendChild(b); }
+document.getElementById("rampKey").style.background = `linear-gradient(90deg, ${BLUE.join(",")})`;
+
+s2Gantt();
+warmCharts();
+ftLongChart();
+iceTempCharts();
+thickCharts();
+whiteCharts();
+whiteFtCharts();
+ftColumns();
+visitDots("ice", 3, "ice (m)");
+visitDots("snow", 4, "snow (m)");
+iceTable();
+gasDots("co2", 4, "CO₂ (ppmv)");
+gasDots("ch4", 3, "CH₄ (ppmv)");
+renderWinter();
+</script>
+</body>
+</html>
