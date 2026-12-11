@@ -1,0 +1,94 @@
+table,fieldName,description,dataType,units,parserToCreate,entryValidationRulesParser,entryValidationRulesForm
+rip_fieldDataBankTaxonomy,uid,"Unique ID within NEON database; an identifier for the record",string,NA,"[CREATE_UID]",,
+rip_fieldDataBankTaxonomy,transectID,"An identifier for the transect",string,NA,,"[NAMED_LOCATION_TYPE('AOS riparian named location type')]","[FROM_AOS_SPATIAL][REQUIRE]"
+rip_fieldDataBankTaxonomy,startDate,"The start date-time or interval during which an event occurred",dateTime,NA,"[CONVERT_TO_UTC(namedLocation)]",,"[DATE_FORMAT(YYYY-MM-DDTHH:MM)][HIDDEN][DEFAULT_TO (endDate)]"
+rip_fieldDataBankTaxonomy,endDate,"The end date-time or interval during which an event occurred",dateTime,NA,"[startDate]",,"[DATE_FORMAT(YYYY-MM-DDTHH:MM)][REQUIRE][LESS_THAN_OR_EQUAL_TO (NOW+24hr)]"
+rip_fieldDataBankTaxonomy,identifiedDate,"Date on which the sample, individual, or specimen was identified",dateTime,NA,"[CONVERT_TO_UTC(namedLocation)]",,"[DEFAULT_TO(rip_fieldDataBank_in.startDate)][REQUIRE][HIDDEN]"
+rip_fieldDataBankTaxonomy,identificationHistoryID,"Identifier for linking records related to this identification history",string,NA,,"[ASCII]",
+rip_fieldDataBankTaxonomy,identifiedBy,"An identifier for the technician who identified the specimen",string,NA,,"[ASCII]","[FROM_TABLE(PERSONNEL)]"
+rip_fieldDataBankTaxonomy,identificationReferences,"A list of sources (concatenated and semicolon separated) used to derive the specific taxon concept; including field guide editions, books, or versions of NEON keys used",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBankTaxonomy,riparianClass,"Abbreviation for vegetation class",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBankTaxonomy,riparianSubclass,"Abbreviation for vegetation subclass",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBankTaxonomy,riparianSubsystem,"Abbreviation for riparian subsystem",string,NA,"[LOV]",,"[FROM_AOS_SITE_TYPE]"
+rip_fieldDataBankTaxonomy,bankLR,"Left or right bank of a stream or river",string,NA,"[LOV]","[IF (riparianSubsystem = 'stream'), REQUIRE]","[LOV][IF (riparianSubsystem = 'stream'), REQUIRE]"
+rip_fieldDataBankTaxonomy,riparianVegetationPredominance,"The predominance of riparian vegetation; either dominant or subdominant",string,NA,"[LOV]","[ASCII]","[LOV]"
+rip_fieldDataBankTaxonomy,riparianVegetationCode,"Plant code for riparian vegetation",string,NA,,"[ELEMENT_OF ('PLANT', 'taxonID', 'T')][ASCII]","[ELEMENT_OF ('PLANT', 'taxonID', 'T')]"
+rip_fieldDataBankTaxonomy,collectedBy,"An identifier for the technician who collected the sample or specimen",string,NA,,"[ASCII]","[FROM_PERSONNEL][SUGGESTED_ENTRY (previousValue)]"
+rip_fieldDataBankTaxonomy,recordedBy,"An identifier for the technician who recorded the data",string,NA,,"[ASCII]","[FROM_PERSONNEL][REQUIRE][SUGGESTED_ENTRY (previousValue)]"
+rip_fieldDataBankTaxonomy,dataQF,"Data quality flag",string,NA,,"[ASCII]",
+rip_fieldDataBankTaxonomy,eventID,"An identifier for the set of information associated with the event, which includes information about the place and time of the event",string,NA,,"[ASCII]","[SITE + \.\+ namedLocation (##) + \.\ + startDate(YYYYMMDD) + \.\ + bankLR]"
+rip_fieldDataBankTaxonomy,replicateNumber,"The number for the sample replicate",integer,NA,"[DEFAULT_TO (1)]","[REQUIRE]","[REQUIRE][DEFAULT_TO (1)]"
+rip_identificationHistory,uid,"Unique ID within NEON database; an identifier for the record",string,NA,"[CREATE_UID]",,
+rip_identificationHistory,identificationTable,"The table(s) containing the record to which this identification history applies",string,NA,,"[REQUIRE][ASCII][REQUIRE_COLUMN]",
+rip_identificationHistory,transectID,"An identifier for the transect",string,NA,,"[NAMED_LOCATION_TYPE('AOS riparian named location type')]",
+rip_identificationHistory,bankLR,"Left or right bank of a stream or river",string,NA,"[LOV]","[IF (riparianSubsystem = 'stream'), REQUIRE]","[LOV][IF (riparianSubsystem = 'stream'), REQUIRE]"
+rip_identificationHistory,riparianSubsystem,"Abbreviation for riparian subsystem",string,NA,"[LOV]",,"[FROM_AOS_SITE_TYPE]"
+rip_identificationHistory,identificationHistoryID,"Identifier for linking records related to this identification history",string,NA,,"[ASCII][REQUIRE][REQUIRE_COLUMN]",
+rip_identificationHistory,identifiedDate,"Date on which the sample, individual, or specimen was identified",dateTime,NA,,"[REQUIRE][REQUIRE_COLUMN]",
+rip_identificationHistory,endDate,"The end date-time or interval during which an event occurred",dateTime,NA,,"[GREATER_THAN(identifiedDate)][REQUIRE][REQUIRE_COLUMN]",
+rip_identificationHistory,taxonID,"Species code, based on one or more sources",string,NA,,"[REQUIRE][ELEMENT_OF('PLANT','taxonID', 'T')][ASCII]",
+rip_identificationHistory,identificationQualifier,"A standard term to express the determiner's doubts about the Identification",string,NA,"[LOV]","[REQUIRE_COLUMN]",
+rip_identificationHistory,identificationReferences,"A list of sources (concatenated and semicolon separated) used to derive the specific taxon concept; including field guide editions, books, or versions of NEON keys used",string,NA,"[LOV]","[REQUIRE_COLUMN]",
+rip_identificationHistory,identificationRemarks,"Comments or notes about the identification",string,NA,"[LOV]","[REQUIRE_COLUMN]",
+rip_identificationHistory,remarks,"Technician notes; free text comments accompanying the record",string,NA,,"[ASCII][REQUIRE_COLUMN]",
+rip_identificationHistory,identifiedBy,"An identifier for the technician who identified the specimen",string,NA,,"[REQUIRE][ASCII][REQUIRE_COLUMN]",
+rip_identificationHistory,dataQF,"Data quality flag",string,NA,,,
+rip_fieldDataBank,uid,"Unique ID within NEON database; an identifier for the record",string,NA,"[CREATE_UID]",,
+rip_fieldDataBank,transectID,"An identifier for the transect",string,NA,,"[NAMED_LOCATION_TYPE('AOS riparian named location type')]","[FROM_AOS_SPATIAL][REQUIRE]"
+rip_fieldDataBank,startDate,"The start date-time or interval during which an event occurred",dateTime,NA,"[CONVERT_TO_UTC(namedLocation)]",,"[DATE_FORMAT(YYYY-MM-DDTHH:MM)][HIDDEN][DEFAULT_TO (endDate)]"
+rip_fieldDataBank,endDate,"The end date-time or interval during which an event occurred",dateTime,NA,"[startDate]",,"[DATE_FORMAT(YYYY-MM-DDTHH:MM)][REQUIRE][LESS_THAN_OR_EQUAL_TO (NOW+24hr)]"
+rip_fieldDataBank,identifiedDate,"Date on which the sample, individual, or specimen was identified",dateTime,NA,"[CONVERT_TO_UTC(namedLocation)]",,"[DEFAULT_TO(rip_fieldDataBank_in.startDate)][REQUIRE][HIDDEN]"
+rip_fieldDataBank,identificationHistoryID,"Identifier for linking records related to this identification history",string,NA,,"[ASCII]",
+rip_fieldDataBank,identifiedBy,"An identifier for the technician who identified the specimen",string,NA,,"[ASCII]","[FROM_TABLE(PERSONNEL)]"
+rip_fieldDataBank,identificationReferences,"A list of sources (concatenated and semicolon separated) used to derive the specific taxon concept; including field guide editions, books, or versions of NEON keys used",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,fulcrumChildID,"Identifier for the child record in Fulcrum",string,NA,,"[ASCII]",
+rip_fieldDataBank,fulcrumGrandchildID,"Identifier for the grandchild record in Fulcrum",string,NA,,"[ASCII]",
+rip_fieldDataBank,samplingProtocolVersion,"The NEON document number and version where detailed information regarding the sampling method used is available; format NEON.DOC.######vX",string,NA,"[LOV]",,"[LOV][SUGGESTED_ENTRY (NEON.DOC.001234vC)]"
+rip_fieldDataBank,riparianWaterDepth,"Water depth at riparian assessment location",real,centimeter,,,
+rip_fieldDataBank,wettedWidth,"Width of the wetted stream at time of measurement",real,meter,,,
+rip_fieldDataBank,riparianSubsystem,"Abbreviation for riparian subsystem",string,NA,"[LOV]",,"[FROM_AOS_SITE_TYPE]"
+rip_fieldDataBank,bankLR,"Left or right bank of a stream or river",string,NA,"[LOV]","[IF (riparianSubsystem = 'stream'), REQUIRE]","[LOV][IF (riparianSubsystem = 'stream'), REQUIRE]"
+rip_fieldDataBank,boatToShoreDist,"Distance between the observer in the boat and shore",real,meter,,"[GREATER_THAN_OR_EQUAL_TO(0)][LESS_THAN_OR_EQUAL_TO(100)]","[GREATER_THAN_OR_EQUAL_TO(0)][LESS_THAN_OR_EQUAL_TO(100)]"
+rip_fieldDataBank,estVisibilityDist,"Visible distance in meters from bank or shore to end of riparian transect",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,riparianClass,"Abbreviation for vegetation class",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,riparianSubclass,"Abbreviation for vegetation subclass",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,riparianDominantVegetation,"Plant code for dominant vegetation",string,NA,,"[ELEMENT_OF ('PLANT', 'taxonID', 'T')][ASCII]","[ELEMENT_OF ('PLANT', 'taxonID', 'T')]"
+rip_fieldDataBank,bigTreeType,"Vegetation type for trees greater than 0.3 m diameter at breast height (DBH)",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,bigTreeCoverClass,"Vegetation cover class for trees greater than 0.3 m diameter at breast height (DBH)",string,NA,"[LOV]",,"[LOV][IF bigTreeType = 'None',  DEFAULT_TO('Absent (0 %)')]"
+rip_fieldDataBank,smallTreeType,"Vegetation type for trees less than 0.3 m diameter at breast height (DBH)",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,smallTreeCoverClass,"Vegetation cover class for trees less than 0.3 m diameter at breast height (DBH)",string,NA,"[LOV]",,"[LOV][IF smallTreeType = 'None',  DEFAULT_TO('Absent (0 %)')]"
+rip_fieldDataBank,woodyShrubSaplingType,"Vegetation type for woody shrubs and saplings",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,woodyShrubSaplingCoverClass,"Vegetation cover class for woody shrubs and saplings",string,NA,"[LOV]",,"[LOV][IF woodyShrubSaplingType = 'None',  DEFAULT_TO('Absent (0 %)')]"
+rip_fieldDataBank,tallHerbType,"Vegetation type for tall herbs, grasses and forbs",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,tallHerbCoverClass,"Vegetation cover class for tall herbs, grasses and forbs",string,NA,"[LOV]",,"[LOV][IF tallHerbType = 'None',  DEFAULT_TO('Absent (0 %)')]"
+rip_fieldDataBank,woodyShrubGroundCoverClass,"Vegetation cover class for woody shrubs and saplings in ground cover",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,shortHerbCoverClass,"Vegetation cover class for short herbs, grasses and forbs",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,standingWaterCoverClass,"Cover class of standing water",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,bareDirtCoverClass,"Cover class of bare dirt",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,buildingPresence,"Presence or absence of buildings in a riparian transect",string,NA,"[LOV]",,"[LOV][REQUIRE]"
+rip_fieldDataBank,roadPresence,"Presence or absence of roads in a riparian transect",string,NA,"[LOV]",,"[LOV][REQUIRE]"
+rip_fieldDataBank,boatRampPresence,"Presence or absence of boat ramps in a riparian transect",string,NA,"[LOV]",,"[LOV][REQUIRE]"
+rip_fieldDataBank,lawnsParksPresence,"Presence or absence of lawns or parks in a riparian transect",string,NA,"[LOV]",,"[LOV][REQUIRE]"
+rip_fieldDataBank,agriculturePresence,"Presence or absence of agricultural activities in a riparian transect",string,NA,"[LOV]",,"[LOV][REQUIRE]"
+rip_fieldDataBank,industryPresence,"Presence or absence of industrial activities in a riparian transect",string,NA,"[LOV]",,"[LOV][REQUIRE]"
+rip_fieldDataBank,pavementPresence,"Presence or absence of paved areas in a riparian transect",string,NA,"[LOV]",,"[LOV][REQUIRE]"
+rip_fieldDataBank,trashPresence,"Presence or absence of trash in a riparian transect",string,NA,"[LOV]",,"[LOV][REQUIRE]"
+rip_fieldDataBank,adjacentAreaLeftRemarks,"Free form comments describing adjacent area on river left",string,NA,,"[ASCII]","[ASCII]"
+rip_fieldDataBank,adjacentAreaRightRemarks,"Free form comments describing adjacent area on river right",string,NA,,"[ASCII]","[ASCII]"
+rip_fieldDataBank,dominantBankAngle,"Dominant bank angle",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,subdominantBankAngle,"Subdominant bank angle",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,bankUndercut,"A yes or no indication of whether or not a bank edge is undercut",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,dominantBankRevetment,"Dominant bank revetment",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,subdominantBankRevetment,"Subdominant bank revetment",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,dominantBankTexture,"Dominant bank texture",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,subdominantBankTexture,"Subdominant bank texture",string,NA,"[LOV]",,"[LOV]"
+rip_fieldDataBank,remarks,"Technician notes; free text comments accompanying the record",string,NA,,"[ASCII]","[ASCII]"
+rip_fieldDataBank,fulcrumVersion,"Version of the Fulcrum application used during data entry",string,NA,,"[ASCII]",
+rip_fieldDataBank,platformInfo,"Operating System and browser information (where applicable) of computer used during data entry",string,NA,,"[ASCII]",
+rip_fieldDataBank,collectedBy,"An identifier for the technician who collected the sample or specimen",string,NA,,"[ASCII]","[FROM_PERSONNEL][SUGGESTED_ENTRY (previousValue)]"
+rip_fieldDataBank,recordedBy,"An identifier for the technician who recorded the data",string,NA,,"[ASCII]","[FROM_PERSONNEL][REQUIRE][SUGGESTED_ENTRY (previousValue)]"
+rip_fieldDataBank,dataQF,"Data quality flag",string,NA,,"[ASCII]",
+rip_fieldDataBank,eventID,"An identifier for the set of information associated with the event, which includes information about the place and time of the event",string,NA,,"[ASCII]","[SITE + \.\+ namedLocation (##) + \.\ + startDate(YYYYMMDD) + \.\ + bankLR]"
+rip_fieldDataBank,replicateNumber,"The number for the sample replicate",unsigned integer,NA,"[DEFAULT_TO (1)]","[REQUIRE]","[REQUIRE][DEFAULT_TO (1)]"
+rip_fieldDataBank,fulcrumPrimaryKey,"Primary identifier for the record in Fulcrum at the same granularity for which the record occurs in the NEON database (i.e., one fulcrumPrimaryKey should map to a single record in the NEON database)",string,NA,,"[ASCII]",
+rip_fieldDataBank,samplingImpractical,"Samples and/or measurements were not collected due to the indicated circumstance",string,NA,"[LOV]",,"[LOV][SUGGESTED_VALUE(NULL)]"

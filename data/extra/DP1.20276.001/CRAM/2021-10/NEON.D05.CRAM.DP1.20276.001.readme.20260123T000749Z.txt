@@ -1,0 +1,160 @@
+This data package was produced by and downloaded from the National Ecological Observatory Network (NEON). NEON is
+funded by the National Science Foundation (Awards 0653461, 0752017, 1029808, 1138160, 1246537, 1638695, 1638696,
+1724433) and managed cooperatively by Battelle. These data are provided under the terms of the NEON data policy at
+https://www.neonscience.org/data-policy.
+
+DATA PRODUCT INFORMATION
+------------------------
+
+ID: NEON.DOM.SITE.DP1.20276.001
+
+Name: Stable isotopes in groundwater
+
+Description: Grab samples for stable isotopes of water in groundwater
+
+NEON Science Team Supplier: Aquatic Observation System
+
+Abstract: This data product contains the quality-controlled, native sampling resolution data from NEON's stable isotopes in groundwater sampling protocol. Water samples are sent to external facilities for analysis to determine 18O/16O and 2H/1H water isotope ratios. For additional details, see the user guide, protocols, and science design listed in the Documentation section in this data product's details webpage.
+
+Latency:
+The expected time from data and/or sample collection in the field to data publication is as follows, for each of the data tables (in days) in the downloaded data package. See the Data Product User Guide for more information.
+
+asi_externalLabSummaryData:  14
+
+gsi_externalLabH2OIsotopes:  120
+
+gsi_fieldData:  30
+
+gsi_fieldSuperParent:  30
+
+Brief Design Description: The aquatic stable isotope sampling protocol is completed in conjunction with the water chemistry protocol. Groundwater is sampled twice per year at NEON aquatic sites from permanently installed groundwater wells.  There are up to eight small (2-in diameter) shallow (<100 ft depth) groundwater observation wells at each site, from which a subset of four wells are sampled. The field protocol used by NEON for collecting groundwater chemistry samples follows the general procedure for minimal drawdown sampling detailed by EPA report Low-Flow (Minimal Drawdown) Ground-Water Sampling Procedures (Puls and Barcelona, 1996). For additional details, see the user guide, protocols, and science design listed in the Documentation section in this data product's details webpage.
+
+Brief Study Area Description: These data are collected in the fall and spring at all NEON aquatic sites except for LECO, MCRA, CUPE, and TECR where there are no groundwater wells.
+
+
+Keywords: biogeochemistry, geology, groundwater, gsi, hydrogen-2 (2H), isotope ratio, oxygen-18 (18O), stable isotopes, subsurface, wells
+
+
+QUERY INFORMATION
+-----------------
+
+Date-Time for Data Publication: 2025-12-06 01:49 (UTC)
+Start Date-Time for Queried Data: 2021-10-18 14:44 (UTC)
+End Date-Time for Queried Data: 2021-10-18 21:05 (UTC)
+
+Site: CRAM
+Geographic coordinates (lat/long datum): 
+Domain: D05
+
+
+DATA PACKAGE CONTENTS
+---------------------
+
+This folder contains the following documentation files:
+- This readme file: NEON.D05.CRAM.DP1.20276.001.readme.20260123T000749Z.txt
+- Machine-readable metadata file describing the data package: NEON.D05.CRAM.DP1.20276.001.EML.20211018-20211018.20260123T000749Z.xml.
+This file uses the Ecological Metadata Language (EML) schema. Learn more about this specification and tools to parse
+it at https://www.neonscience.org/about/faq.
+- Other related documents are available such as engineering specifications, field protocols, and data processing 
+documentation. Please visit https://data.neonscience.org/data-products/DP1.20276.001 for more information.
+
+
+This folder also contains 5 data files:
+NEON.D05.CRAM.DP1.20276.001.gsi_externalLabH2OIsotopes.2021-10.expanded.20251206T014939Z.csv - Groundwater H2O stable isotopes external lab data
+NEON.D05.CRAM.DP1.20276.001.gsi_fieldData.2021-10.expanded.20251206T014939Z.csv - Groundwater stable isotopes field data
+NEON.D05.CRAM.DP1.20276.001.gsi_fieldSuperParent.2021-10.expanded.20251206T014939Z.csv - Field data for the parent sample of groundwater stable isotopes
+NEON.D05.CRAM.DP1.20276.001.gsi_wellStabilization.2021-10.expanded.20251206T014939Z.csv - Field data for recording stabilization of ground water well before sampling
+NEON.SIRFER_Lab_at_University_of_Utah.asi_externalLabSummaryData.20251206T014939Z.csv - H2O stable isotopes external lab summary data
+
+Basic download package definition: The basic package contains the primary measurements.
+
+Expanded download package definition: The expanded package includes the external lab metadata file.
+
+
+FILE NAMING CONVENTIONS
+-----------------------
+
+NEON data files are named using a series of component abbreviations separated by periods. File naming conventions
+for NEON data files differ between NEON science teams. A file will have the same name whether it is accessed via
+NEON's data portal or API. Please visit https://www.neonscience.org/data-formats-conventions for a full description
+of the naming conventions.
+
+ISSUE LOG
+----------
+
+This log provides a list of issues identified during data collection or processing, prior to publication
+of this data package. For a more recent log, please visit this data product's detail page at
+https://data.neonscience.org/data-products/DP1.20276.001.
+
+Issue Date: 2022-09-15
+Issue: Toolik Field Station required a quarantine period prior to starting work in the 2020, 2021, and 2022 field seasons to protect all personnel during the COVID-19 pandemic. This complicated NEON field scheduling logistics, which typically involves repeated travel across the state on short time frames. Consequently, NEON reduced staff traveling to Toolik and was thus unable to complete all planned sampling efforts. Missed data collection events are indicated in data records via the samplingImpractical field.
+    Date Range: 2020-03-23 to 2022-12-31
+    Location(s) Affected: OKSR, TOOK
+Resolution Date: 2022-10-31
+Resolution: The quarantine policy at Toolik Field Station ended after the 2022 field season.
+
+Issue Date: 2022-09-15
+Issue: Severe flooding destroyed several roads into Yellowstone National Park in June 2022, making the YELL and BLDE sites inaccessible to NEON staff. Observational data collection was halted during this time. Canceled data collection events are indicated in data records via the samplingImpractical field.
+    Date Range: 2022-06-12 to 2022-10-31
+    Location(s) Affected: BLDE
+Resolution Date: 2022-10-31
+Resolution: Normal operations resumed on October 31, 2022, when the National Park Service opened a newly constructed road from Gardiner, MT to Mammoth, WY with minimal restrictions. For more details about data impacts, see Data Notification https://www.neonscience.org/impact/observatory-blog/data-impacts-neons-yellowstone-sites-yell-blde-due-catastrophic-flooding-0
+
+Issue Date: 2021-12-01
+Issue: Missing values: Approximately 850 surface water and groundwater H2O stable isotope laboratory were found to be missing from 2017 and 2018.
+    Date Range: 2017-01-01 to 2018-12-31
+    Location(s) Affected: All Aquatic Sites
+Resolution Date: 2022-01-01
+Resolution: The data were located, processed, and published in previously released download packages in this data product.
+
+Issue Date: 2021-01-06
+Issue: Safety measures to protect personnel during the COVID-19 pandemic resulted in reduced or canceled sampling activities for extended periods at NEON sites. Data availability may be reduced during this time.
+    Date Range: 2020-03-23 to 2021-12-31
+    Location(s) Affected: All
+Resolution Date: 2021-12-31
+Resolution: The primary impact of the pandemic on observational data was reduced data collection. Training procedures and data quality reviews were maintained throughout the pandemic, although some previously in-person training was conducted virtually.  Scheduled measurements and sampling that were not carried out due to COVID-19 or any other causes are indicated in data records via the samplingImpractical data field.
+
+Issue Date: 2020-10-21
+Issue: Water sample volumes: Vials containing water samples changed from being filled to 90% volume to 80% volume in order to reduce the amount of breakage during transport to the external facility due to freezing.
+    Date Range: 2014-01-01 to 2018-12-17
+    Location(s) Affected: All Aquatic Sites
+Resolution Date: 2018-12-17
+Resolution: Data downloaded from water isotope samples collected on or before the Resolved Date will have been filled to 90% volume
+
+Issue Date: 2020-10-21
+Issue: Permafrost method update: Standard NEON wells at permafrost sites were unsuccessful due to freezing, low volume availability and aeration of the soil water.
+    Date Range: 2017-01-01 to 2018-08-01
+    Location(s) Affected: OKSR, TOOK, CARI
+Resolution Date: 2018-08-01
+Resolution: Data downloaded from affected sites after the Resolved Date will have been collected using the new syringe collection methodology implemented for permafrost sites
+
+Issue Date: 2020-10-21
+Issue: New collection method: Slow recharge rates did not allow for chemical parameter stabilization prior to sample collection at PRLA in 2017 and early 2018.
+    Date Range: 2017-01-01 to 2018-05-01
+    Location(s) Affected: PRLA
+Resolution Date: 2018-05-01
+Resolution: Data downloaded from affected sites after the Resolved Date will have been collected using the new minimum-purge collection methodology implemented for low-yield wells
+
+
+ADDITIONAL INFORMATION
+----------------------
+
+
+The protocol dictates that each siteID x stationID combination is sampled at least once per event (one record expected per parentSampleID in `gsi_fieldSuperParent`).  A record from `gsi_fieldSuperParent` may have zero or one child records in `gsi_fieldData`, depending on whether a water sample was collected. In the event that a water sample cannot be taken, a record will still be created in `gsi_fieldSuperParent`, and `gsi_fieldSuperParent.samplingImpractical` will be something other than NULL, but there will be no corresponding record in `gsi_fieldData`. Each record from `gsi_fieldData` is expected to have one child record in `gsi_externalLabH2OIsotopes`. However, duplicates and/or missing data may exist where protocol and/or data entry aberrations have occurred; users should check data carefully for anomalies before joining tables.
+
+NEON DATA POLICY AND CITATION GUIDELINES
+----------------------------------------
+
+A citation statement is available in this data product's detail page at
+https://data.neonscience.org/data-products/DP1.20276.001. Please visit https://www.neonscience.org/data-policy for
+more information about NEON's data policy and citation guidelines.
+
+DATA QUALITY AND VERSIONING
+---------------------------
+
+NEON data are initially published with a status of Provisional, in which updates to data and/or processing
+algorithms will occur on an as-needed basis, and query reproducibility cannot be guaranteed. Once data are published
+as part of a Data Release, they are no longer provisional, and are associated with a stable DOI.
+
+To learn more about provisional versus released data, please visit
+https://www.neonscience.org/data-revisions-releases.

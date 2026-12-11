@@ -422,7 +422,28 @@ if os.path.exists(_nv):
                   "p": float(_wx(q[f"err_{k}"].abs(), q[f"scl_err_{k}"].abs()).pvalue)}
     ntl["lakes"] = int(_V["site"].nunique()); ntl["winters"] = f"{int(_V['winter'].min())}–{int(_V['winter'].max())}"
 
-data = {"ntl": ntl, "landscape": landscape, "cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
+# ---- riparian forest, water isotopes, surface-water microbes (extra_products.py) ----
+extra = None
+_X = os.path.join("data", "extra_tidy")
+if os.path.exists(os.path.join(_X, "riparian_summary.json")):
+    extra = {"rip": json.load(open(os.path.join(_X, "riparian_summary.json")))}
+    _iso = os.path.join(_X, "isotopes.csv")
+    if os.path.exists(_iso):
+        _I = pd.read_csv(_iso)
+        extra["iso"] = [[r.siteID, 1 if r.type == "lake" else 0, r.loc, r.date, round(r.d18OWater, 2), round(r.d2HWater, 1),
+                         1 if r.ice == "under-ice" else 0] for r in _I.itertuples()]
+        extra["isoStats"] = json.load(open(os.path.join(_X, "isotope_stats.json")))
+    _Q = pd.read_csv(os.path.join(_X, "microbe_qpcr.csv"))
+    extra["qpcr"] = [[r.siteID, r.loc, str(r.date)[:10], r.targetGene, float(f"{r.meanCopyNumber:.3g}"), 1 if r.ice == "under-ice" else 0]
+                     for r in _Q.itertuples()]
+    extra["qpcrTests"] = pd.read_csv(os.path.join(_X, "microbe_qpcr_tests.csv")).round(4).to_dict("records")
+    _S = pd.read_csv(os.path.join(_X, "sequencing_inventory.csv"))
+    _S = _S.groupby(["siteID", "date", "kind", "ice"], as_index=False).agg(n=("dnaSampleID", "size"), reads=("reads", "median"),
+                                                                       ok=("qaqcStatus", lambda x: int((x == "Pass").sum())))
+    extra["seq"] = [[r.siteID, str(r.date)[:10], r.kind, 1 if r.ice == "under-ice" else 0, int(r.n),
+                     int(r.reads) if r.reads == r.reads else None, int(r.ok)] for r in _S.itertuples()]
+
+data = {"extra": extra, "ntl": ntl, "landscape": landscape, "cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
 html = open("dashboard_template.html").read().replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":")))
 open("winter_under_ice_dashboard.html", "w").write(html)
 print("wrote winter_under_ice_dashboard.html", round(len(html) / 1024), "KB")

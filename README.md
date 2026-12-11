@@ -55,6 +55,8 @@ Correlations rest on only 9–10 winters, and the black/white split is modelled,
 | `underice_light.py` | Water clarity vs colour at the NEON lakes; under-ice light budget per winter, checked against NEON PAR |
 | `ntl_test.py` | Independent test of the Sentinel-2 ice method on 5 NTL-LTER lakes (needs the EDI knb-lter-ntl.32 CSV in `data/ntl/`) |
 | `landscape_lakes.py` | District inventory of 1,170 lakes (NHD, NLCD, Sentinel-2 colour) and the winter light-limitation hypothesis index |
+| `download_extra.py` | Riparian structure, groundwater and lake water isotopes, surface-water microbe qPCR and sequencing metadata (NEON) |
+| `extra_products.py` | Tidies those products; lake vs groundwater isotopes, protocol-aware under-ice qPCR tests, sequencing inventory |
 | `make_timelapse.py` | True-colour Sentinel-2 time-lapse videos of each lake → `assets/timelapse_<SITE>.mp4` |
 | `build_dashboard.py` + `dashboard_template.html` | Builds `winter_under_ice_dashboard.html` from all of the above |
 | `lake_ice_research_ideas.md` | Literature review, research ideas, findings and next steps |
@@ -102,6 +104,8 @@ The scripts read `~/.neon_token` or `NEON_TOKEN`. **Never commit the token.**
 .venv/bin/python underice_light.py       # clarity vs colour; under-ice light budget
 .venv/bin/python ntl_test.py             # independent test on NTL-LTER lakes (after adding the EDI CSV)
 .venv/bin/python landscape_lakes.py      # district lake inventory + hypothesis map
+.venv/bin/python download_extra.py       # riparian, isotopes, microbes
+.venv/bin/python extra_products.py       # tidy + stats -> data/extra_tidy/
 .venv/bin/python make_timelapse.py       # Sentinel-2 time-lapse videos
 .venv/bin/python build_dashboard.py      # → winter_under_ice_dashboard.html
 ```

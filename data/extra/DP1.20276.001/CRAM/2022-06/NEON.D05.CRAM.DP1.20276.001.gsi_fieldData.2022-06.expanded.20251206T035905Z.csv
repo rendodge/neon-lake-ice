@@ -1,0 +1,2 @@
+uid,domainID,siteID,namedLocation,collectDate,parentSampleID,parentSampleCode,isotopeH2OSampleCond,isotopeH2OSampleID,isotopeH2OSampleCode,processedDateH2OIsotopes,fieldDataQF,remarks
+"13c85df7-d14b-4193-a22c-d68841897dbd","D05","CRAM","CRAM.AOS.groundwater.well.005","2022-06-01T15:37Z","CRAM.W5.20220601",,"Sample condition ok","CRAM.W5.20220601.H2O.1","A00000358474","2022-06-01T18:32Z",,

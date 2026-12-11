@@ -1,0 +1,2 @@
+uid,namedLocation,domainID,siteID,collectDate,laboratoryName,processedDate,dnaSampleID,dnaSampleCode,internalLabID,testProtocolVersion,forwardPrimer,reversePrimer,ampliconConcentration,targetGene,targetSubfragment,qaqcStatus,processedBy,remarks,dataQF
+"9753da38-fd62-4ff0-872a-83c3eb12c5ca","CRAM.AOS.buoy.c0","D05","CRAM","2017-02-07T17:15Z","Battelle Applied Genomics","2018-08-10","CRAM.20170207.AMC.PLANKTON.1-DNA1",,"BMI_Tube1090","BMI_PcrSOP_v1","CCTACGGGNBGCASCAG","GACTACNVGGGTATCTAATCC",2.5,"16S rRNA","v3v4","Pass","rxnG2CiGqmszLx4ecRS4Kg==",,

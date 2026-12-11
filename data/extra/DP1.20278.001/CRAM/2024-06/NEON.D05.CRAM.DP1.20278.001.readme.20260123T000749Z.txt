@@ -1,0 +1,156 @@
+This data package was produced by and downloaded from the National Ecological Observatory Network (NEON). NEON is
+funded by the National Science Foundation (Awards 0653461, 0752017, 1029808, 1138160, 1246537, 1638695, 1638696,
+1724433) and managed cooperatively by Battelle. These data are provided under the terms of the NEON data policy at
+https://www.neonscience.org/data-policy.
+
+DATA PRODUCT INFORMATION
+------------------------
+
+ID: NEON.DOM.SITE.DP1.20278.001
+
+Name: Surface water microbe group abundances
+
+Description: Counts and relative abundances of marker genes from total archaea, bacteria, and fungi observed by qPCR in surface water microbial communities
+
+NEON Science Team Supplier: Aquatic Observation System
+
+Abstract: This data product contains the quality-controlled laboratory data and metadata for NEON's surface water bacterial, archaeal and fungal group abundances analysis, which are derived from surface water microbial sampling. For details, see the user guide, protocols, and science design listed in the Documentation section in this data product's details webpage. Queries for the basic data product package will return laboratory results of gene copy number data. Queries for the expanded package will include two additional tables: a batch-level data and QC results table, and a summary table of the lab methods used for processing and analysis.
+
+Latency:
+The expected time from data and/or sample collection in the field to data publication is as follows, for each of the data tables (in days) in the downloaded data package. See the Data Product User Guide for more information.
+
+mga_swGroupAbundances:  240
+
+mga_batchResults: 14
+
+mga_labSummary: 14
+
+Brief Design Description: Surface water samples for microbial molecular analyses are collected at the same time and location as surface water chemistry samples once per month in wadeable streams (12 times per year) and every-other month in lakes and rivers (6 times per year). In wadeable streams, microbe samples are collected near the downstream S2 sensor location. In lakes and rivers, samples are collected near the buoy sensor set at 1 sampling depth in unstratified systems and up to 3 depths in stratified lakes. Surface water grab samples are filtered on 0.22 um Sterivex capsule filters, capped and flash-frozen in the field. The filters are stored on dry ice in the field and shipped frozen to an analytical facility for DNA extraction, sample preparation and qPCR analysis using primer sets targeting the small subunit of the ribosomal RNA gene operon. Laboratory data are passed through the NEON automated ingest process for QC testing and acceptance, and are published on the NEON data portal.
+
+Brief Study Area Description: Measured at all NEON aquatic sites (wadeable streams, lakes, and non-wadeable streams).
+
+
+Keywords: MGA, aquatic, archaea, archived samples, bacteria, biodiversity, fungi, group abundances, material samples, microbial abundances, plankton, quantitative polymerase chain reaction (qPCR), seston, surface water
+
+
+QUERY INFORMATION
+-----------------
+
+Date-Time for Data Publication: 2025-12-06 18:37 (UTC)
+Start Date-Time for Queried Data: 2024-06-04 15:01 (UTC)
+End Date-Time for Queried Data: 2024-06-04 15:15 (UTC)
+
+Site: CRAM
+Geographic coordinates (lat/long datum): 
+Domain: D05
+
+
+DATA PACKAGE CONTENTS
+---------------------
+
+This folder contains the following documentation files:
+- This readme file: NEON.D05.CRAM.DP1.20278.001.readme.20260123T000749Z.txt
+- Machine-readable metadata file describing the data package: NEON.D05.CRAM.DP1.20278.001.EML.20240604-20240604.20260123T000749Z.xml.
+This file uses the Ecological Metadata Language (EML) schema. Learn more about this specification and tools to parse
+it at https://www.neonscience.org/about/faq.
+- Other related documents are available such as engineering specifications, field protocols, and data processing 
+documentation. Please visit https://data.neonscience.org/data-products/DP1.20278.001 for more information.
+
+
+This folder also contains 3 data files:
+NEON.Battelle_Memorial_Institute.mga_batchResults.20251206T183707Z.csv - Batch-level results of analysis of gene copy number in surface water samples
+NEON.Battelle_Memorial_Institute.mga_labSummary.20251206T183707Z.csv - Summary data on laboratory methods for qPCR results in surface water samples
+NEON.D05.CRAM.DP1.20278.001.mga_swGroupAbundances.2024-06.expanded.20251206T183707Z.csv - Laboratory results of gene copy number data in surface water samples
+
+Basic download package definition: The basic package includes the per sample results as well as batch-level data on methods and QC results.
+
+Expanded download package definition: The expanded package includes the basic package information plus the table `mga_swLabSummary`, which includes summary data describing the long-term methods and equipment used for sample processing and data analysis.
+
+
+FILE NAMING CONVENTIONS
+-----------------------
+
+NEON data files are named using a series of component abbreviations separated by periods. File naming conventions
+for NEON data files differ between NEON science teams. A file will have the same name whether it is accessed via
+NEON's data portal or API. Please visit https://www.neonscience.org/data-formats-conventions for a full description
+of the naming conventions.
+
+ISSUE LOG
+----------
+
+This log provides a list of issues identified during data collection or processing, prior to publication
+of this data package. For a more recent log, please visit this data product's detail page at
+https://data.neonscience.org/data-products/DP1.20278.001.
+
+Issue Date: 2022-09-15
+Issue: Toolik Field Station required a quarantine period prior to starting work in the 2020, 2021, and 2022 field seasons to protect all personnel during the COVID-19 pandemic. This complicated NEON field scheduling logistics, which typically involves repeated travel across the state on short time frames. Consequently, NEON reduced staff traveling to Toolik and was thus unable to complete all planned sampling efforts. Missed data collection events are indicated in data records via the samplingImpractical field.
+    Date Range: 2020-03-23 to 2022-12-31
+    Location(s) Affected: OKSR, TOOK
+Resolution Date: 2022-10-31
+Resolution: The quarantine policy at Toolik Field Station ended after the 2022 field season.
+
+Issue Date: 2022-09-15
+Issue: Severe flooding destroyed several roads into Yellowstone National Park in June 2022, making the YELL and BLDE sites inaccessible to NEON staff. Observational data collection was halted during this time. Canceled data collection events are indicated in data records via the samplingImpractical field.
+    Date Range: 2022-06-12 to 2022-10-31
+    Location(s) Affected: BLDE
+Resolution Date: 2022-10-31
+Resolution: Normal operations resumed on October 31, 2022, when the National Park Service opened a newly constructed road from Gardiner, MT to Mammoth, WY with minimal restrictions. For more details about data impacts, see Data Notification https://www.neonscience.org/impact/observatory-blog/data-impacts-neons-yellowstone-sites-yell-blde-due-catastrophic-flooding-0
+
+Issue Date: 2022-11-15
+Issue: Incorrect namedlocation: The incorrect named location was published for littoral surface water, biological, and sediment sampling at Toolik Lake.
+    Date Range: 2017-01-01 to 2022-10-20
+    Location(s) Affected: TOOK
+Resolution Date: 2022-10-20
+Resolution: Data collected in this data product through the resolution date with **namedLocation** equal to TOOK.AOS.littoral1 was edited to equal TOOK.AOS.littoral3.
+
+Issue Date: 2021-01-06
+Issue: Safety measures to protect personnel during the COVID-19 pandemic resulted in reduced or canceled sampling activities for extended periods at NEON sites. Data availability may be reduced during this time.
+    Date Range: 2020-03-23 to 2021-12-31
+    Location(s) Affected: All
+Resolution Date: 2021-12-31
+Resolution: The primary impact of the pandemic on observational data was reduced data collection. Training procedures and data quality reviews were maintained throughout the pandemic, although some previously in-person training was conducted virtually.  Scheduled measurements and sampling that were not carried out due to COVID-19 or any other causes are indicated in data records via the samplingImpractical data field.
+
+Issue Date: 2020-11-03
+Issue: Inlet Outlet Names: Near-shore sampling locations in all lake sites were named 'inlet' and 'outlet' even if the site was a seepage lake that has no single inlet or outlet.
+    Date Range: 2014-08-01 to 2017-12-31
+    Location(s) Affected: BARC, CRAM, LIRO, PRLA, PRPO, SUGG
+Resolution Date: 2020-12-31
+Resolution: Near-shore collection sites at seepage lakes are now called 'littoral1' and 'littoral2', where 'littoral1' means 'in-shore' and corresponds to previous site name 'inlet' (and any sample names ending with '.in') and 'littoral2' corresponds to previous site name 'outlet' (and any sample names ending with '.ot'). However, as of 2019-01-01, samples for surface water microbial cell counts are now only collected near the buoy sensor set in a deeper water area of seepage lakes and are no longer collected at these near-shore sites.
+
+Issue Date: 2020-11-03
+Issue: Flow-through lakes: Collection sites in the inflow and outflow streams of flow-through lakes were called 'inlet' and 'outlet' respectively.
+    Date Range: 2014-08-01 to 2020-12-31
+    Location(s) Affected: TOOK
+Resolution Date: 2020-12-31
+Resolution: Collection sites in the inflow and outflow streams of flow-through lakes are now called 'inflow' and 'outflow' respectively.
+
+Issue Date: 2020-11-03
+Issue: Spatial sampling at seepage lakes was the same as at flow-through lakes, including the buoy, and two in shore locations
+    Date Range: 2014-08-01 to 2018-01-01
+    Location(s) Affected: BARC, SUGG, CRAM, LIRO, PRLA, PRPO
+Resolution Date: 2018-01-01
+Resolution: Sampling at seepage lakes now only takes place at the buoy, we no longer sample in shore.
+
+
+ADDITIONAL INFORMATION
+----------------------
+
+
+Queries for this data product will return data for selected sites within the specific date range. For each dnaSampleID, there should be one record per target gene in the table `mga_swGroupAbundances`. If the expanded package is selected, tables `mga_batchResults` and `mga_labSummary` will also be downloaded. The table `mga_batchResults` should include one record per analysis batch for a given targetTaxonGroup. Table `mga_labSummary` is a long-term lab summary table describing the specific instruments and methodologies used, with one record per unique set of methods. The labSpecificStartDate and labSpecificEndDate can be used to associate the results with laboratory methods used. Note that both aquatic and soil samples may be analyzed in the same batch and using the same methods. As such, batch and lab summary tables may include data for aquatic and soil samples. Duplicate samples and/or missing data may exist where protocol and/or data entry aberrations have occurred; users should check data carefully for anomalies before joining tables.
+
+NEON DATA POLICY AND CITATION GUIDELINES
+----------------------------------------
+
+A citation statement is available in this data product's detail page at
+https://data.neonscience.org/data-products/DP1.20278.001. Please visit https://www.neonscience.org/data-policy for
+more information about NEON's data policy and citation guidelines.
+
+DATA QUALITY AND VERSIONING
+---------------------------
+
+NEON data are initially published with a status of Provisional, in which updates to data and/or processing
+algorithms will occur on an as-needed basis, and query reproducibility cannot be guaranteed. Once data are published
+as part of a Data Release, they are no longer provisional, and are associated with a stable DOI.
+
+To learn more about provisional versus released data, please visit
+https://www.neonscience.org/data-revisions-releases.

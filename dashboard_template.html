@@ -235,6 +235,35 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
   </div>
 
   <div class="card" style="margin-bottom:16px">
+    <h2>Lakeshore forest: riparian composition and structure (DP1.20275)</h2>
+    <p class="note" id="ripNote"></p>
+    <div class="pair"><div id="ripSpecies"></div><div id="ripLayers"></div></div>
+    <div class="legend" style="margin-top:8px"><span><i style="background:var(--s1);height:9px;width:12px"></i>Crampton (CRAM)</span><span><i style="background:var(--s2);height:9px;width:12px"></i>Little Rock (LIRO)</span></div>
+    <div id="ripConifer"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Water isotopes: lake water vs groundwater (DP1.20276 groundwater, DP1.20206 lake)</h2>
+    <p class="note" id="isoNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton lake water</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock lake water</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--s1);width:7px;height:7px"></i>Crampton wells</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--s2);width:7px;height:7px"></i>Little Rock wells</span><span><i class="dot" style="background:var(--text-primary)"></i>sampled under ice (dark ring)</span></div>
+    <div class="pair"><div id="isoDual"></div><div id="isoSeries"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Microbes in the surface water: qPCR group abundances (DP1.20278)</h2>
+    <p class="note" id="qpcrNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--text-primary);width:7px;height:7px"></i>sampled under ice</span></div>
+    <div class="pair"><div id="qpcr16S"></div><div id="qpcrITS"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Microbial DNA sequencing: what exists for each lake (DP1.20281 metagenomes, DP1.20282 16S/ITS marker genes)</h2>
+    <p class="note" id="seqNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s3)"></i>open water</span><span><i class="dot" style="background:var(--s7)"></i>under ice</span><span>dot size = median reads per sample, scaled within each row type</span></div>
+    <div id="seqTimeline"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
     <h2>Ice thickness vs cold and snow, one dot per NEON field visit</h2>
     <p class="note" id="thickNote"></p>
     <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i style="background:var(--axis)"></i>Stefan's law fit</span></div>
@@ -339,7 +368,7 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
     </div>
   </div>
 
-  <footer>Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature), DP1.20163.001 (algae chemistry), DP1.20093.001 (surface water chemistry), DP1.20002.001 (lakeshore camera images, via PhenoCam). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
+  <footer>Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature), DP1.20163.001 (algae chemistry), DP1.20093.001 (surface water chemistry), DP1.20002.001 (lakeshore camera images, via PhenoCam), DP1.20275.001 (riparian composition and structure), DP1.20276.001 and DP1.20206.001 (water isotopes, groundwater and lake), DP1.20278.001 (surface water microbe group abundances), DP1.20281.001 and DP1.20282.001 (surface water microbe metagenome and marker gene sequence metadata). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
 </div></div>
 <div id="tip" role="tooltip"></div>
 <script>
@@ -875,6 +904,134 @@ function chemCharts() {
   });
 }
 
+// ---------- riparian, isotopes, microbes (extra_products.py) ----------
+const isoDate = s => { const [y, m, d] = s.split("-").map(Number); return y + (Date.UTC(y, m - 1, d) - Date.UTC(y, 0, 1)) / 864e5 / 365.25; };
+function dotsTip(c, html) { c.addEventListener("mousemove", ev => showTip(ev, html)); c.addEventListener("mouseleave", hideTip); }
+
+function ripCharts() {
+  const X = DATA.extra; if (!X || !X.rip) return;
+  const R = X.rip, C = R.CRAM, L = R.LIRO;
+  const top = s => { const sp = R[s].species.filter(d => d[0] !== "unrecorded"); return sp; };
+  const ct = C.conifer_tau_p, lt = L.conifer_tau_p;
+  document.getElementById("ripNote").innerHTML = `NEON field crews score 10 fixed points around each lake's shore once a year (Crampton ${C.years[0]}–${C.years[1]}, Little Rock ${L.years[0]}–${L.years[1]}): the dominant tree species and the cover of each vegetation layer, recorded in classes (0, 0–10, 10–40, 40–75, >75%; plotted at class midpoints). <b>Crampton's shore is hemlock-dominated</b> (eastern hemlock is the dominant species at ${C.species.find(d => d[0].startsWith("Tsuga"))[1]}% of point-years) with heavier big-tree canopy over the water's edge (mean ${C.layers[0][1]}% vs ${L.layers[0][1]}%, Mann–Whitney p = ${R.big_tree_mwu_p.toFixed(3)}). <b>Little Rock's shore is pine–maple–oak</b> with more shrubs. Dense evergreen shoreline canopy is what shelters a lake from wind, which links to the snow-on-ice and white-ice results above. Year to year, the conifer-dominated share of points changed at Little Rock (Kendall τ = ${lt[0]}, p = ${lt[1]}) but not at Crampton (τ = ${ct[0]}, p = ${ct[1]}). These are visual calls by changing crews, so treat that trend as observer variation until checked against plot data. Roads, boat ramps or buildings appear at ${C.human_pct}% (Crampton) and ${L.human_pct}% (Little Rock) of point-years.`;
+  // species bars, both lakes, top 7 named species each (union)
+  const names = [...new Set([...top("CRAM").slice(0, 6), ...top("LIRO").slice(0, 6)].map(d => d[0]))];
+  const val = (s, n) => (R[s].species.find(d => d[0] === n) || [n, 0])[1];
+  names.sort((a, b) => (val("CRAM", b) + val("LIRO", b)) - (val("CRAM", a) + val("LIRO", a)));
+  const rowH = 26, f = frame(document.getElementById("ripSpecies"), 500, 40 + names.length * rowH + 30, {l: 150, r: 40, t: 30, b: 30});
+  el("text", {x: f.x0, y: 14, class: "title"}, f.svg).textContent = "Dominant shoreline species (% of point-years)";
+  const xm = Math.max(...names.flatMap(n => [val("CRAM", n), val("LIRO", n)]));
+  const x = lin(0, Math.ceil(xm / 10) * 10, f.x0, f.x1);
+  for (const t of niceTicks(0, Math.ceil(xm / 10) * 10, 4)) { el("line", {x1: x(t), x2: x(t), y1: f.y0, y2: f.y1, stroke: "var(--grid)"}, f.svg); el("text", {x: x(t), y: f.y1 + 14, "text-anchor": "middle"}, f.svg).textContent = t + "%"; }
+  names.forEach((n, k) => {
+    const yc = f.y0 + k * rowH + 4;
+    el("text", {x: f.x0 - 8, y: yc + 13, "text-anchor": "end", "font-style": "italic"}, f.svg).textContent = n;
+    SITES.forEach((s, j) => {
+      const v = val(s, n), r = el("rect", {x: f.x0, y: yc + j * 10, width: Math.max(1, x(v) - f.x0), height: 9, rx: 2, fill: SITE_VAR[s]}, f.svg);
+      dotsTip(r, `<b>${SITE_NAME[s]}</b><br><i>${n}</i> dominant at ${v}% of shoreline point-years`);
+    });
+  });
+  // vegetation layers
+  const layers = C.layers.map(d => d[0]);
+  const g = frame(document.getElementById("ripLayers"), 500, 40 + layers.length * rowH + 30, {l: 130, r: 40, t: 30, b: 30});
+  el("text", {x: g.x0, y: 14, class: "title"}, g.svg).textContent = "Mean cover by vegetation layer (%)";
+  const xl = lin(0, 70, g.x0, g.x1);
+  for (const t of [0, 20, 40, 60]) { el("line", {x1: xl(t), x2: xl(t), y1: g.y0, y2: g.y1, stroke: "var(--grid)"}, g.svg); el("text", {x: xl(t), y: g.y1 + 14, "text-anchor": "middle"}, g.svg).textContent = t + "%"; }
+  layers.forEach((n, k) => {
+    const yc = g.y0 + k * rowH + 4;
+    el("text", {x: g.x0 - 8, y: yc + 13, "text-anchor": "end"}, g.svg).textContent = n;
+    SITES.forEach((s, j) => { const v = R[s].layers[k][1], r = el("rect", {x: g.x0, y: yc + j * 10, width: Math.max(1, xl(v) - g.x0), height: 9, rx: 2, fill: SITE_VAR[s]}, g.svg); dotsTip(r, `<b>${SITE_NAME[s]}</b> · ${n}<br>mean cover ${v}% (class midpoints)`); });
+  });
+  // conifer share + big-tree cover by year
+  const h = frame(document.getElementById("ripConifer"), 1040, 190, {l: 50, r: 20, t: 28, b: 28});
+  el("text", {x: h.x0, y: 14, class: "title"}, h.svg).textContent = "Share of shoreline points where a conifer is dominant, by year";
+  const xs = lin(2014.5, 2025.5, h.x0, h.x1), y = lin(0, 100, h.y1, h.y0);
+  yAxis(h, [0, 25, 50, 75, 100], y, "", v => v + "%");
+  xTicks(h, Array.from({length: 11}, (_, i) => [2015 + i, String(2015 + i)]), xs, h.y1);
+  SITES.forEach(s => {
+    const pts = R[s].conifer_by_year.filter(d => d[1] != null);
+    el("polyline", {points: pts.map(d => `${xs(d[0])},${y(d[1])}`).join(" "), fill: "none", stroke: SITE_VAR[s], "stroke-width": 2}, h.svg);
+    for (const d of pts) dotsTip(el("circle", {cx: xs(d[0]), cy: y(d[1]), r: 4.5, fill: SITE_VAR[s]}, h.svg), `<b>${SITE_NAME[s]} ${d[0]}</b><br>conifer dominant at ${d[1]}% of ${d[4]} recorded points<br>big-tree cover ${d[2]}% · small-tree cover ${d[3]}%`);
+  });
+}
+
+function isoCharts() {
+  const X = DATA.extra; if (!X || !X.iso) return;
+  const S = X.isoStats, I = X.iso, C = S.CRAM, L = S.LIRO;
+  const pf = p => p == null ? "–" : p < 0.001 ? "< 0.001" : p.toFixed(3);
+  document.getElementById("isoNote").innerHTML = `δ¹⁸O and δ²H measure how much of the heavy oxygen and hydrogen isotopes a water sample holds, in ‰ relative to ocean water. Rain and snow fall near the <b>global meteoric water line</b> (δ²H = 8·δ¹⁸O + 10, grey). When a lake evaporates it loses light water first, so lake water drifts right and below the line along a shallower <b>evaporation line</b>. Groundwater from wells around each lake (hollow dots) stays near precipitation values (Crampton ${C.gw_d18O}‰, Little Rock ${L.gw_d18O}‰ δ¹⁸O). Both lakes are strongly evaporated: mean δ¹⁸O is ${C.lake_d18O}‰ (Crampton) and ${L.lake_d18O}‰ (Little Rock), with evaporation-line slopes of ${C.lel_slope} and ${L.lel_slope}. <b>${L.lake_d18O > C.lake_d18O ? "Little Rock" : "Crampton"} is the more evaporated lake</b>, as expected for a seepage lake fed mostly by rain and groundwater with no inflowing stream. Evaporation stops under the ice, yet lake water stays just as enriched: the winter water column carries the previous summer's evaporation signal, and groundwater inflow is too small to shift it. Lake δ¹⁸O under ice averaged ${C.underice_d18O ?? "–"}‰ vs ${C.open_d18O}‰ open water at Crampton (p = ${pf(C.ice_p)}, n = ${C.n_ui}) and ${L.underice_d18O ?? "–"}‰ vs ${L.open_d18O}‰ at Little Rock (p = ${pf(L.ice_p)}, n = ${L.n_ui}).`;
+  const xs = I.map(d => d[4]), ys = I.map(d => d[5]);
+  const xr = [Math.floor(Math.min(...xs)) - 0.5, Math.ceil(Math.max(...xs)) + 0.5], yr = [Math.floor(Math.min(...ys) / 5) * 5 - 5, Math.ceil(Math.max(...ys) / 5) * 5 + 5];
+  const f = frame(document.getElementById("isoDual"), 500, 356, {l: 50, r: 14, t: 44, b: 36});
+  el("text", {x: f.x0, y: 14, class: "title"}, f.svg).textContent = "Dual-isotope plot (each dot one sample)";
+  const x = lin(xr[0], xr[1], f.x0, f.x1), y = lin(yr[0], yr[1], f.y1, f.y0);
+  yAxis(f, niceTicks(yr[0], yr[1], 5), y, "δ²H (‰)");
+  xTicks(f, niceTicks(xr[0], xr[1], 6).map(v => [v, String(v)]), x, f.y1);
+  el("text", {x: f.x1, y: f.y1 + 30, "text-anchor": "end"}, f.svg).textContent = "δ¹⁸O (‰)";
+  el("line", {x1: x(xr[0]), y1: y(8 * xr[0] + 10), x2: x(xr[1]), y2: y(8 * xr[1] + 10), stroke: "var(--axis)", "stroke-width": 2, "stroke-dasharray": "5 4"}, f.svg);
+  { const xl = Math.min(xr[1], (yr[1] - 12) / 8); el("text", {x: x(xl) - 6, y: y(8 * xl + 10) + 4, "text-anchor": "end"}, f.svg).textContent = "global meteoric water line"; }
+  for (const s of SITES) { const st = S[s]; if (st.lel_slope == null) continue; const pts = I.filter(d => d[0] === s && d[1]); const a = Math.min(...pts.map(d => d[4])), b = Math.max(...pts.map(d => d[4])); el("line", {x1: x(a), y1: y(st.lel_int + st.lel_slope * a), x2: x(b), y2: y(st.lel_int + st.lel_slope * b), stroke: SITE_VAR[s], "stroke-width": 1.5}, f.svg); }
+  const ser = frame(document.getElementById("isoSeries"), 500, 356, {l: 46, r: 14, t: 44, b: 36});
+  el("text", {x: ser.x0, y: 14, class: "title"}, ser.svg).textContent = "δ¹⁸O over time: lake water vs groundwater";
+  const t0 = 2015.5, t1 = 2027, xt = lin(t0, t1, ser.x0, ser.x1), yt = lin(xr[0], xr[1], ser.y1, ser.y0);
+  yAxis(ser, niceTicks(xr[0], xr[1], 5), yt, "δ¹⁸O (‰)");
+  xTicks(ser, [2016, 2018, 2020, 2022, 2024, 2026].map(v => [v, String(v)]), xt, ser.y1);
+  for (const d of [...I].sort((a, b) => a[1] - b[1])) {
+    const [s, lake, loc, date, o, h2, ice] = d, col = SITE_VAR[s];
+    const attrs = lake ? {r: 3.5, fill: col, stroke: ice ? "var(--text-primary)" : "none", "stroke-width": 1.5} : {r: 3.5, fill: "var(--surface-1)", stroke: col, "stroke-width": 1.5};
+    const tipH = `<b>${SITE_NAME[s]}</b> · ${lake ? "lake, " + loc : "groundwater " + loc}<br>${dateLabel(date)}${ice ? " · under ice" : ""}<br>δ¹⁸O ${o}‰ · δ²H ${h2}‰ · d-excess ${(h2 - 8 * o).toFixed(1)}‰`;
+    dotsTip(el("circle", {cx: x(o), cy: y(h2), ...attrs}, f.svg), tipH);
+    dotsTip(el("circle", {cx: xt(isoDate(date)), cy: yt(o), ...attrs, r: 3}, ser.svg), tipH);
+  }
+}
+
+function qpcrCharts() {
+  const X = DATA.extra; if (!X || !X.qpcr) return;
+  const T = X.qpcrTests, tf = (s, v) => T.find(r => r.site === s && r.var === v);
+  const desc = (s, v) => { const r = tf(s, v); return r ? `${fmt(r.fold, 2)}× (p = ${r.p.toFixed(2)}, ${r.n_under} under-ice vs ${r.n_open} open-water samples)` : "–"; };
+  document.getElementById("qpcrNote").innerHTML = `NEON filters surface water (buoy and littoral stations) and measures, by quantitative PCR, how many copies of the bacterial+archaeal 16S rRNA gene and the fungal ITS region are in each nanogram of extracted DNA. The values are per ng of DNA, not per litre of water, so they show community make-up (how bacterial vs fungal the DNA is) more than total biomass. Bacteria and archaea outnumber fungi by about 1,000–10,000×. <b>The step up in late 2018 is a lab change, not the lakes</b>: the qPCR method moved from SOP v6 to v7 in November 2018 (dashed line), and median copies per ng rose roughly 10–20×. So under-ice samples are compared with open-water samples analysed under the same protocol version. <b>Under-ice samples do not stand out</b>. Relative to open water, 16S was ${desc("CRAM", "16S")} at Crampton and ${desc("LIRO", "16S")} at Little Rock. Fungi (ITS): ${desc("CRAM", "ITS")} and ${desc("LIRO", "ITS")}. None of these differences is significant. Under-ice samples are few (one February visit a year), so only large differences could be detected.`;
+  for (const [gene, host, title] of [["16S", "qpcr16S", "Bacteria + archaea (16S copies per ng DNA, log scale)"], ["ITS", "qpcrITS", "Fungi (ITS copies per ng DNA, log scale)"]]) {
+    const pts = X.qpcr.filter(d => d[3] === gene && d[4] > 0);
+    const lv = pts.map(d => Math.log10(d[4])), lo = Math.floor(Math.min(...lv)), hi = Math.ceil(Math.max(...lv));
+    const f = frame(document.getElementById(host), 500, 316, {l: 52, r: 14, t: 44, b: 30});
+    el("text", {x: f.x0, y: 14, class: "title"}, f.svg).textContent = title;
+    const x = lin(2015.5, 2026, f.x0, f.x1), y = lin(lo, hi, f.y1, f.y0);
+    yAxis(f, Array.from({length: hi - lo + 1}, (_, i) => lo + i), y, "", v => v >= 3 ? `10${"⁰¹²³⁴⁵⁶⁷⁸⁹"[v]}` : String(10 ** v));
+    xTicks(f, [2016, 2018, 2020, 2022, 2024, 2026].map(v => [v, String(v)]), x, f.y1);
+    const xp = x(isoDate("2018-11-01"));
+    el("line", {x1: xp, x2: xp, y1: f.y0, y2: f.y1, stroke: "var(--text-secondary)", "stroke-dasharray": "4 3"}, f.svg);
+    el("text", {x: xp - 4, y: f.y1 - 6, "text-anchor": "end"}, f.svg).textContent = "lab SOP v6 → v7";
+    for (const d of [...pts].sort((a, b) => a[5] - b[5])) {
+      const [s, loc, date, , v, ice] = d;
+      dotsTip(el("circle", {cx: x(isoDate(date)), cy: y(Math.log10(v)), r: ice ? 4 : 3, fill: ice ? "var(--surface-1)" : SITE_VAR[s], stroke: ice ? "var(--text-primary)" : "none", "stroke-width": 2, "fill-opacity": ice ? 1 : 0.75}, f.svg),
+        `<b>${SITE_NAME[s]}</b> · ${loc}<br>${dateLabel(date)}${ice ? " · <b>under ice</b>" : ""}<br>${fmt(v, 1)} ${gene} copies per ng DNA`);
+    }
+  }
+}
+
+function seqChart() {
+  const X = DATA.extra; if (!X || !X.seq) return;
+  const rows = []; for (const s of SITES) for (const k of ["16S amplicon", "ITS amplicon", "metagenome"]) rows.push([s, k]);
+  const cnt = (s, k, ice) => X.seq.filter(d => d[0] === s && d[2] === k && (ice == null || d[3] === ice)).reduce((a, d) => a + d[4], 0);
+  const meds = k => { const r = X.seq.filter(d => d[2] === k && d[5]).map(d => d[5]).sort((a, b) => a - b); return r.length ? r[Math.floor(r.length / 2)] : null; };
+  document.getElementById("seqNote").innerHTML = `These two products are DNA sequence files, not finished numbers. <b>Marker-gene sequencing</b> reads one barcode gene (16S for bacteria and archaea, ITS for fungi) in each sample, giving <i>who is there</i>. <b>Metagenomes</b> read all DNA, giving <i>what they can do</i> (genes for methane cycling, nitrogen fixation, light harvesting and so on). NEON publishes the raw FASTQ files (on NEON storage and NCBI SRA) plus per-sample sequencing metadata. Turning them into taxa or gene counts is a bioinformatics step (e.g. DADA2 for amplicons) not yet run here. This chart shows what is available: ${cnt("CRAM", "16S amplicon")} Crampton and ${cnt("LIRO", "16S amplicon")} Little Rock 16S samples, of which <b>${cnt("CRAM", "16S amplicon", 1)} and ${cnt("LIRO", "16S amplicon", 1)} were collected under the ice</b>. Metagenomes are summer-only (${cnt("CRAM", "metagenome")} and ${cnt("LIRO", "metagenome")} samples). Median filtered reads per sample: 16S ${fmt(meds("16S amplicon"), 0)}, ITS ${fmt(meds("ITS amplicon"), 0)}, metagenome ${fmt(meds("metagenome"), 0)}. The three <b>benthic</b> microbe products (DP1.20277, 20279, 20280) are collected only at stream sites, so none exist for these lakes.`;
+  const rowH = 34, f = frame(document.getElementById("seqTimeline"), 1040, 30 + rows.length * rowH + 30, {l: 190, r: 20, t: 20, b: 30});
+  const x = lin(2015.4, 2027, f.x0, f.x1);
+  xTicks(f, Array.from({length: 12}, (_, i) => [2015 + i, String(2015 + i)]), x, f.y1);
+  for (let yv = 2016; yv <= 2026; yv++) el("line", {x1: x(yv), x2: x(yv), y1: f.y0, y2: f.y1, stroke: "var(--grid)"}, f.svg);
+  const rmax = k => Math.max(...X.seq.filter(d => d[2] === k).map(d => d[5] || 0));
+  rows.forEach(([s, k], i) => {
+    const yc = f.y0 + i * rowH + rowH / 2;
+    el("text", {x: f.x0 - 10, y: yc + 4, "text-anchor": "end", fill: SITE_VAR[s]}, f.svg).textContent = `${s} · ${k}`;
+    el("line", {x1: f.x0, x2: f.x1, y1: yc, y2: yc, stroke: "var(--grid)"}, f.svg);
+    for (const d of X.seq.filter(q => q[0] === s && q[2] === k)) {
+      const [, date, , ice, n, reads, ok] = d, r = reads ? 2.5 + 6 * Math.sqrt(reads / rmax(k)) : 2.5;
+      dotsTip(el("circle", {cx: x(isoDate(date)), cy: yc, r, fill: ice ? "var(--s7)" : "var(--s3)", "fill-opacity": 0.8, stroke: "var(--surface-1)", "stroke-width": 1}, f.svg),
+        `<b>${SITE_NAME[s]}</b> · ${k}<br>${dateLabel(date)}${ice ? " · <b>under ice</b>" : ""}<br>${n} sample${n > 1 ? "s" : ""} (${ok} passed QC)<br>median ${reads ? fmt(reads, 0) : "–"} reads`);
+    }
+  });
+}
+
 // ---------- ice model explainer: calibrated parameters ----------
 function modelParams() {
   const C = DATA.whiteCal; if (!C) return;
@@ -1117,6 +1274,10 @@ whiteCharts();
 whiteFtCharts();
 chemCharts();
 algaeCharts();
+ripCharts();
+isoCharts();
+qpcrCharts();
+seqChart();
 ftColumns();
 visitDots("ice", 3, "ice (m)");
 visitDots("snow", 4, "snow (m)");

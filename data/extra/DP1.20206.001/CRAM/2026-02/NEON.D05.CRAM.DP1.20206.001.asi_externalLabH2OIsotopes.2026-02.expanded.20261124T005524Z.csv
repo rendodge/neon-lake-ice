@@ -1,0 +1,2 @@
+uid,domainID,siteID,namedLocation,collectDate,analysisDate,isotopeH2OSampleID,isotopeH2OSampleCode,instrumentSN,d18OWater,d2HWater,d18OsdWater,d2HsdWater,d18OWaterUncert,d2HWaterUncert,isotopeH2OExternalLabQF,laboratoryName,analyzedBy,sampleCondition,externalRemarks,externalLabDataQF
+"61d2434b-843f-471a-9f7e-4fe75a7bccae","D05","CRAM","CRAM.AOS.buoy.c0","2026-02-04","2026-06-09","CRAM.C0.20260204.H2O.1","A00000478264","HIDS2046",-4.42,-46.95,,,0.05,0.34,0,"SIRFER Lab at University of Utah","Lit1zlULVfsKgKJyADVsp6PouMW1B+9E","OK",,

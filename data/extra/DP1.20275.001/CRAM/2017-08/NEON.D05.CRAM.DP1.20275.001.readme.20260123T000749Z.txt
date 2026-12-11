@@ -1,0 +1,191 @@
+This data package was produced by and downloaded from the National Ecological Observatory Network (NEON). NEON is
+funded by the National Science Foundation (Awards 0653461, 0752017, 1029808, 1138160, 1246537, 1638695, 1638696,
+1724433) and managed cooperatively by Battelle. These data are provided under the terms of the NEON data policy at
+https://www.neonscience.org/data-policy.
+
+DATA PRODUCT INFORMATION
+------------------------
+
+ID: NEON.DOM.SITE.DP1.20275.001
+
+Name: Riparian composition and structure
+
+Description: Assessment of riparian vegetation composition and physical structure in lakes, non-wadeable streams, and wadeable streams
+
+NEON Science Team Supplier: Aquatic Observation System
+
+Abstract: This data product contains the quality-controlled, native sampling resolution data from the composition and structure components of NEON's riparian habitat assessment protocol. This protocol provides a rapid estimate of the riparian vegetation, human impacts, and bank characteristics at NEON Aquatic lakes, rivers, and streams. For additional details, see protocol [NEON.DOC. 003826] (http://data.neonscience.org/api/v0/documents/NEON.DOC.003826vB): AOS Protocol and Procedure: Riparian Habitat Assessment and science design [NEON.DOC.001152](http://data.neonscience.org/api/v0/documents/NEON.DOC.001152vA): Aquatic Sampling Design.
+
+Latency:
+The expected time from data and/or sample collection in the field to data publication is as follows, for each of the data tables (in days) in the downloaded data package. See the Data Product User Guide for more information.
+
+rip_assessment:  30
+
+rip_identificationHistory: 10
+
+Brief Design Description: Each aquatic site is surveyed once per year within the site-specific peak greenness window. Ten riparian transects are evenly distributed throughout the 1km wadeable stream biological sampling reach. At lake sites, 10 evenly spaced transects are established around the lake perimeter. Large river sites include 5 right bank and 5 left bank transects that are evenly spaced throughout the 1km reach. At each transect the physical habitat is characterized including vegetation structure and composition, dominant plant species, bank characteristics including bank angle, revetment, and bank texture.
+
+Brief Study Area Description: Riparian composition and structure are measured at all NEON aquatic sites.
+
+Sensor(s): NA
+
+Keywords: RIP, bank angle, bank texture, bedrock, biodiversity, canopy, clay, cobble, diameter at breast height (DBH), dominant vegetation, gravel, ground cover, lakes, plants, revetment, riparian, rivers, sand, silt, streams, transect, understory, vegetation
+
+
+QUERY INFORMATION
+-----------------
+
+Date-Time for Data Publication: 2025-12-22 23:26 (UTC)
+Start Date-Time for Queried Data: 2017-08-17 14:48 (UTC)
+End Date-Time for Queried Data: 2017-08-17 14:54 (UTC)
+
+Site: CRAM
+Geographic coordinates (lat/long datum): 
+Domain: D05
+
+
+DATA PACKAGE CONTENTS
+---------------------
+
+This folder contains the following documentation files:
+- This readme file: NEON.D05.CRAM.DP1.20275.001.readme.20260123T000749Z.txt
+- Machine-readable metadata file describing the data package: NEON.D05.CRAM.DP1.20275.001.EML.20170817-20170817.20260123T000749Z.xml.
+This file uses the Ecological Metadata Language (EML) schema. Learn more about this specification and tools to parse
+it at https://www.neonscience.org/about/faq.
+- Other related documents are available such as engineering specifications, field protocols, and data processing 
+documentation. Please visit https://data.neonscience.org/data-products/DP1.20275.001 for more information.
+
+
+This folder also contains 1 data files:
+NEON.D05.CRAM.DP1.20275.001.rip_assessment.2017-08.basic.20251222T232624Z.csv - Riparian Assessment at Aquatic Sites per transect
+
+Basic download package definition: The basic file contains all measurements. An expanded download package is not available for this product.
+
+
+
+FILE NAMING CONVENTIONS
+-----------------------
+
+NEON data files are named using a series of component abbreviations separated by periods. File naming conventions
+for NEON data files differ between NEON science teams. A file will have the same name whether it is accessed via
+NEON's data portal or API. Please visit https://www.neonscience.org/data-formats-conventions for a full description
+of the naming conventions.
+
+ISSUE LOG
+----------
+
+This log provides a list of issues identified during data collection or processing, prior to publication
+of this data package. For a more recent log, please visit this data product's detail page at
+https://data.neonscience.org/data-products/DP1.20275.001.
+
+Issue Date: 2025-09-04
+Issue: namedLocation order reversed: The riparian namedLocation's naming convention is reversed at REDB and SUGG. Normally points are ordered downstream to upstream along reaches or clockwise at lake sites. However, at REDB point 10 is the furthest downstream and point 1 is the furthest upstream while at SUGG the points are ordered counter clockwise.
+    Date Range: 2015-07-01 to 2025-12-31
+    Location(s) Affected: REDB, SUGG
+Resolution Date: 2025-12-31
+Resolution: All SUGG namedLocation values have been updated to match the standard naming convention in provisional data as of September 15, 2025. All SUGG and REDB namedLocation values will be resolved in the 2026 data release onward.
+
+Issue Date: 2025-10-30
+Issue: Coordinate locations incorrect: Points 1, 10, 5, and 6, which are identified as the site boundaries for riparian sampling in rivers, have not been sampled at the same coordinates in the data. Since 2021, riparian measurements had been taken 100 meters downstream from points 5 and 6, and 100 meters upstream from points 1 and 10.
+    Date Range: 2021-01-01 to 2025-12-31
+    Location(s) Affected: TOMB, BLWA
+Resolution Date: 2025-12-31
+Resolution: Coordinates have been corrected to match where sampling has occurred since 2021 and will be available in RELEASE-2026 and all subsequent releases.
+
+Issue Date: 2025-11-25
+Issue: Identification history: updates to taxonomic determinations were not previously tracked.
+    Date Range: 2015-01-01 to 2025-11-25
+    Location(s) Affected: All
+Resolution Date: 2025-12-31
+Resolution: In provisional data, RELEASE-2026, and all subsequent releases, if taxonomic determinations are updated for any records, past determinations are archived in the rip_identificationHistory table, where the archived determinations are linked to current records using identificationHistoryID.
+
+Issue Date: 2024-09-26
+Issue: Transect size and densiometer reading change: The transect size and data collected from BLWA, TOMB, and FLNT river sites were not aligned with the National Aquatic Resource Surveys (NARS) from the Ecological Protection Agency (EPA).
+    Date Range: 2020-01-01 to 2024-09-19
+    Location(s) Affected: BLWA, FLNT, TOMB
+Resolution Date: 2024-09-19
+Resolution: The transect size was modified and densiometer readings were added to sampling at the BLWA, TOMB, and FLNT river sites. This was done to align NEON’s protocol more closely with the NARS protocols used by EPA and other affiliated state agencies. These updates make the river reach-level riparian metrics more directly comparable with other national and state-level data products.
+
+Issue Date: 2023-05-09
+Issue: D01 state-level taxa obfuscation: Prior to the 2024 data release, publication of species identifications were obfuscated to a higher taxonomic rank when the taxon was found to be listed as threatened, endangered, or sensitive by any state within the domain. Obfuscating state-listed taxa across an entire domain has created challenges for data users studying biodiversity.
+    Date Range: 2012-01-01 to 2023-04-25
+    Location(s) Affected: D01
+Resolution Date: 2023-12-31
+Resolution: To reduce the number of records in which taxonomic identifications are obfuscated in D01, the state-level obfuscation routine has been applied to data using site-level granularity as of 25 April 2023. Previously published data have been reprocessed using the more precise obfuscation routine for the 2024 data release and onward. Federally listed threatened and endangered or sensitive species remain obfuscated at all sites.
+
+Issue Date: 2022-09-15
+Issue: Toolik Field Station required a quarantine period prior to starting work in the 2020, 2021, and 2022 field seasons to protect all personnel during the COVID-19 pandemic. This complicated NEON field scheduling logistics, which typically involves repeated travel across the state on short time frames. Consequently, NEON reduced staff traveling to Toolik and was thus unable to complete all planned sampling efforts. Missed data collection events are indicated in data records via the samplingImpractical field.
+    Date Range: 2020-03-23 to 2022-12-31
+    Location(s) Affected: OKSR, TOOK
+Resolution Date: 2022-10-31
+Resolution: The quarantine policy at Toolik Field Station ended after the 2022 field season.
+
+Issue Date: 2022-09-15
+Issue: Severe flooding destroyed several roads into Yellowstone National Park in June 2022, making the YELL and BLDE sites inaccessible to NEON staff. Observational data collection was halted during this time. Canceled data collection events are indicated in data records via the samplingImpractical field.
+    Date Range: 2022-06-12 to 2022-10-31
+    Location(s) Affected: BLDE
+Resolution Date: 2022-10-31
+Resolution: Normal operations resumed on October 31, 2022, when the National Park Service opened a newly constructed road from Gardiner, MT to Mammoth, WY with minimal restrictions. For more details about data impacts, see Data Notification https://www.neonscience.org/impact/observatory-blog/data-impacts-neons-yellowstone-sites-yell-blde-due-catastrophic-flooding-0
+
+Issue Date: 2021-01-06
+Issue: Safety measures to protect personnel during the COVID-19 pandemic resulted in reduced or canceled sampling activities for extended periods at NEON sites. Data availability may be reduced during this time.
+    Date Range: 2020-03-23 to 2021-12-31
+    Location(s) Affected: All
+Resolution Date: 2021-12-31
+Resolution: The primary impact of the pandemic on observational data was reduced data collection. Training procedures and data quality reviews were maintained throughout the pandemic, although some previously in-person training was conducted virtually.  Scheduled measurements and sampling that were not carried out due to COVID-19 or any other causes are indicated in data records via the samplingImpractical data field.
+
+Issue Date: 2021-12-09
+Issue: State-level taxa obfuscation: Prior to the 2022 data release, publication of species identifications were obfuscated to a higher taxonomic rank when the taxon was found to be listed as threatened, endangered, or sensitive at the state level where the observation was recorded. Obfuscating state-listed taxa has created challenges for data users studying biodiversity.
+    Date Range: 2012-01-01 to 2021-12-31
+    Location(s) Affected: All
+Resolution Date: 2021-12-31
+Resolution: The state-level obfuscation routine was removed from the data publication process at all locations excluding sites located in D01 and D20. Data have been reprocessed to remove the obfuscation of state-listed taxa. Federally listed threatened and endangered or sensitive species remain obfuscated at all sites and sensitive species remain redacted at National Park sites.
+
+Issue Date: 2021-12-03
+Issue: PRLA shoreline access: Due to permitting constraints limiting access to a portion of the shoreline at PRLA, prior to 2021 riparain surveys do not include a large portion of the western lobe of the lake.
+    Date Range: 2012-01-01 to 2020-12-31
+    Location(s) Affected: PRLA
+Resolution Date: 2021-12-01
+Resolution: Subsequent assessment of the permitting impacts have enabled NEON to collect data within the lake when it does not require leaving the water. A new riparian point was created, and this portion of the riparian shoreline is surveyed without leaving the boat.
+
+Issue Date: 2020-10-20
+Issue: Missed riparian sampling: Before 2020, no mechanism was in place to record the reason for delayed or missed riparian sampling bouts.
+    Date Range: 2015-04-01 to 2020-04-01
+    Location(s) Affected: All Aquatic Sites
+Resolution Date: 2020-04-01
+Resolution: The field **samplingImpractical** was added to the data to allow for the generation of a record when a transect or entire suite could not be sampled for a particular bout and year. If field sampling was not possible **samplingImpractical** is populated for each transect that could not be sampled.
+
+Issue Date: 2020-10-20
+Issue: Poor interannual repeatability for riparian composition data. Plot size reduced to make visual assessment more accurate and repeatable, and in-line with the U.S. EPA's Statewide Riparian Mapping protocol.
+    Date Range: 2015-04-01 to 2020-04-01
+    Location(s) Affected: All Aquatic Sites
+Resolution Date: 2020-04-01
+Resolution: At wadeable streams plot size was reduced from 20X50m to 10X10m, at lakes and rivers from 20X50m to 10m in width to 15m in length, starting in 2020-04-01.
+
+
+ADDITIONAL INFORMATION
+----------------------
+
+Protection of species of concern: At most sites, taxonomic IDs of species of concern have been 'fuzzed',
+i.e., reported at a higher taxonomic rank than the raw data, to avoid publishing locations of sensitive species. For
+a few sites with stricter regulations (e.g., Great Smoky Mountains National Park (GRSM)), records for species of
+concern are not published.
+
+Queries for this data product will return all data for `rip_assessment` that was collected during the site(s) and date range specified. The protocol dictates that at lakes and rivers each riparian point has one observation per year and at streams each riparian transect has 2 observations per year (one each at left and right banks). Duplicates may exist where protocol and/or data entry aberrations have occurred; users should check data carefully for anomalies before analyzing data. Taxonomic IDs of species of concern have been 'fuzzed'; see data package readme files for more information.  If taxonomic determinations have been updated for any records in  `rip_assessment` past determinations are archived in the `rip_identificationHistory` table, where the archived determinations are linked to current records using identificationHistoryID.
+
+NEON DATA POLICY AND CITATION GUIDELINES
+----------------------------------------
+
+A citation statement is available in this data product's detail page at
+https://data.neonscience.org/data-products/DP1.20275.001. Please visit https://www.neonscience.org/data-policy for
+more information about NEON's data policy and citation guidelines.
+
+DATA QUALITY AND VERSIONING
+---------------------------
+
+NEON data are initially published with a status of Provisional, in which updates to data and/or processing
+algorithms will occur on an as-needed basis, and query reproducibility cannot be guaranteed. Once data are published
+as part of a Data Release, they are no longer provisional, and are associated with a stable DOI.
+
+To learn more about provisional versus released data, please visit
+https://www.neonscience.org/data-revisions-releases.

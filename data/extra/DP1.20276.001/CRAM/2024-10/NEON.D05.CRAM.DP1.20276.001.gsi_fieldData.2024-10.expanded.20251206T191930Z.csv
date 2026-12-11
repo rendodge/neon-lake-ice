@@ -1,0 +1,4 @@
+uid,domainID,siteID,namedLocation,collectDate,parentSampleID,parentSampleCode,isotopeH2OSampleCond,isotopeH2OSampleID,isotopeH2OSampleCode,processedDateH2OIsotopes,fieldDataQF,remarks
+"1133a75e-a7c3-4f9d-b551-72233da5f336","D05","CRAM","CRAM.AOS.groundwater.well.006","2024-10-14T15:05Z","CRAM.W6.20241014",,"Sample condition ok","CRAM.W6.20241014.H2O.1","A00000456497","2024-10-14T15:05Z",,
+"704d35c3-c517-4d15-bb0d-63e3e84e7155","D05","CRAM","CRAM.AOS.groundwater.well.001","2024-10-14T18:14Z","CRAM.W1.20241014",,"Sample condition ok","CRAM.W1.20241014.H2O.1","A00000456735","2024-10-14T18:14Z",,
+"2c2d95f8-13e0-4236-b644-85a78b97f40b","D05","CRAM","CRAM.AOS.groundwater.well.005","2024-10-14T20:20Z","CRAM.W5.20241014",,"Sample condition ok","CRAM.W5.20241014.H2O.1","A00000456734","2024-10-14T20:20Z",,

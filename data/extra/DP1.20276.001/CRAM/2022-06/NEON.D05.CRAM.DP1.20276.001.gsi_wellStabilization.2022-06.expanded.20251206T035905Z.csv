@@ -1,0 +1,4 @@
+uid,domainID,siteID,namedLocation,startDate,collectDate,parentSampleID,measurementDate,measurementNumber,waterTemp,specificConductance,dissolvedOxygenSaturation,wellDischargeRate,purgeVolume,waterClarityDescrip,waterColorDescrip,groundwaterFieldDataQF
+"8a0da1e0-5efe-43bf-b923-3a19559378d9","D05","CRAM","CRAM.AOS.groundwater.well.005","2022-06-01T15:37Z","2022-06-01T15:37Z","CRAM.W5.20220601","2022-06-01T10:33Z",2,9.300,182.800,20.600,270.000,0.810,"clear","colorless",
+"81b7fed9-aa6c-4b88-a8a3-683cf8699b4c","D05","CRAM","CRAM.AOS.groundwater.well.005","2022-06-01T15:37Z","2022-06-01T15:37Z","CRAM.W5.20220601","2022-06-01T10:36Z",3,8.800,181.400,20.700,270.000,0.810,"clear","colorless",
+"43a98d78-0bc7-4640-bb21-d467b1169a28","D05","CRAM","CRAM.AOS.groundwater.well.005","2022-06-01T15:37Z","2022-06-01T15:37Z","CRAM.W5.20220601","2022-06-01T10:30Z",1,10.100,181.500,19.700,270.000,2.700,"clear","colorless",

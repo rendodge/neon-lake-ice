@@ -1,0 +1,211 @@
+siteID,year,point,decimalLatitude,decimalLongitude,riparianSubclass,riparianDominantVegetation,scientificName,dominantBankAngle,dominantBankTexture,roadPresence,boatRampPresence,buildingPresence,pavementPresence,trashPresence,conifer_dominant,bigTreeCoverClass_pct,smallTreeCoverClass_pct,woodyShrubSaplingCoverClass_pct,tallHerbCoverClass_pct,woodyShrubGroundCoverClass_pct,shortHerbCoverClass_pct,bareDirtCoverClass_pct,standingWaterCoverClass_pct
+CRAM,2015,1,46.211208,-89.478274,Algal,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Sand,Y,N,N,N,N,True,57.5,25.0,0.0,5.0,5.0,5.0,57.5,
+CRAM,2015,2,46.21193,-89.475007,Algal,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,87.5,5.0,5.0,0.0,0.0,5.0,87.5,
+CRAM,2015,3,46.211728,-89.47091,Algal,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,57.5,25.0,0.0,25.0,5.0,5.0,25.0,
+CRAM,2015,4,46.209689,-89.468752,Vegetated,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,87.5,5.0,5.0,0.0,0.0,0.0,87.5,
+CRAM,2015,5,46.208228,-89.47127,Vegetated,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,57.5,5.0,0.0,0.0,5.0,5.0,87.5,
+CRAM,2015,6,46.209007,-89.472853,Vegetated,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,87.5,5.0,5.0,0.0,0.0,5.0,87.5,
+CRAM,2015,7,46.207433,-89.47522,Vegetated,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,87.5,5.0,0.0,0.0,0.0,5.0,87.5,
+CRAM,2015,8,46.205971,-89.472702,Vegetated,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,87.5,25.0,5.0,0.0,5.0,5.0,87.5,
+CRAM,2015,9,46.206543,-89.476401,Vegetated,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,87.5,5.0,0.0,0.0,0.0,5.0,87.5,
+CRAM,2015,10,46.209167,-89.477353,Algal,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,57.5,5.0,5.0,0.0,5.0,5.0,57.5,
+CRAM,2016,1,46.211208,-89.478274,Mixed,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Sand,Y,N,N,N,Y,True,57.5,25.0,25.0,5.0,5.0,5.0,87.5,0.0
+CRAM,2016,2,46.21193,-89.475007,Mixed,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,25.0,5.0,5.0,5.0,5.0,5.0,87.5,0.0
+CRAM,2016,3,46.211728,-89.47091,Mixed,PIGL,Picea glauca (Moench) Voss,,Sand,N,N,N,N,Y,True,25.0,25.0,25.0,5.0,5.0,5.0,57.5,0.0
+CRAM,2016,4,46.209689,-89.468752,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,87.5,5.0,25.0,5.0,0.0,5.0,87.5,0.0
+CRAM,2016,5,46.208228,-89.47127,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,57.5,25.0,5.0,5.0,5.0,5.0,87.5,0.0
+CRAM,2016,6,46.209007,-89.472853,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,57.5,25.0,5.0,0.0,5.0,5.0,57.5,0.0
+CRAM,2016,7,46.207433,-89.47522,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,25.0,0.0,25.0,5.0,5.0,5.0,87.5,0.0
+CRAM,2016,8,46.205971,-89.472702,Needle-leaved Evergreen,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,25.0,25.0,25.0,0.0,5.0,5.0,57.5,0.0
+CRAM,2016,9,46.206543,-89.476401,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,57.5,57.5,5.0,0.0,5.0,5.0,87.5,0.0
+CRAM,2016,10,46.209167,-89.477353,Mixed,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,57.5,57.5,25.0,0.0,5.0,5.0,87.5,0.0
+CRAM,2017,1,46.211208,-89.478274,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Sand,Y,Y,N,N,Y,True,87.5,5.0,5.0,0.0,5.0,5.0,57.5,0.0
+CRAM,2017,1,46.211208,-89.478274,Mixed,PIGL,Picea glauca (Moench) Voss,Steep (30 to 75 degrees),Sand,Y,Y,N,N,Y,True,57.5,25.0,25.0,5.0,5.0,5.0,87.5,0.0
+CRAM,2017,2,46.21193,-89.475007,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Sand,N,N,N,N,N,False,57.5,25.0,5.0,0.0,5.0,25.0,87.5,0.0
+CRAM,2017,2,46.21193,-89.475007,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,57.5,25.0,25.0,5.0,25.0,57.5,25.0,0.0
+CRAM,2017,3,46.211728,-89.47091,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,5.0,87.5,25.0,5.0,5.0,25.0,87.5,0.0
+CRAM,2017,3,46.211728,-89.47091,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,5.0,57.5,5.0,0.0,5.0,57.5,5.0,0.0
+CRAM,2017,4,46.209689,-89.468752,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Silt,N,N,N,N,N,True,57.5,57.5,5.0,0.0,5.0,5.0,87.5,0.0
+CRAM,2017,4,46.209689,-89.468752,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Gravel,N,N,N,N,N,True,87.5,5.0,5.0,0.0,25.0,5.0,57.5,0.0
+CRAM,2017,5,46.208228,-89.47127,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,57.5,57.5,5.0,0.0,0.0,5.0,87.5,0.0
+CRAM,2017,5,46.208228,-89.47127,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,57.5,57.5,25.0,0.0,5.0,5.0,57.5,0.0
+CRAM,2017,6,46.209007,-89.472853,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Silt,N,N,N,N,N,True,57.5,57.5,5.0,0.0,0.0,5.0,87.5,0.0
+CRAM,2017,6,46.209007,-89.472853,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Silt,N,N,N,N,N,True,25.0,57.5,25.0,0.0,25.0,25.0,25.0,0.0
+CRAM,2017,7,46.207433,-89.47522,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,57.5,25.0,5.0,5.0,5.0,5.0,87.5,0.0
+CRAM,2017,7,46.207433,-89.47522,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Silt,N,N,N,N,N,True,57.5,25.0,25.0,0.0,25.0,25.0,57.5,0.0
+CRAM,2017,8,46.205971,-89.472702,Needle-leaved Evergreen,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,25.0,57.5,25.0,5.0,5.0,5.0,87.5,5.0
+CRAM,2017,8,46.205971,-89.472702,Needle-leaved Evergreen,PIST,Pinus strobus L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,True,25.0,25.0,25.0,0.0,25.0,5.0,25.0,5.0
+CRAM,2017,9,46.206543,-89.476401,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,87.5,25.0,5.0,0.0,5.0,5.0,87.5,0.0
+CRAM,2017,9,46.206543,-89.476401,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Silt,N,N,N,N,N,True,57.5,57.5,5.0,0.0,25.0,25.0,25.0,0.0
+CRAM,2017,10,46.209167,-89.477353,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Sand,N,N,N,N,N,False,25.0,57.5,5.0,0.0,5.0,5.0,87.5,0.0
+CRAM,2017,10,46.209167,-89.477353,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,57.5,57.5,25.0,5.0,25.0,25.0,25.0,0.0
+CRAM,2018,1,46.211208,-89.478274,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Silt,N,Y,N,Y,N,False,87.5,25.0,5.0,0.0,5.0,25.0,0.0,0.0
+CRAM,2018,2,46.21193,-89.475007,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Silt,N,N,N,N,N,False,57.5,87.5,87.5,0.0,87.5,25.0,5.0,0.0
+CRAM,2018,3,46.211728,-89.47091,Broad-leaved Deciduous,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Silt,N,N,N,N,N,False,57.5,25.0,57.5,0.0,25.0,57.5,5.0,0.0
+CRAM,2018,4,46.209689,-89.468752,Needle-leaved Evergreen,PIGL,Picea glauca (Moench) Voss,Steep (30 to 75 degrees),Silt,N,N,N,N,N,True,87.5,25.0,5.0,0.0,5.0,0.0,5.0,0.0
+CRAM,2018,5,46.208228,-89.47127,Needle-leaved Evergreen,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,87.5,25.0,25.0,0.0,25.0,0.0,5.0,0.0
+CRAM,2018,6,46.209007,-89.472853,Needle-leaved Evergreen,PIGL,Picea glauca (Moench) Voss,Steep (30 to 75 degrees),Silt,N,N,N,N,N,True,87.5,25.0,25.0,0.0,5.0,0.0,5.0,0.0
+CRAM,2018,7,46.207433,-89.47522,Needle-leaved Evergreen,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,57.5,57.5,25.0,0.0,5.0,5.0,5.0,5.0
+CRAM,2018,8,46.205971,-89.472702,Needle-leaved Evergreen,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,57.5,57.5,25.0,0.0,5.0,0.0,5.0,0.0
+CRAM,2018,9,46.206543,-89.476401,Broad-leaved Evergreen,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Silt,N,N,N,N,N,False,87.5,25.0,5.0,0.0,5.0,0.0,5.0,0.0
+CRAM,2018,10,46.209167,-89.477353,Needle-leaved Evergreen,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,57.5,57.5,57.5,0.0,57.5,5.0,5.0,5.0
+CRAM,2019,1,46.211208,-89.478274,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,57.5,57.5,25.0,25.0,,,,
+CRAM,2019,2,46.21193,-89.475007,Mixed,PIGL,Picea glauca (Moench) Voss,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,87.5,5.0,5.0,5.0,,,,
+CRAM,2019,3,46.211728,-89.47091,Broad-leaved Deciduous,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,57.5,25.0,5.0,25.0,,,,
+CRAM,2019,4,46.209689,-89.468752,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,87.5,5.0,5.0,5.0,,,,
+CRAM,2019,5,46.208228,-89.47127,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,5.0,5.0,,,,
+CRAM,2019,6,46.209007,-89.472853,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,87.5,0.0,0.0,5.0,,,,
+CRAM,2019,7,46.207433,-89.47522,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,87.5,5.0,25.0,0.0,,,,
+CRAM,2019,8,46.205971,-89.472702,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,57.5,5.0,5.0,0.0,,,,
+CRAM,2019,9,46.206543,-89.476401,Broad-leaved Deciduous,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,87.5,5.0,5.0,0.0,,,,
+CRAM,2019,10,46.209167,-89.477353,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,87.5,0.0,0.0,0.0,,,,
+CRAM,2020,1,46.211208,-89.478274,Mixed,,,Steep (30 to 75 degrees),Mix,N,N,N,N,N,,57.5,5.0,5.0,0.0,5.0,5.0,57.5,0.0
+CRAM,2020,2,46.21193,-89.475007,Mixed,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,25.0,25.0,0.0,5.0,5.0,57.5,0.0
+CRAM,2020,3,46.211728,-89.47091,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,25.0,57.5,25.0,5.0,5.0,5.0,57.5,0.0
+CRAM,2020,4,46.209689,-89.468752,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,5.0,57.5,0.0,25.0,0.0,25.0,0.0
+CRAM,2020,5,46.208228,-89.47127,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,25.0,0.0,0.0,5.0,87.5,0.0
+CRAM,2020,6,46.209007,-89.472853,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,0.0,25.0,0.0,5.0,0.0,87.5,0.0
+CRAM,2020,7,46.207433,-89.47522,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,5.0,5.0,0.0,5.0,5.0,87.5,0.0
+CRAM,2020,8,46.205971,-89.472702,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,25.0,25.0,5.0,5.0,5.0,57.5,0.0
+CRAM,2020,9,46.206543,-89.476401,,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,5.0,5.0,0.0,5.0,0.0,87.5,0.0
+CRAM,2020,10,46.209167,-89.477353,,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,25.0,25.0,0.0,5.0,5.0,57.5,0.0
+CRAM,2021,1,46.211208,-89.478274,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,Y,N,N,N,N,True,87.5,5.0,5.0,5.0,0.0,5.0,87.5,0.0
+CRAM,2021,2,46.21193,-89.475007,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,25.0,57.5,25.0,5.0,5.0,5.0,87.5,0.0
+CRAM,2021,3,46.211728,-89.47091,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,0.0,87.5,25.0,5.0,0.0,5.0,87.5,0.0
+CRAM,2021,4,46.209689,-89.468752,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,87.5,5.0,5.0,5.0,5.0,5.0,87.5,0.0
+CRAM,2021,5,46.208228,-89.47127,Needle-leaved Evergreen,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,87.5,5.0,0.0,0.0,5.0,87.5,0.0
+CRAM,2021,6,46.209007,-89.472853,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,5.0,87.5,5.0,5.0,87.5,5.0,87.5,0.0
+CRAM,2021,7,46.207433,-89.47522,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,25.0,5.0,0.0,5.0,87.5,0.0
+CRAM,2021,8,46.205971,-89.472702,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,25.0,57.5,5.0,5.0,0.0,5.0,87.5,0.0
+CRAM,2021,9,46.206543,-89.476401,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,5.0,87.5,0.0,0.0,0.0,5.0,57.5,25.0
+CRAM,2021,10,46.209167,-89.477353,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,5.0,87.5,5.0,0.0,0.0,5.0,87.5,0.0
+CRAM,2022,1,46.211208,-89.478274,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,Y,N,N,N,N,True,87.5,5.0,5.0,5.0,5.0,5.0,57.5,0.0
+CRAM,2022,2,46.21193,-89.475007,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,25.0,57.5,5.0,5.0,5.0,5.0,25.0,0.0
+CRAM,2022,3,46.211728,-89.47091,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,5.0,57.5,25.0,5.0,5.0,25.0,25.0,0.0
+CRAM,2022,4,46.209689,-89.468752,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Vertical (> 75 degrees),Mix,N,N,N,N,N,True,57.5,25.0,5.0,0.0,5.0,5.0,0.0,0.0
+CRAM,2022,5,46.208228,-89.47127,Needle-leaved Evergreen,PIST,Pinus strobus L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,25.0,57.5,25.0,5.0,25.0,5.0,25.0,0.0
+CRAM,2022,6,46.209007,-89.472853,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),,N,N,N,N,N,True,87.5,25.0,5.0,0.0,5.0,5.0,87.5,0.0
+CRAM,2022,7,46.207433,-89.47522,Needle-leaved Evergreen,PIRE,Pinus resinosa Aiton,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,57.5,5.0,0.0,5.0,5.0,25.0,0.0
+CRAM,2022,8,46.205971,-89.472702,Mixed,PIST,Pinus strobus L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,25.0,57.5,5.0,5.0,5.0,5.0,25.0,0.0
+CRAM,2022,9,46.206543,-89.476401,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,0.0,57.5,5.0,5.0,5.0,5.0,57.5,0.0
+CRAM,2022,10,46.209167,-89.477353,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,0.0,87.5,5.0,0.0,5.0,25.0,25.0,0.0
+CRAM,2023,1,46.211208,-89.478274,Mixed,TSUGASPP,Tsuga spp.,Gradual (< 30 degrees),Mix,N,Y,N,N,N,True,57.5,25.0,25.0,5.0,5.0,5.0,57.5,0.0
+CRAM,2023,2,46.21193,-89.475007,Mixed,ACSA3,Acer saccharum Marshall,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,25.0,25.0,57.5,5.0,25.0,5.0,5.0,0.0
+CRAM,2023,3,46.211728,-89.47091,Mixed,ACSA3,Acer saccharum Marshall,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,5.0,57.5,57.5,25.0,25.0,25.0,5.0,0.0
+CRAM,2023,4,46.209689,-89.468752,Needle-leaved Evergreen,TSUGASPP,Tsuga spp.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,25.0,25.0,5.0,5.0,5.0,25.0,
+CRAM,2023,5,46.208228,-89.47127,Mixed,TSUGASPP,Tsuga spp.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,5.0,5.0,5.0,5.0,57.5,0.0
+CRAM,2023,6,46.209007,-89.472853,Needle-leaved Evergreen,TSUGASPP,Tsuga spp.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,5.0,5.0,5.0,5.0,57.5,0.0
+CRAM,2023,7,46.207433,-89.47522,Mixed,TSUGASPP,Tsuga spp.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,25.0,5.0,5.0,5.0,25.0,0.0
+CRAM,2023,8,46.205971,-89.472702,Needle-leaved Evergreen,PIGL,Picea glauca (Moench) Voss,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,25.0,5.0,25.0,5.0,5.0,0.0
+CRAM,2023,9,46.206543,-89.476401,Mixed,ACSA3,Acer saccharum Marshall,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,57.5,25.0,25.0,5.0,25.0,5.0,5.0,0.0
+CRAM,2023,10,46.209167,-89.477353,Mixed,TSUGASPP,Tsuga spp.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,25.0,25.0,25.0,5.0,25.0,0.0
+CRAM,2024,1,46.211208,-89.478274,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Gravel,Y,Y,N,N,N,False,25.0,57.5,25.0,0.0,0.0,25.0,25.0,5.0
+CRAM,2024,2,46.21193,-89.475007,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,57.5,25.0,87.5,25.0,25.0,5.0,5.0,25.0
+CRAM,2024,3,46.211728,-89.47091,Mixed,ACSA2,Acer saccharinum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,25.0,57.5,25.0,0.0,5.0,25.0,5.0,25.0
+CRAM,2024,4,46.209689,-89.468752,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,87.5,57.5,5.0,0.0,0.0,0.0,25.0,5.0
+CRAM,2024,5,46.208228,-89.47127,Needle-leaved Evergreen,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,25.0,0.0,25.0,5.0,0.0,87.5
+CRAM,2024,6,46.209007,-89.472853,Needle-leaved Evergreen,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,87.5,25.0,25.0,0.0,5.0,5.0,57.5,25.0
+CRAM,2024,7,46.207433,-89.47522,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,87.5,57.5,57.5,5.0,0.0,0.0,87.5,25.0
+CRAM,2024,8,46.205971,-89.472702,Mixed,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,87.5,57.5,5.0,25.0,25.0,25.0,25.0,25.0
+CRAM,2024,9,46.206543,-89.476401,Needle-leaved Evergreen,TSCA,Tsuga canadensis (L.) Carrière,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,0.0,5.0,0.0,0.0,87.5,25.0
+CRAM,2024,10,46.209167,-89.477353,Mixed,ACSA3,Acer saccharum Marshall,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,57.5,57.5,25.0,25.0,5.0,5.0,5.0,5.0
+CRAM,2025,1,46.211208,-89.478274,Mixed,,,,Mix,N,Y,N,N,N,,87.5,0.0,5.0,5.0,5.0,25.0,57.5,5.0
+CRAM,2025,2,46.21193,-89.475007,Mixed,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,57.5,57.5,25.0,5.0,25.0,5.0,57.5,5.0
+CRAM,2025,3,46.211728,-89.47091,Mixed,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,25.0,87.5,25.0,5.0,5.0,5.0,25.0,5.0
+CRAM,2025,4,46.209689,-89.468752,Needle-leaved Evergreen,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,87.5,57.5,5.0,0.0,5.0,5.0,87.5,5.0
+CRAM,2025,5,46.208228,-89.47127,Needle-leaved Evergreen,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,57.5,57.5,25.0,0.0,5.0,5.0,87.5,5.0
+CRAM,2025,6,46.209007,-89.472853,Needle-leaved Evergreen,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,57.5,57.5,25.0,0.0,5.0,25.0,87.5,0.0
+CRAM,2025,7,46.207433,-89.47522,Needle-leaved Evergreen,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,57.5,57.5,25.0,0.0,5.0,5.0,87.5,5.0
+CRAM,2025,8,46.205971,-89.472702,Needle-leaved Evergreen,,,,Mix,N,N,N,N,N,,0.0,25.0,25.0,25.0,25.0,25.0,5.0,87.5
+CRAM,2025,9,46.206543,-89.476401,Mixed,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,25.0,57.5,25.0,0.0,5.0,25.0,25.0,25.0
+CRAM,2025,10,46.209167,-89.477353,Mixed,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,57.5,57.5,5.0,5.0,5.0,5.0,25.0,25.0
+LIRO,2017,1,46.000768,-89.704041,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Sand,Y,Y,N,N,Y,False,57.5,25.0,25.0,5.0,25.0,25.0,25.0,0.0
+LIRO,2017,2,45.99897,-89.70249,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,87.5,25.0,5.0,25.0,25.0,25.0,25.0,0.0
+LIRO,2017,3,45.996377,-89.704103,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,57.5,25.0,25.0,5.0,25.0,57.5,25.0,0.0
+LIRO,2017,4,45.997032,-89.700316,Needle-leaved Evergreen,PIST,Pinus strobus L.,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,25.0,5.0,5.0,0.0,0.0,0.0,0.0,87.5
+LIRO,2017,5,45.99534,-89.698224,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Sand,N,N,N,N,N,True,25.0,25.0,25.0,5.0,5.0,25.0,57.5,0.0
+LIRO,2017,6,45.994889,-89.701365,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,57.5,25.0,25.0,5.0,25.0,25.0,25.0,0.0
+LIRO,2017,7,45.995426,-89.704281,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Sand,N,N,N,N,N,False,25.0,25.0,25.0,0.0,25.0,25.0,25.0,0.0
+LIRO,2017,8,45.994754,-89.706463,Broad-leaved Deciduous,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,25.0,25.0,25.0,5.0,25.0,25.0,25.0,0.0
+LIRO,2017,9,45.997072,-89.705716,Mixed,PIST,Pinus strobus L.,Steep (30 to 75 degrees),Sand,N,N,N,N,N,True,25.0,25.0,25.0,25.0,5.0,57.5,25.0,0.0
+LIRO,2017,10,45.998977,-89.706329,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,57.5,25.0,25.0,5.0,25.0,25.0,25.0,0.0
+LIRO,2018,1,46.000768,-89.704041,Needle-leaved Evergreen,PIRE,Pinus resinosa Aiton,Gradual (< 30 degrees),Silt,Y,Y,N,Y,N,True,57.5,25.0,5.0,5.0,5.0,5.0,5.0,0.0
+LIRO,2018,2,45.99897,-89.70249,Broad-leaved Deciduous,QURU,Quercus rubra L.,Gradual (< 30 degrees),Silt,N,N,N,N,N,False,87.5,57.5,25.0,0.0,5.0,5.0,5.0,0.0
+LIRO,2018,3,45.996377,-89.704103,Broad-leaved Deciduous,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,57.5,25.0,5.0,0.0,5.0,5.0,5.0,0.0
+LIRO,2018,4,45.997032,-89.700316,Persistent,,,Gradual (< 30 degrees),Silt,N,N,N,N,N,,25.0,5.0,25.0,0.0,87.5,5.0,0.0,0.0
+LIRO,2018,5,45.99534,-89.698224,Mixed,PIRE,Pinus resinosa Aiton,Gradual (< 30 degrees),Silt,N,N,N,N,N,True,87.5,25.0,5.0,0.0,5.0,0.0,5.0,0.0
+LIRO,2018,6,45.994889,-89.701365,Broad-leaved Deciduous,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,87.5,57.5,25.0,0.0,25.0,0.0,5.0,0.0
+LIRO,2018,7,45.995426,-89.704281,Broad-leaved Deciduous,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,57.5,5.0,25.0,0.0,25.0,0.0,5.0,0.0
+LIRO,2018,8,45.994754,-89.706463,Broad-leaved Deciduous,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Silt,N,N,N,N,N,False,57.5,25.0,87.5,0.0,87.5,0.0,5.0,0.0
+LIRO,2018,9,45.997072,-89.705716,Needle-leaved Evergreen,PIRE,Pinus resinosa Aiton,Steep (30 to 75 degrees),Silt,N,N,N,N,N,True,25.0,25.0,5.0,0.0,25.0,0.0,5.0,0.0
+LIRO,2018,10,45.998977,-89.706329,Mixed,PIRE,Pinus resinosa Aiton,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,87.5,57.5,5.0,0.0,25.0,0.0,5.0,0.0
+LIRO,2019,1,46.000768,-89.704041,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,57.5,57.5,25.0,,,,
+LIRO,2019,2,45.99897,-89.70249,Broad-leaved Deciduous,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,57.5,5.0,25.0,5.0,,,,
+LIRO,2019,3,45.996377,-89.704103,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,25.0,57.5,5.0,5.0,,,,
+LIRO,2019,4,45.997032,-89.700316,Broad-leaved Deciduous,QURU,Quercus rubra L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,25.0,57.5,57.5,5.0,,,,
+LIRO,2019,5,45.99534,-89.698224,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,25.0,57.5,25.0,5.0,,,,
+LIRO,2019,6,45.994889,-89.701365,Mixed,ACRU,Acer rubrum L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,57.5,57.5,25.0,5.0,,,,
+LIRO,2019,7,45.995426,-89.704281,Mixed,QURU,Quercus rubra L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,25.0,87.5,57.5,0.0,,,,
+LIRO,2019,8,45.994754,-89.706463,Mixed,QURU,Quercus rubra L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,25.0,57.5,5.0,0.0,,,,
+LIRO,2019,9,45.997072,-89.705716,Mixed,QURU,Quercus rubra L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,25.0,25.0,57.5,0.0,,,,
+LIRO,2019,10,45.998977,-89.706329,Mixed,PIST,Pinus strobus L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,25.0,57.5,57.5,5.0,,,,
+LIRO,2020,1,46.000768,-89.704041,Needle-leaved Evergreen,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,5.0,5.0,5.0,5.0,5.0,25.0,0.0
+LIRO,2020,2,45.99897,-89.70249,Broad-leaved Deciduous,BEPA,Betula papyrifera Marshall,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,25.0,25.0,25.0,5.0,25.0,25.0,5.0,0.0
+LIRO,2020,3,45.996377,-89.704103,Mixed,QURU,Quercus rubra L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,5.0,57.5,5.0,0.0,0.0,25.0,57.5,0.0
+LIRO,2020,4,45.997032,-89.700316,Broad-leaved Deciduous,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,5.0,57.5,25.0,0.0,5.0,5.0,25.0,0.0
+LIRO,2020,5,45.99534,-89.698224,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,25.0,5.0,0.0,5.0,5.0,57.5,0.0
+LIRO,2020,6,45.994889,-89.701365,Broad-leaved Deciduous,QURU,Quercus rubra L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,25.0,5.0,25.0,0.0,25.0,5.0,25.0,0.0
+LIRO,2020,7,45.995426,-89.704281,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,25.0,5.0,0.0,57.5,5.0,5.0,0.0
+LIRO,2020,8,45.994754,-89.706463,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,25.0,5.0,0.0,57.5,5.0,5.0,0.0
+LIRO,2020,9,45.997072,-89.705716,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,25.0,25.0,25.0,0.0,57.5,5.0,5.0,0.0
+LIRO,2020,10,45.998977,-89.706329,Needle-leaved Evergreen,PIRE,Pinus resinosa Aiton,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,5.0,57.5,25.0,0.0,5.0,5.0,25.0,0.0
+LIRO,2021,1,46.000768,-89.704041,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,Y,N,N,N,N,True,25.0,5.0,25.0,25.0,25.0,5.0,5.0,0.0
+LIRO,2021,2,45.99897,-89.70249,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,25.0,25.0,25.0,25.0,5.0,0.0
+LIRO,2021,3,45.996377,-89.704103,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,57.5,57.5,25.0,25.0,25.0,25.0,25.0,0.0
+LIRO,2021,4,45.997032,-89.700316,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,25.0,25.0,25.0,25.0,25.0,0.0
+LIRO,2021,5,45.99534,-89.698224,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,25.0,57.5,5.0,5.0,5.0,25.0,0.0
+LIRO,2021,6,45.994889,-89.701365,Mixed,QURU,Quercus rubra L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,57.5,25.0,25.0,25.0,25.0,25.0,25.0,0.0
+LIRO,2021,7,45.995426,-89.704281,Mixed,PIST,Pinus strobus L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,25.0,25.0,57.5,25.0,25.0,5.0,5.0,0.0
+LIRO,2021,8,45.994754,-89.706463,Mixed,QURU,Quercus rubra L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,25.0,25.0,57.5,25.0,57.5,25.0,25.0,0.0
+LIRO,2021,9,45.997072,-89.705716,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,5.0,57.5,25.0,25.0,25.0,25.0,25.0,0.0
+LIRO,2021,10,45.998977,-89.706329,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,5.0,57.5,25.0,25.0,57.5,57.5,5.0,0.0
+LIRO,2022,1,46.000768,-89.704041,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,Y,N,Y,N,N,False,57.5,25.0,5.0,25.0,5.0,57.5,5.0,0.0
+LIRO,2022,2,45.99897,-89.70249,Mixed,PIST,Pinus strobus L.,,Mix,N,N,N,N,N,True,25.0,25.0,25.0,5.0,57.5,25.0,5.0,0.0
+LIRO,2022,3,45.996377,-89.704103,Mixed,PIRE,Pinus resinosa Aiton,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,57.5,25.0,25.0,5.0,25.0,25.0,5.0,0.0
+LIRO,2022,4,45.997032,-89.700316,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,87.5,25.0,25.0,5.0,25.0,5.0,25.0,0.0
+LIRO,2022,5,45.99534,-89.698224,Mixed,PIRE,Pinus resinosa Aiton,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,57.5,25.0,5.0,5.0,5.0,57.5,0.0
+LIRO,2022,6,45.994889,-89.701365,Mixed,ACRU,Acer rubrum L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,57.5,57.5,25.0,5.0,25.0,5.0,5.0,0.0
+LIRO,2022,7,45.995426,-89.704281,Mixed,QURU,Quercus rubra L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,25.0,25.0,25.0,5.0,57.5,5.0,5.0,0.0
+LIRO,2022,8,45.994754,-89.706463,Mixed,PIST,Pinus strobus L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,57.5,25.0,87.5,5.0,57.5,5.0,5.0,0.0
+LIRO,2022,9,45.997072,-89.705716,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,87.5,25.0,5.0,5.0,5.0,87.5,0.0
+LIRO,2022,10,45.998977,-89.706329,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,5.0,5.0,5.0,87.5,25.0,25.0,0.0
+LIRO,2023,1,46.000768,-89.704041,Mixed,PINUSSPP,Pinus spp.,Gradual (< 30 degrees),Mix,Y,Y,N,N,N,True,25.0,25.0,25.0,57.5,25.0,57.5,25.0,0.0
+LIRO,2023,2,45.99897,-89.70249,Mixed,PINUSSPP,Pinus spp.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,57.5,25.0,25.0,25.0,25.0,5.0,0.0
+LIRO,2023,3,45.996377,-89.704103,Mixed,QURU,Quercus rubra L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,57.5,57.5,25.0,25.0,25.0,25.0,25.0,0.0
+LIRO,2023,4,45.997032,-89.700316,Mixed,QURU,Quercus rubra L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,False,25.0,25.0,25.0,25.0,57.5,25.0,25.0,25.0
+LIRO,2023,5,45.99534,-89.698224,Mixed,PIRE,Pinus resinosa Aiton,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,57.5,57.5,57.5,25.0,25.0,5.0,57.5,0.0
+LIRO,2023,6,45.994889,-89.701365,Mixed,BEPA,Betula papyrifera Marshall,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,25.0,57.5,57.5,25.0,25.0,5.0,57.5,0.0
+LIRO,2023,7,45.995426,-89.704281,Mixed,PINUSSPP,Pinus spp.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,25.0,25.0,57.5,5.0,57.5,5.0,25.0,0.0
+LIRO,2023,8,45.994754,-89.706463,Mixed,QURU,Quercus rubra L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,25.0,57.5,57.5,5.0,57.5,5.0,25.0,0.0
+LIRO,2023,9,45.997072,-89.705716,Mixed,PINUSSPP,Pinus spp.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,25.0,25.0,25.0,25.0,25.0,5.0,25.0,0.0
+LIRO,2023,10,45.998977,-89.706329,Mixed,PINUSSPP,Pinus spp.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,57.5,57.5,57.5,25.0,25.0,5.0,25.0,0.0
+LIRO,2024,1,46.000768,-89.704041,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,57.5,25.0,25.0,57.5,25.0,87.5,5.0,5.0
+LIRO,2024,2,45.99897,-89.70249,Mixed,PIST,Pinus strobus L.,Gradual (< 30 degrees),Mix,N,N,N,N,N,True,25.0,25.0,25.0,5.0,25.0,25.0,25.0,5.0
+LIRO,2024,3,45.996377,-89.704103,,QURU,Quercus rubra L.,Gradual (< 30 degrees),Boulder or Cobble,N,N,N,N,N,False,57.5,25.0,57.5,25.0,57.5,25.0,5.0,5.0
+LIRO,2024,4,45.997032,-89.700316,Mixed,PIRE,Pinus resinosa Aiton,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,57.5,87.5,87.5,5.0,25.0,5.0,57.5,87.5
+LIRO,2024,5,45.99534,-89.698224,Mixed,PIST,Pinus strobus L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,57.5,57.5,57.5,57.5,25.0,5.0,57.5,0.0
+LIRO,2024,6,45.994889,-89.701365,Mixed,QURU,Quercus rubra L.,Steep (30 to 75 degrees),Boulder or Cobble,N,N,N,N,N,False,87.5,57.5,87.5,5.0,25.0,25.0,57.5,5.0
+LIRO,2024,7,45.995426,-89.704281,Mixed,QURU,Quercus rubra L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,False,87.5,25.0,25.0,57.5,5.0,57.5,57.5,5.0
+LIRO,2024,8,45.994754,-89.706463,Mixed,PIST,Pinus strobus L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,25.0,25.0,87.5,5.0,5.0,5.0,25.0,25.0
+LIRO,2024,9,45.997072,-89.705716,Mixed,PIST,Pinus strobus L.,Steep (30 to 75 degrees),Mix,N,N,N,N,N,True,87.5,57.5,87.5,0.0,5.0,57.5,25.0,25.0
+LIRO,2024,10,45.998977,-89.706329,Mixed,PIRE,Pinus resinosa Aiton,Steep (30 to 75 degrees),Boulder or Cobble,N,N,N,N,N,True,25.0,25.0,87.5,57.5,25.0,5.0,25.0,25.0
+LIRO,2025,1,46.000768,-89.704041,Mixed,,,Gradual (< 30 degrees),Boulder or Cobble,Y,Y,N,N,N,,25.0,5.0,5.0,57.5,5.0,57.5,5.0,0.0
+LIRO,2025,2,45.99897,-89.70249,Mixed,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,57.5,25.0,57.5,25.0,25.0,25.0,5.0,0.0
+LIRO,2025,3,45.996377,-89.704103,Mixed,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,57.5,25.0,25.0,25.0,25.0,25.0,5.0,0.0
+LIRO,2025,4,45.997032,-89.700316,Mixed,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,57.5,25.0,25.0,57.5,25.0,5.0,5.0,0.0
+LIRO,2025,5,45.99534,-89.698224,Mixed,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,57.5,87.5,5.0,25.0,25.0,25.0,25.0,0.0
+LIRO,2025,6,45.994889,-89.701365,Mixed,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,87.5,57.5,25.0,25.0,57.5,5.0,25.0,0.0
+LIRO,2025,7,45.995426,-89.704281,Needle-leaved Evergreen,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,87.5,25.0,57.5,25.0,87.5,25.0,5.0,0.0
+LIRO,2025,8,45.994754,-89.706463,Mixed,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,87.5,25.0,25.0,57.5,57.5,25.0,5.0,0.0
+LIRO,2025,9,45.997072,-89.705716,Mixed,,,Steep (30 to 75 degrees),Mix,N,N,N,N,N,,5.0,57.5,25.0,25.0,25.0,25.0,25.0,0.0
+LIRO,2025,10,45.998977,-89.706329,Mixed,,,Gradual (< 30 degrees),Mix,N,N,N,N,N,,57.5,25.0,25.0,57.5,5.0,25.0,25.0,0.0

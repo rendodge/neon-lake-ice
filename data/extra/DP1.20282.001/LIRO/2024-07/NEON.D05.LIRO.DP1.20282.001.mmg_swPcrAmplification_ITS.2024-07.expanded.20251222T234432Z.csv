@@ -1,0 +1,2 @@
+uid,namedLocation,domainID,siteID,collectDate,laboratoryName,processedDate,dnaSampleID,dnaSampleCode,internalLabID,testProtocolVersion,forwardPrimer,reversePrimer,ampliconConcentration,targetGene,targetSubfragment,qaqcStatus,processedBy,remarks,dataQF
+"985e7f3c-ec7f-4438-8ed2-90a72e60d939","LIRO.AOS.buoy.c1","D05","LIRO","2024-07-30T15:02Z","Rush Genomics and Microbiome Core Facility","2025-07-07","LIRO.C1.20240730.POOL",,"RUSH_24A_36_3170","GMCF_markerGenes_ITSSOP_v2.1","CTTGGTCATTTAGAGGAAGTAA","GCTGCGTTCTTCATCGATGC",,"ITS","ITS1","Pass","9GM5B+11AUm/azbGvjWypIslSML8BWgr",,

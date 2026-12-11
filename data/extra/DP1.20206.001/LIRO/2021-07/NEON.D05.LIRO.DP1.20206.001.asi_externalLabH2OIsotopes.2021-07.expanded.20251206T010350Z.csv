@@ -1,0 +1,2 @@
+uid,domainID,siteID,namedLocation,collectDate,analysisDate,isotopeH2OSampleID,isotopeH2OSampleCode,instrumentSN,d18OWater,d2HWater,d18OsdWater,d2HsdWater,d18OWaterUncert,d2HWaterUncert,isotopeH2OExternalLabQF,laboratoryName,analyzedBy,sampleCondition,externalRemarks,externalLabDataQF
+"58f3294f-3e41-4480-8035-5bb5e539afc1","D05","LIRO","LIRO.AOS.buoy.c1","2021-07-12","2021-10-25","LIRO.C1.20210712.H2O.1","A00000205466","HIDS2052",-3.89,-44.44,0.03,0.20,,,0,"SIRFER Lab at University of Utah","OlSmE6RRn5QQH8tvUHmK5i/poYiQr6sd","OK",,

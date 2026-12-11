@@ -1,0 +1,5 @@
+uid,domainID,siteID,namedLocation,collectDate,parentSampleID,parentSampleCode,isotopeH2OSampleCond,isotopeH2OSampleID,isotopeH2OSampleCode,processedDateH2OIsotopes,fieldDataQF,remarks
+"6649d9fb-a6ac-424b-9b46-1ab17059df7f","D05","LIRO","LIRO.AOS.groundwater.well.007","2026-05-06T16:34Z","LIRO.W7.20260506",,"Sample condition ok","LIRO.W7.20260506.H2O.1","A00000469980","2026-05-06T16:34Z",,
+"d04b284a-16a5-4324-92a1-aa26e14d1e4f","D05","LIRO","LIRO.AOS.groundwater.well.001","2026-05-06T19:06Z","LIRO.W1.20260506",,"Sample condition ok","LIRO.W1.20260506.H2O.1","A00000469978","2026-05-06T19:06Z",,
+"5328585d-7dd0-4b6a-8ce2-9c0d1649c465","D05","LIRO","LIRO.AOS.groundwater.well.002","2026-05-06T20:11Z","LIRO.W2.20260506",,"Sample condition ok","LIRO.W2.20260506.H2O.1","A00000469979","2026-05-06T20:11Z",,
+"e9656444-7510-4e72-a8d8-acba3880a586","D05","LIRO","LIRO.AOS.groundwater.well.004","2026-05-07T15:48Z","LIRO.W4.20260507",,"Sample condition ok","LIRO.W4.20260507.H2O.1","A00000469995","2026-05-07T15:48Z",,

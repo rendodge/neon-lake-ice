@@ -1,0 +1,2 @@
+uid,namedLocation,domainID,siteID,collectDate,laboratoryName,processedDate,dnaSampleID,dnaSampleCode,internalLabID,testProtocolVersion,forwardPrimer,reversePrimer,ampliconConcentration,targetGene,targetSubfragment,qaqcStatus,processedBy,remarks,dataQF
+"c7d5e8fb-ebec-41c4-92e2-ea5cb83310c1","CRAM.AOS.buoy.c0","D05","CRAM","2019-05-01T15:11Z","Battelle Applied Genomics","2021-10-11","CRAM.C0.20190501.DNA-DNA1","LV7005091977","19A_06_0501","BMI_markerGenes_16Sv4v5SOP_v1.2","GTGYCAGCMGCCGCGGTAA","CCGYCAATTYMTTTRAGTTT",2.2,"16S rRNA","v4v5","Pass","hZbYwvE98vBH2prxBfOL4w==",,

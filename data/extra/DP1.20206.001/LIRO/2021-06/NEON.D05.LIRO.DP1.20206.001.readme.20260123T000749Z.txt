@@ -1,0 +1,213 @@
+This data package was produced by and downloaded from the National Ecological Observatory Network (NEON). NEON is
+funded by the National Science Foundation (Awards 0653461, 0752017, 1029808, 1138160, 1246537, 1638695, 1638696,
+1724433) and managed cooperatively by Battelle. These data are provided under the terms of the NEON data policy at
+https://www.neonscience.org/data-policy.
+
+DATA PRODUCT INFORMATION
+------------------------
+
+ID: NEON.DOM.SITE.DP1.20206.001
+
+Name: Stable isotopes in surface water
+
+Description: Grab samples for stable isotope chemistry including water and particulate organic matter, in lakes, rivers, and wadeable streams
+
+NEON Science Team Supplier: Aquatic Observation System
+
+Abstract: This data product contains the quality-controlled, native sampling resolution data from NEON's stable isotopes in surface water sampling protocol. Filters containing suspended particulate organic matter (POM) are sent to external facilities for analysis to determine 15N/14N and 13C/12C particulate isotope ratios and particulate carbon and nitrogen masses. Water samples are sent to external facilities for analysis to determine 18O/12O and 2H/1H water isotope ratios. For additional details, see the user guide, protocols, and science design listed in the Documentation section in this data product's details webpage.
+Latency:
+The expected time from data and/or sample collection in the field to data publication is as follows, for each of the data tables (in days) in the downloaded data package. See the Data Product User Guide for more information.
+
+asi_externalLabH2OIsotopes:  120
+
+asi_externalLabPOMSummaryData:  14
+
+asi_externalLabSummaryData:  14
+
+asi_fieldData:  30
+
+asi_fieldSuperParent:  30
+
+asi_POMExternalLabDataPerSample:  180
+
+Brief Design Description: The aquatic stable isotope sampling protocol is completed in conjunction with the water chemistry and dissolved gas protocol. Grab samples of surface water at NEON aquatic sites are collected in streams and rivers 15- 26 times per year and 12 times per year in lakes. In streams and rivers, 12 samples are collected at regular intervals during the sampling season, while the remaining 14 are collected on an irregular basis to capture major flow events. In lakes, samples are collected approximately monthly and to capture ice-on and ice-off events. For additional details, see the user guide, protocols, and science design listed in the Documentation section in this data product's details webpage.
+
+Brief Study Area Description: Measured at all NEON aquatic sites (wadeable streams, rivers, and lakes).
+
+
+Keywords: asi, biogeochemistry, carbon-13 (13C), hydrogen-2 (2H), isotope ratio, lakes, nitrogen-15 (15N), oxygen-18 (18O), particulate organic matter (POM), rivers, stable isotopes, streams, surface water
+
+
+QUERY INFORMATION
+-----------------
+
+Date-Time for Data Publication: 2025-12-06 01:58 (UTC)
+Start Date-Time for Queried Data: 2021-06-02 16:30 (UTC)
+End Date-Time for Queried Data: 2021-06-02 16:30 (UTC)
+
+Site: LIRO
+Geographic coordinates (lat/long datum): 
+Domain: D05
+
+
+DATA PACKAGE CONTENTS
+---------------------
+
+This folder contains the following documentation files:
+- This readme file: NEON.D05.LIRO.DP1.20206.001.readme.20260123T000749Z.txt
+- Machine-readable metadata file describing the data package: NEON.D05.LIRO.DP1.20206.001.EML.20210602-20210602.20260123T000749Z.xml.
+This file uses the Ecological Metadata Language (EML) schema. Learn more about this specification and tools to parse
+it at https://www.neonscience.org/about/faq.
+- Other related documents are available such as engineering specifications, field protocols, and data processing 
+documentation. Please visit https://data.neonscience.org/data-products/DP1.20206.001 for more information.
+
+
+This folder also contains 6 data files:
+NEON.D05.LIRO.DP1.20206.001.asi_POMExternalLabDataPerSample.2021-06.expanded.20251206T015839Z.csv - POM stable isotopes external lab data
+NEON.D05.LIRO.DP1.20206.001.asi_externalLabH2OIsotopes.2021-06.expanded.20251206T015839Z.csv - Surface water H2O stable isotopes external lab data
+NEON.D05.LIRO.DP1.20206.001.asi_fieldData.2021-06.expanded.20251206T015839Z.csv - Surface water stable isotopes field data
+NEON.D05.LIRO.DP1.20206.001.asi_fieldSuperParent.2021-06.expanded.20251206T015839Z.csv - Field data for the parent sample of surface water stable isotopes
+NEON.SIRFER_Lab_at_University_of_Utah.asi_externalLabPOMSummaryData.20251206T015839Z.csv - Plant, algae and POM chemistry external lab summary data
+NEON.SIRFER_Lab_at_University_of_Utah.asi_externalLabSummaryData.20251206T015839Z.csv - H2O stable isotopes external lab summary data
+
+Basic download package definition: The basic package contains the primary measurements.
+
+Expanded download package definition: The expanded package includes the external lab metadata file.
+
+
+FILE NAMING CONVENTIONS
+-----------------------
+
+NEON data files are named using a series of component abbreviations separated by periods. File naming conventions
+for NEON data files differ between NEON science teams. A file will have the same name whether it is accessed via
+NEON's data portal or API. Please visit https://www.neonscience.org/data-formats-conventions for a full description
+of the naming conventions.
+
+ISSUE LOG
+----------
+
+This log provides a list of issues identified during data collection or processing, prior to publication
+of this data package. For a more recent log, please visit this data product's detail page at
+https://data.neonscience.org/data-products/DP1.20206.001.
+
+Issue Date: 2024-03-25
+Issue: Incorrect filter used for collection of particulate organic matter (POM) samples. The required GF/F grade filters (0.7 µm pore size) were not used. Rather, due to an ordering error, alternate filters were ordered. The alternate filters were not Grade F equivalent or comparable, and had a pore size ranging between 0.7 - 7 µm. The sample classes collected with the incorrect filters were asi_fieldData_in.isotopePOMsampleID and asi_fieldData_in.isotopePOMRep2sampleID.
+    Date Range: 2023-08-01 to 2023-12-31
+    Location(s) Affected: FLNT, BARC, SUGG
+Resolution Date: 2024-04-01
+Resolution: Data within the date range of the issue from the affected sample classes and locations were permanently removed from the NEON Data Portal (asi_POMExternalLabDataPerSample table), and sample information in the field data (asi_fieldData table) was edited to indicate samples were discarded.
+
+Issue Date: 2022-09-15
+Issue: Toolik Field Station required a quarantine period prior to starting work in the 2020, 2021, and 2022 field seasons to protect all personnel during the COVID-19 pandemic. This complicated NEON field scheduling logistics, which typically involves repeated travel across the state on short time frames. Consequently, NEON reduced staff traveling to Toolik and was thus unable to complete all planned sampling efforts. Missed data collection events are indicated in data records via the samplingImpractical field.
+    Date Range: 2020-03-23 to 2022-12-31
+    Location(s) Affected: OKSR, TOOK
+Resolution Date: 2022-10-31
+Resolution: The quarantine policy at Toolik Field Station ended after the 2022 field season.
+
+Issue Date: 2022-09-15
+Issue: Severe flooding destroyed several roads into Yellowstone National Park in June 2022, making the YELL and BLDE sites inaccessible to NEON staff. Observational data collection was halted during this time. Canceled data collection events are indicated in data records via the samplingImpractical field.
+    Date Range: 2022-06-12 to 2022-10-31
+    Location(s) Affected: BLDE
+Resolution Date: 2022-10-31
+Resolution: Normal operations resumed on October 31, 2022, when the National Park Service opened a newly constructed road from Gardiner, MT to Mammoth, WY with minimal restrictions. For more details about data impacts, see Data Notification https://www.neonscience.org/impact/observatory-blog/data-impacts-neons-yellowstone-sites-yell-blde-due-catastrophic-flooding-0
+
+Issue Date: 2022-11-15
+Issue: Incorrect namedlocation: The incorrect named location was published for littoral surface water, biological, and sediment sampling at Toolik Lake.
+    Date Range: 2017-01-01 to 2022-10-20
+    Location(s) Affected: TOOK
+Resolution Date: 2022-10-20
+Resolution: Data collected in this data product through the resolution date with **namedLocation** equal to TOOK.AOS.littoral1 was edited to equal TOOK.AOS.littoral3.
+
+Issue Date: 2022-11-15
+Issue: POM data impact: It was discovered that some Particulate Organic Matter (POM) isotope data may have been impacted by the presence of inorganic carbon. Scientists at NEON and the contracted external lab worked together to develop a method to remove inorganic carbon from  samples via acidification.
+    Date Range: 2020-08-01 to 2022-08-01
+    Location(s) Affected: All
+Resolution Date: 2022-08-01
+Resolution: Beginning in August 2020, sites that were determined to contain high inorganic carbon are acidified prior to analysis. Users can identify acidified samples using the `asi_POMExternalLabDataPerSample`: acidTreatment field.
+
+Issue Date: 2021-12-01
+Issue: Missing stable isotope: Approximately 850 surface water and groundwater H2O stable isotope laboratory were found to be missing from 2017 and 2018.
+    Date Range: 2017-01-01 to 2018-12-31
+    Location(s) Affected: All Aquatic Sites
+Resolution Date: 2022-01-01
+Resolution: The data were located, processed, and published in previously-released download packages in this data product.
+
+Issue Date: 2021-12-01
+Issue: Ten FLNT sample IDs for particulate organic matter (POM) filters for stable isotopes of carbon and nitrogen contained the deprecated site code ‘FLIN’
+    Date Range: 2017-03-07 to 2017-04-18
+    Location(s) Affected: FLNT
+Resolution Date: 2022-01-01
+Resolution: Sample IDs were updated to contain the current site code ‘FLNT’ in all appropriate data tables.
+
+Issue Date: 2021-01-06
+Issue: Safety measures to protect personnel during the COVID-19 pandemic resulted in reduced or canceled sampling activities for extended periods at NEON sites. Data availability may be reduced during this time.
+    Date Range: 2020-03-23 to 2021-12-31
+    Location(s) Affected: All
+Resolution Date: 2021-12-31
+Resolution: The primary impact of the pandemic on observational data was reduced data collection. Training procedures and data quality reviews were maintained throughout the pandemic, although some previously in-person training was conducted virtually.  Scheduled measurements and sampling that were not carried out due to COVID-19 or any other causes are indicated in data records via the samplingImpractical data field.
+
+Issue Date: 2020-10-21
+Issue: Inlet Outlet Names: Near-shore sampling locations in all lake locations were names ‘inlet’ and ‘outlet’ even if the location was a seepage lake that has no single inlet or outlet
+    Date Range: 2014-01-01 to 2018-01-01
+    Location(s) Affected: BARC, SUGG, CRAM, LIRO, PRLA, PRPO
+Resolution Date: 2020-12-31
+Resolution: Near-shore collection locations at seepage lakes are now called ‘littoral1’ and ‘littoral2’, where ‘littoral1’ means ‘in-shore’ and replaces ‘inlet’ (and any sample IDs containing ‘.in’) and ‘littoral2’ replaces the previous location name ‘outlet’ (and any sample IDs containing ‘.ot’). Data downloaded after 2020-12-31 contain the updated named locations.
+
+Issue Date: 2020-10-21
+Issue: Inlet Outlet Names: Collection locations in the inflow and outflow streams of flow-through lakes were called ‘inlet’ and ‘outlet’, respectively.
+    Date Range: 2014-01-01 to 2020-12-31
+    Location(s) Affected: TOOK
+Resolution Date: 2020-12-31
+Resolution: Collection locations in the inflow and outflow streams of flow-through lakes are now called ‘inflow’ and ‘outflow’, respectively. Data downloaded after 2020-12-31 contain the updated named locations.
+
+Issue Date: 2020-10-21
+Issue: Water sample volumes: Vials containing water samples changed from being filled to 90% volume to 80% volume in order to reduce the amount of breakage during transport to the external facility due to freezing.
+    Date Range: 2014-01-01 to 2018-12-17
+    Location(s) Affected: All Aquatic Sites
+Resolution Date: 2018-12-17
+Resolution: Data downloaded from water isotope samples collected on or before the Resolved Date will have been filled to 90% volume
+
+Issue Date: 2020-10-21
+Issue: Surface water isotope sampling discontinued at seepage lake littoral locations
+    Date Range: 2014-01-01 to 2018-01-01
+    Location(s) Affected: BARC, SUGG, CRAM, LIRO, PRLA, PRPO
+Resolution Date: 2018-01-01
+Resolution: Data downloaded from water isotope samples collected from the affected locations on or after the Resolved Date will no longer contain samples collected from littoral locations
+
+Issue Date: 2020-10-21
+Issue: Shipping method update: At the request of the external facility, the SOP for processing and shipping POM filters from the domain support facilities was updated. The SOP changed from shipping POM filters frozen on ice using overnight to first drying POM filters overnight at 65°C and shipping at ambient temperature.
+    Date Range: 2014-01-01 to 2017-10-19
+    Location(s) Affected: All Aquatic Sites
+Resolution Date: 2017-10-19
+Resolution: Laboratory data downloaded in the table `asi_POMExternalLabDataPerSample` that was collected on or before the Resolved Date will have been shipped frozen and on ice.
+
+Issue Date: 2020-10-21
+Issue: POM isotope analysis change: In early 2017, NEON stopped shipping POM isotope samples to the Academy of Natural Sciences of Drexel University for analysis and began shipping to the SIRFER Lab at the University of Utah. The switch in external facility involved a major change in the SOP for POM C and N isotope analysis. At the Drexel lab, POM filters were fumigated with concentrated HCl to remove carbonates prior to analysis. At the SIRFER lab, samples were analyzed without first fumigating to remove carbonates.
+    Date Range: 2014-01-01 to 2017-02-28
+    Location(s) Affected: All Aquatic Sites
+Resolution Date: 2017-02-28
+Resolution: Laboratory data downloaded in the table `asi_POMExternalLabDataPerSample` that contains `Academy of Natural Sciences of Drexel University` in the `laboratoryName` field underwent acid fumigation prior to analysis. The most recent record to contain Drexel as the laboratoryName was the Resolved Date, but the date of external facility change will vary across the observatory.
+
+
+ADDITIONAL INFORMATION
+----------------------
+
+
+The protocol dictates that each siteID x stationID combination is sampled at least once per event (one record expected per parentSampleID in `asi_fieldSuperParent`).  A record from `asi_fieldSuperParent` may have zero to three child records in `asi_fieldData`, depending on whether a water sample was collected. In the event that a water sample cannot be taken, a record will still be created in `asi_fieldSuperParent`, and `asi_fieldSuperParent.samplingImpractical` will be something other than NULL, but there will be no corresponding record in `asi_fieldData`. Three times per year, triplicate water samples are collected and three child records in `asi_fieldData` are expected for a single record in `asi_fieldSuperParent`. Each record from `asi_fieldData` is expected to have one child record in `asi_externalLabH2OIsotopes`. At each sampling event, two filters are collected for POM analysis, but only one is analyzed at the external facility. Therefore, expect one POM child sample from `asi_fieldData` (either isotopePOMRep1SampleID or isotopePOMRep2SampleID) in  `asi_POMExternalLabDataPerSample`. Each POM child sample should contain four child records in `asi_POMExternalLabDataPerSample`. However, duplicates and/or missing data may exist where protocol and/or data entry aberrations have occurred; users should check data carefully for anomalies before joining tables.
+
+NEON DATA POLICY AND CITATION GUIDELINES
+----------------------------------------
+
+A citation statement is available in this data product's detail page at
+https://data.neonscience.org/data-products/DP1.20206.001. Please visit https://www.neonscience.org/data-policy for
+more information about NEON's data policy and citation guidelines.
+
+DATA QUALITY AND VERSIONING
+---------------------------
+
+NEON data are initially published with a status of Provisional, in which updates to data and/or processing
+algorithms will occur on an as-needed basis, and query reproducibility cannot be guaranteed. Once data are published
+as part of a Data Release, they are no longer provisional, and are associated with a stable DOI.
+
+To learn more about provisional versus released data, please visit
+https://www.neonscience.org/data-revisions-releases.

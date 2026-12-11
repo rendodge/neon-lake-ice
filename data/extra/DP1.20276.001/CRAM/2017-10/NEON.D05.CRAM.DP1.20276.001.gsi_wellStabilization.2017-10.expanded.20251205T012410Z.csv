@@ -1,0 +1,9 @@
+uid,domainID,siteID,namedLocation,startDate,collectDate,parentSampleID,measurementDate,measurementNumber,waterTemp,specificConductance,dissolvedOxygenSaturation,wellDischargeRate,purgeVolume,waterClarityDescrip,waterColorDescrip,groundwaterFieldDataQF
+"98f6f2e5-d285-474f-878b-13379ae6bf28","D05","CRAM","CRAM.AOS.groundwater.well.006","2017-10-17T18:36Z","2017-10-17T18:36Z","CRAM.W6.20171017","2017-10-17T13:32Z",,11.900,201.800,,,,"cloudy","brown",
+"e120847d-e503-423e-acbd-c7794b9e3479","D05","CRAM","CRAM.AOS.groundwater.well.006","2017-10-17T18:36Z","2017-10-17T18:36Z","CRAM.W6.20171017","2017-10-17T13:19Z",,14.600,209.900,,,,"cloudy","brown",
+"8498dd42-7737-49dd-ae7b-3579f2c558ac","D05","CRAM","CRAM.AOS.groundwater.well.006","2017-10-17T18:36Z","2017-10-17T18:36Z","CRAM.W6.20171017","2017-10-17T13:35Z",,11.900,205.300,,,,"cloudy","brown",
+"f3bf393b-7749-4084-91ef-75b0b664b524","D05","CRAM","CRAM.AOS.groundwater.well.006","2017-10-17T18:36Z","2017-10-17T18:36Z","CRAM.W6.20171017","2017-10-17T13:25Z",,11.500,208.100,,,,"cloudy","brown",
+"23d9cb5f-5e3e-4371-b51a-b787fd874a22","D05","CRAM","CRAM.AOS.groundwater.well.006","2017-10-17T18:36Z","2017-10-17T18:36Z","CRAM.W6.20171017","2017-10-17T13:29Z",,11.800,205.100,,,,"cloudy","brown",
+"15e4e865-ca74-4c6e-a1ac-0d1694ddf1ee","D05","CRAM","CRAM.AOS.groundwater.well.001","2017-10-18T14:22Z","2017-10-18T14:22Z","CRAM.W1.20171018","2017-10-18T09:14Z",,9.700,78.000,,120.000,,"clear","brown",
+"95febb50-d853-4f72-9e18-d63fd8f2d182","D05","CRAM","CRAM.AOS.groundwater.well.001","2017-10-18T14:22Z","2017-10-18T14:22Z","CRAM.W1.20171018","2017-10-18T09:20Z",,9.200,76.000,,,,"cloudy","colorless",
+"dd0de93f-fb36-4faf-aa6e-a27b47164d13","D05","CRAM","CRAM.AOS.groundwater.well.001","2017-10-18T14:22Z","2017-10-18T14:22Z","CRAM.W1.20171018","2017-10-18T09:17Z",,9.400,76.700,,,,"clear","brown",

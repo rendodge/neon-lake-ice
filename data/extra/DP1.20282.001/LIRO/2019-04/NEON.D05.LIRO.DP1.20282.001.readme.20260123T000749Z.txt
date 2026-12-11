@@ -1,0 +1,223 @@
+This data package was produced by and downloaded from the National Ecological Observatory Network (NEON). NEON is
+funded by the National Science Foundation (Awards 0653461, 0752017, 1029808, 1138160, 1246537, 1638695, 1638696,
+1724433) and managed cooperatively by Battelle. These data are provided under the terms of the NEON data policy at
+https://www.neonscience.org/data-policy.
+
+DATA PRODUCT INFORMATION
+------------------------
+
+ID: NEON.DOM.SITE.DP1.20282.001
+
+Name: Surface water microbe marker gene sequences
+
+Description: DNA sequence data from ribosomal RNA marker genes from surface water samples
+
+NEON Science Team Supplier: Aquatic Observation System
+
+Abstract: This data product contains the quality-controlled laboratory metadata and 16S and ITS marker gene sequences derived from NEON's surface water microbial sampling. For additional details, see the user guide, protocols, and science design listed in the Documentation section in this data product's details webpage.
+
+Queries for the basic data product package will return metadata tables that include laboratory methods and DNA extraction, PCR amplification, and sequencing metadata for samples from the queried sites and date range. Queries for the expanded package will also include a table containing links to the raw sequence data files, which can be used to download the sequences from the NEON data portal. 
+
+Latency:
+The expected time from data and/or sample collection in the field to data publication is as follows, for each of the data tables (in days) in the downloaded data package. See the Data Product User Guide for more information.
+
+amc_fieldGenetic:  30
+
+amc_fieldSuperParent:  30
+
+mmg_swDnaExtraction:  240
+
+mmg\_swMarkerGeneSequencing\_16S:  240
+
+mmg\_swMarkerGeneSequencing\_ITS:  240
+
+mmg\_swPcrAmplification\_16S:  240
+
+mmg\_swPcrAmplification\_ITS:  240
+
+mmg_swRawDataFiles: 240
+
+mmg_swMarkerGeneSequencingQA_16S: 240
+
+mmg_swMarkerGeneSequencingQA_ITS: 240
+
+mmg_swPcrAmplificationQA_16S: 240
+
+mmg_swPcrAmplificationQA_ITS: 240
+
+Brief Design Description: Surface water microbe samples are collected at the same time and location as surface water cell count samples and surface water chemistry samples once per month in wadeable streams (12 times per year) and every-other month in lakes and rivers (6 times per year). In wadeable streams, surface water microbe samples are collected near the downstream S2 sensor location. In lakes and rivers, microbial samples are collected near the buoy sensor set at 1 sampling depth in unstratified systems and up to 3 depths in stratified lakes. Surface water grab samples are filtered on 0.22 um Sterivex capsule filters, capped and flash-frozen in the field. The filters are stored and shipped frozen to an analytical facility for DNA extraction, sample preparation and high-throughput sequence analysis using primer sets targeting the ribosomal RNA gene operon. Laboratory metadata are passed through the NEON automated ingest process for QC testing and are published on the NEON data portal. DNA sequence data undergo QC testing and unique URLs are generated to enable data download.
+
+Brief Study Area Description: These data are collected at all NEON lake and non-wadeable stream sites.
+
+
+Keywords: 16S, ITS, MMG, aquatic, archaea, archived samples, bacteria, bacterioplankton, biodiversity, fungal, fungi, gene sequences, marker genes, material samples, microbes, plankton, sequencing, seston, surface water, suspended, water column
+
+
+QUERY INFORMATION
+-----------------
+
+Date-Time for Data Publication: 2025-12-22 23:05 (UTC)
+Start Date-Time for Queried Data: 2019-04-30 16:10 (UTC)
+End Date-Time for Queried Data: 2019-04-30 16:10 (UTC)
+
+Site: LIRO
+Geographic coordinates (lat/long datum): 
+Domain: D05
+
+
+DATA PACKAGE CONTENTS
+---------------------
+
+This folder contains the following documentation files:
+- This readme file: NEON.D05.LIRO.DP1.20282.001.readme.20260123T000749Z.txt
+- Machine-readable metadata file describing the data package: NEON.D05.LIRO.DP1.20282.001.EML.20190430-20190430.20260123T000749Z.xml.
+This file uses the Ecological Metadata Language (EML) schema. Learn more about this specification and tools to parse
+it at https://www.neonscience.org/about/faq.
+- Other related documents are available such as engineering specifications, field protocols, and data processing 
+documentation. Please visit https://data.neonscience.org/data-products/DP1.20282.001 for more information.
+
+
+This folder also contains 8 data files:
+NEON.D05.LIRO.DP1.20282.001.amc_fieldGenetic.2019-04.expanded.20251222T230547Z.csv - Field data for the genetic sample of surface water microbes
+NEON.D05.LIRO.DP1.20282.001.amc_fieldSuperParent.2019-04.expanded.20251222T230547Z.csv - Field data for the parent sample of surface water microbes
+NEON.D05.LIRO.DP1.20282.001.mmg_swDnaExtraction.2019-04.expanded.20251222T230547Z.csv - Laboratory metadata from DNA extraction of surface water samples for microbial analyses
+NEON.D05.LIRO.DP1.20282.001.mmg_swMarkerGeneSequencing_16S.2019-04.expanded.20251222T230547Z.csv - Laboratory metadata for microbial 16S marker gene sequencing from surface water samples
+NEON.D05.LIRO.DP1.20282.001.mmg_swMarkerGeneSequencing_ITS.2019-04.expanded.20251222T230547Z.csv - Laboratory metadata for microbial ITS marker gene sequencing from surface water samples
+NEON.D05.LIRO.DP1.20282.001.mmg_swPcrAmplification_16S.2019-04.expanded.20251222T230547Z.csv - Laboratory metadata from 16S PCR amplification of DNA from surface water samples for microbial analyses
+NEON.D05.LIRO.DP1.20282.001.mmg_swPcrAmplification_ITS.2019-04.expanded.20251222T230547Z.csv - Laboratory metadata from ITS PCR amplification of DNA from surface water samples for microbial analyses
+NEON.D05.LIRO.DP1.20282.001.mmg_swRawDataFiles.2019-04.expanded.20251222T230547Z.csv - Raw sequence data files for microbial marker gene sequencing from surface water samples
+
+Basic download package definition: The basic package includes basic sample information and sample identifiers for table merging and forming sequence data queries, as well as non-essential but potentially informative metadata, such as sample processing and analytical methods, equipment used, QA data and sampling personnel. Queries for the basic data product package will return data for the tables `amc_fieldSuperParent`, `amc_fieldGenetic`, `mmg_swDnaExtraction`, `mmg_swPcrAmplification_16S` (and ITS) and `mmg_swMarkerGeneSequencing_16S` (and ITS) for all dates within the specified date range.
+
+Expanded download package definition: The expanded package includes table `mmg_swRawDataFiles`, which contains metadata and links to the sequencing data. For each targetGene (16S or ITS), records are usually organized into a single gzip file per dnaSampleID x sequencing run x read direction (A per-sample R1 file for forward reads, a per-sample R2 file for reverse reads), although some data may only be available as a compressed, run-level tarfile organized by sequencing run x read direction. Queries for the expanded package will include data from `mmg_swRawDataFiles` for all dates and sites within the specified range.
+
+
+FILE NAMING CONVENTIONS
+-----------------------
+
+NEON data files are named using a series of component abbreviations separated by periods. File naming conventions
+for NEON data files differ between NEON science teams. A file will have the same name whether it is accessed via
+NEON's data portal or API. Please visit https://www.neonscience.org/data-formats-conventions for a full description
+of the naming conventions.
+
+ISSUE LOG
+----------
+
+This log provides a list of issues identified during data collection or processing, prior to publication
+of this data package. For a more recent log, please visit this data product's detail page at
+https://data.neonscience.org/data-products/DP1.20282.001.
+
+Issue Date: 2024-09-26
+Issue: Field blank samples not part of the protocol.
+    Date Range: 2014-07-01 to 2024-01-01
+    Location(s) Affected: All
+Resolution Date: 2024-01-01
+Resolution: After protocol review, suggestions were made by the technical working group to add a field blank to the data product, collected at each site once per year. Data from the field blanks are analyzed by the external lab and reported in the following tables: amc_mmg_swMarkerGeneSequencingQA_16S, mmg_swMarkerGeneSequencingQA_ITS, mmg_swPcrAmplificationQA_16S, mmg_swPcrAmplificationQA_ITS and are identified by sample identifiers ending in “BLANK” in the mmg_swDnaExtraction and mmg_swRawDataFiles tables.
+
+Issue Date: 2023-01-13
+Issue: Inconsistent sequence file format: The links provided for the raw sequence data file downloads for some samples pointed to 'tar' files, which are compressed folders of sequence files. These files (ending in fastq.tar.gz instead of .fastq.gz) are larger and contain within them multiple sequence files for an entire sequencing run.
+    Date Range: 2014-01-01 to 2018-12-31
+    Location(s) Affected: All
+Resolution Date: 2023-11-09
+Resolution: Sequence files have been uncompressed, renamed, and uploaded to cloud, and data records have been edited to correct the name and URL in the 2024 data release and going forward. Tar files persist in RELEASE-2021, -2022, and -2023; to utilize these files you can link the downloaded, uncompressed files to the correct sample ID using the 'internalLabID' in the sequence file name. Please see the Data Product User Guide for more details.
+
+Issue Date: 2022-05-11
+Issue: Records in `mmg_swRawDataFiles` were returned but missed the publishing window for the 2022 data release. These will be visible on the data portal after the 2023 release.
+    Date Range: 2018-08-01 to 2018-12-31
+    Location(s) Affected: ARIK, BARC, BIGC, BLDE, BLUE, BLWA, COMO, CRAM, FLNT, HOPB, LIRO, MART, MCDI, MCRA, POSE, PRIN, PRLA, PROP, REDB, SUGG, TECR, TOMB, TOOK, WALK
+Resolution Date: 2022-12-31
+Resolution: Will resolve with the 2023 retransition and release
+
+Issue Date: 2022-09-15
+Issue: Toolik Field Station required a quarantine period prior to starting work in the 2020, 2021, and 2022 field seasons to protect all personnel during the COVID-19 pandemic. This complicated NEON field scheduling logistics, which typically involves repeated travel across the state on short time frames. Consequently, NEON reduced staff traveling to Toolik and was thus unable to complete all planned sampling efforts. Missed data collection events are indicated in data records via the samplingImpractical field.
+    Date Range: 2020-03-23 to 2022-12-31
+    Location(s) Affected: OKSR, TOOK
+Resolution Date: 2022-10-31
+Resolution: The quarantine policy at Toolik Field Station ended after the 2022 field season.
+
+Issue Date: 2022-09-15
+Issue: Severe flooding destroyed several roads into Yellowstone National Park in June 2022, making the YELL and BLDE sites inaccessible to NEON staff. Observational data collection was halted during this time. Canceled data collection events are indicated in data records via the samplingImpractical field.
+    Date Range: 2022-06-12 to 2022-10-31
+    Location(s) Affected: BLDE
+Resolution Date: 2022-10-31
+Resolution: Normal operations resumed on October 31, 2022, when the National Park Service opened a newly constructed road from Gardiner, MT to Mammoth, WY with minimal restrictions. For more details about data impacts, see Data Notification https://www.neonscience.org/impact/observatory-blog/data-impacts-neons-yellowstone-sites-yell-blde-due-catastrophic-flooding-0
+
+Issue Date: 2022-11-15
+Issue: Incorrect namedlocation: The incorrect named location was published for littoral surface water, biological, and sediment sampling at Toolik Lake.
+    Date Range: 2017-01-01 to 2022-10-20
+    Location(s) Affected: TOOK
+Resolution Date: 2022-10-20
+Resolution: Data collected in this data product through the resolution date with **namedLocation** equal to TOOK.AOS.littoral1 was edited to equal TOOK.AOS.littoral3.
+
+Issue Date: 2022-09-15
+Issue: Direct URLs to data in large file storage are different in RELEASE-2021 and RELEASE-2022 than in later releases and provisional data.
+    Date Range: 2013-01-01 to 2020-12-31
+    Location(s) Affected: All
+Resolution Date: 2022-04-12
+Resolution: NEON data storage was migrated to a new system in early 2022. URLs in the rawDataFilePath field begin with https://s3.data.neonscience.org in RELEASE-2021 and RELEASE-2022. In subsequent releases and provisional data, URLs begin with https://storage.neonscience.org . The earlier URLs remain usable and automatically redirect to the current data location. Data contents are identical between the old and new storage system for files with the same name; if data and file names have been updated in subsequent releases, it is due to specific data corrections and quality improvements, not to the storage system.
+
+Issue Date: 2021-06-24
+Issue: Duplicated field data: Records in amc_fieldSuperParent are published in duplicate for all aquatic sites for 2014-2019 due to a publishing error, and will be fixed in the next release.
+    Date Range: 2014-08-05 to 2018-10-30
+    Location(s) Affected: All Aquatic Sites
+Resolution Date: 2022-01-20
+Resolution: All duplicates are now removed
+
+Issue Date: 2021-01-06
+Issue: Safety measures to protect personnel during the COVID-19 pandemic resulted in reduced or canceled sampling activities for extended periods at NEON sites. Data availability may be reduced during this time.
+    Date Range: 2020-03-23 to 2021-12-31
+    Location(s) Affected: All
+Resolution Date: 2021-12-31
+Resolution: The primary impact of the pandemic on observational data was reduced data collection. Training procedures and data quality reviews were maintained throughout the pandemic, although some previously in-person training was conducted virtually.  Scheduled measurements and sampling that were not carried out due to COVID-19 or any other causes are indicated in data records via the samplingImpractical data field.
+
+Issue Date: 2021-06-24
+Issue: Records in amc_fieldSuperParent are published in duplicate for all aquatic sites for 2014-2018 due to a publishing error
+    Date Range: 2014-08-05 to 2018-10-30
+    Location(s) Affected: All Aquatic Sites
+Resolution Date: 2021-06-10
+Resolution: All duplicates are now removed
+
+Issue Date: 2020-10-19
+Issue: Inlet Outlet Names: Near-shore sampling locations in all lake sites were named 'inlet' and 'outlet' even if the site was a seepage lake that has no single inlet or outlet.
+    Date Range: 2014-08-01 to 2017-12-31
+    Location(s) Affected: BARC, CRAM, LIRO, PRLA, PRPO, SUGG
+Resolution Date: 2020-12-31
+Resolution: Near-shore collection sites at seepage lakes are now called 'littoral1' and 'littoral2', where 'littoral1' means 'in-shore' and corresponds to previous site name 'inlet' (and any sample names ending with '.in') and 'littoral2' corresponds to previous site name 'outlet' (and any sample names ending with '.ot'). However, as of 2019-01-01, samples for surface water microbial cell counts are now only collected near the buoy sensor set in a deeper water area of seepage lakes and are no longer collected at these near-shore sites.
+
+Issue Date: 2020-10-19
+Issue: Flow-through lakes: Collection sites in the inflow and outflow streams of flow-through lakes were called 'inlet' and 'outlet' respectively.
+    Date Range: 2014-08-01 to 2020-12-31
+    Location(s) Affected: TOOK
+Resolution Date: 2020-12-31
+Resolution: Collection sites in the inflow and outflow streams of flow-through lakes are now called 'inflow' and 'outflow' respectively.
+
+Issue Date: 2020-10-19
+Issue: Spatial sampling at seepage lakes was the same as at flow-through lakes, including the buoy, and two in shore locations
+    Date Range: 2014-08-01 to 2018-01-01
+    Location(s) Affected: BARC, SUGG, CRAM, LIRO, PRLA, PRPO
+Resolution Date: 2018-01-01
+Resolution: Sampling at seepage lakes now only takes place at the buoy, we no longer sample in shore.
+
+
+ADDITIONAL INFORMATION
+----------------------
+
+
+Each record in `amc_fieldGenetic` may have one or more DNA extraction child records in `mmg_swDnaExtraction`, each with a unique dnaSampleID. More than one dnaSampleID may exist for a single geneticSampleID if the laboratory conducts more than one DNA extraction on a sample. For each dnaSampleID, there should be one record in each PCR table per target gene, `mmg_swPcrAmplification_16S` (or ITS). Also, there should be one record in each sequencing table per target gene, `mmg_swMarkerGeneSequencing_16S` (or ITS). A given dnaSampleID is expected to generate 2 sequence files – one per sequencing direction – thereby generating 2 records in the table `mmg_swRawDataFiles` per target gene. The external package also downloads the QA tables `mmg_swMarkerGeneSequencingQA`, `mmg_swMarkerGeneSequencingQA`, `mmg_swPcrAmplificationQA_16S`, and `mmg_swPcrAmplificationQA_ITS`. Duplicate samples and/or missing data may exist where protocol and/or data entry aberrations have occurred; users should check data carefully for anomalies before joining tables.
+
+NEON DATA POLICY AND CITATION GUIDELINES
+----------------------------------------
+
+A citation statement is available in this data product's detail page at
+https://data.neonscience.org/data-products/DP1.20282.001. Please visit https://www.neonscience.org/data-policy for
+more information about NEON's data policy and citation guidelines.
+
+DATA QUALITY AND VERSIONING
+---------------------------
+
+NEON data are initially published with a status of Provisional, in which updates to data and/or processing
+algorithms will occur on an as-needed basis, and query reproducibility cannot be guaranteed. Once data are published
+as part of a Data Release, they are no longer provisional, and are associated with a stable DOI.
+
+To learn more about provisional versus released data, please visit
+https://www.neonscience.org/data-revisions-releases.

@@ -1,0 +1,49 @@
+CRAM riparian: [['Tsuga canadensis', 40.0], ['Acer rubrum', 18.3], ['Picea glauca', 17.5], ['unrecorded', 9.2]] conifer trend [-0.44, 0.096] human % 8.3
+LIRO riparian: [['Pinus strobus', 27.8], ['Acer rubrum', 23.3], ['Quercus rubra', 17.8], ['unrecorded', 12.2]] conifer trend [0.74, 0.012] human % 6.7
+big-tree cover CRAM vs LIRO p = 0.0065
+{
+ "CRAM": {
+  "lake_d18O": -4.88,
+  "gw_d18O": -10.59,
+  "lake_dxs": -10.5,
+  "gw_dxs": 8.8,
+  "lel_slope": 5.02,
+  "lel_int": -25.0,
+  "lel_r2": 0.9,
+  "n_lake": 291,
+  "n_gw": 65,
+  "underice_d18O": -4.91,
+  "open_d18O": -4.88,
+  "ice_p": 0.6364,
+  "n_ui": 34
+ },
+ "LIRO": {
+  "lake_d18O": -4.02,
+  "gw_d18O": -10.96,
+  "lake_dxs": -12.6,
+  "gw_dxs": 9.9,
+  "lel_slope": 4.61,
+  "lel_int": -26.2,
+  "lel_r2": 0.89,
+  "n_lake": 160,
+  "n_gw": 72,
+  "underice_d18O": -4.15,
+  "open_d18O": -3.98,
+  "ice_p": 0.3297,
+  "n_ui": 32
+ }
+}
+   site  var  n_under  n_open  median_under  median_open    fold       p
+0  CRAM  16S       12     116       -0.0138          0.0  0.9687  0.5158
+1  CRAM  ITS       11     110       -0.1416          0.0  0.7217  0.3148
+2  LIRO  16S       12      47       -0.0612          0.0  0.8687  0.4570
+3  LIRO  ITS       12      47        0.2826          0.0  1.9167  0.1248
+ice                  open water  under-ice
+siteID kind                               
+CRAM   16S amplicon         115         13
+       ITS amplicon         108         12
+       metagenome            18          0
+LIRO   16S amplicon          46         13
+       ITS amplicon          45         13
+       metagenome             9          0
+raw FASTQ files listed: 823

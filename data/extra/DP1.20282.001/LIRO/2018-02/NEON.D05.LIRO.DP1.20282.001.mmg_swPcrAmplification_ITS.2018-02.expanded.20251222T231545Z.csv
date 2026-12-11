@@ -1,0 +1,2 @@
+uid,namedLocation,domainID,siteID,collectDate,laboratoryName,processedDate,dnaSampleID,dnaSampleCode,internalLabID,testProtocolVersion,forwardPrimer,reversePrimer,ampliconConcentration,targetGene,targetSubfragment,qaqcStatus,processedBy,remarks,dataQF
+"b9af432e-3e76-4c76-affb-b48d5ea6b26c","LIRO.AOS.buoy.c0","D05","LIRO","2018-02-12T17:40Z","Battelle Applied Genomics","2018-12-14","LIRO.C0.20180212.DNA-DNA1","LV7005089048","BMI_AquaticPlate2WellE5","BMI_PcrSOP_v1","CTTGGTCATTTAGAGGAAGTAA","GCTGCGTTCTTCATCGATGC",0.8,"ITS","ITS1","Pass","lB45gbSpt1qxKi2ug6CZBw==",,
