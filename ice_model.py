@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """Simple daily black-ice / white-ice model for Crampton (CRAM) and Little Rock (LIRO).
 
-NEON measures only TOTAL ice thickness, so white (snow) ice is estimated with a standard
-one-dimensional degree-day model (after Leppäranta 1983 / Saloranta 2000), run from each lake's
-Sentinel-2 ice-on date to its ice-off date:
+NEON measures only TOTAL ice thickness, so white (snow) ice is estimated with a simple
+one-dimensional thermodynamic model run from each lake's Sentinel-2 ice-on date to its ice-off date.
+Sources: the black ice / snow ice / snow structure follows Leppäranta (1983, Nordic Hydrology,
+"A growth model for black ice, snow ice and snow thickness in subarctic basins"); quasi-steady
+conductive growth is Stefan's law (Stefan 1891) with snow and air resistances in series; snow-ice
+flooding as in lake-ice models such as CLIMo (Duguay et al. 2003). The on-ice snow fraction,
+rain/meltwater slush rules, degree-day melt and the calibration grid are simplifications written
+for this project (see lake_ice_research_ideas.md, section 9.7, for details and limitations).
 
   Snow on ice  hs = f_lake * (snow depth at the lake's NOAA land station) - snow already
                converted to white ice or melted.  f_lake is the median on-ice/land ratio at NEON
@@ -41,7 +46,7 @@ D, OUT = os.path.join("data", "winter_tidy"), os.path.join("data", "model")
 # physical constants
 K_I, RHO_I, RHO_W, L_F = 2.2, 917.0, 1000.0, 3.34e5   # ice conductivity W/m/K, densities kg/m3, latent heat J/kg
 RHO_S = 300.0                                          # snow density on lake ice, kg/m3
-K_S = 2.85e-6 * RHO_S ** 2                             # snow conductivity (Sturm-type fit), ~0.26 W/m/K
+K_S = 2.85e-6 * RHO_S ** 2                             # snow conductivity, Abels (1892) density relation; ~0.26 W/m/K at 300 kg/m3
 H_AIR = 10.0                                           # surface heat transfer coefficient, W/m2/K (calibrated)
 DDF_SNOW, DDF_ICE = 0.004, 0.0015                      # melt, m per °C per day
 H0 = 0.02                                              # ice thickness at the ice-on date, m

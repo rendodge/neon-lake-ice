@@ -12,7 +12,7 @@ How is changing lake ice affecting lake ecosystems in the Northern Highland Lake
 and builds an interactive dashboard of winter, ice and climate conditions.
 
 > **Live dashboard: <https://rendodge.github.io/neon-lake-ice/>** (GitHub Pages; served from [`winter_under_ice_dashboard.html`](winter_under_ice_dashboard.html) on `main`, so it updates whenever a rebuilt dashboard is pushed).
-> The research background, literature and full findings are in [`lake_ice_research_ideas.md`](lake_ice_research_ideas.md).
+> The research background, literature, full findings and a draft **Methods** section (§9) are in [`lake_ice_research_ideas.md`](lake_ice_research_ideas.md).
 
 ## Key findings (winters 2016–2026; see §7 of the research doc for details)
 
@@ -52,6 +52,9 @@ Correlations rest on only 9–10 winters, and the black/white split is modelled,
 | `algae_vs_ice.py` | Screens NEON algae chemistry (C:N, δ¹³C, δ¹⁵N, active chlorophyll) against the preceding winter's ice and climate → `data/algae/` |
 | `camera_ice.py` | Daily ice/open-water classification from NEON's lakeshore cameras (PhenoCam), checked against the Sentinel-2 dates → `data/camera/` |
 | `chem_vs_ice.py` | NEON surface water chemistry: under-ice vs open water, links to ice and algal C:N, single-lab trends → `data/chemistry/` |
+| `underice_light.py` | Water clarity vs colour at the NEON lakes; under-ice light budget per winter, checked against NEON PAR |
+| `ntl_test.py` | Independent test of the Sentinel-2 ice method on 5 NTL-LTER lakes (needs the EDI knb-lter-ntl.32 CSV in `data/ntl/`) |
+| `landscape_lakes.py` | District inventory of 1,170 lakes (NHD, NLCD, Sentinel-2 colour) and the winter light-limitation hypothesis index |
 | `make_timelapse.py` | True-colour Sentinel-2 time-lapse videos of each lake → `assets/timelapse_<SITE>.mp4` |
 | `build_dashboard.py` + `dashboard_template.html` | Builds `winter_under_ice_dashboard.html` from all of the above |
 | `lake_ice_research_ideas.md` | Literature review, research ideas, findings and next steps |
@@ -96,6 +99,9 @@ The scripts read `~/.neon_token` or `NEON_TOKEN`. **Never commit the token.**
 .venv/bin/python algae_vs_ice.py         # algae chemistry vs winter conditions
 .venv/bin/python chem_vs_ice.py          # water chemistry under ice vs open water
 .venv/bin/python camera_ice.py           # lakeshore camera ice dates (downloads ~9,000 PhenoCam images; slow first run)
+.venv/bin/python underice_light.py       # clarity vs colour; under-ice light budget
+.venv/bin/python ntl_test.py             # independent test on NTL-LTER lakes (after adding the EDI CSV)
+.venv/bin/python landscape_lakes.py      # district lake inventory + hypothesis map
 .venv/bin/python make_timelapse.py       # Sentinel-2 time-lapse videos
 .venv/bin/python build_dashboard.py      # → winter_under_ice_dashboard.html
 ```

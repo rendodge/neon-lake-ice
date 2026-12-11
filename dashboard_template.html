@@ -62,6 +62,22 @@ td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
 .vid{margin:0}
 .vid video{display:block;width:100%;max-width:480px;margin:0 auto;border-radius:8px;background:#191919}
 .vid figcaption{text-align:center;font-size:12px;color:var(--text-secondary);margin-top:4px}
+.model-grid{display:grid;grid-template-columns:minmax(280px,460px) 1fr;gap:20px;align-items:start}
+@media (max-width:900px){.model-grid{grid-template-columns:1fr}}
+.model-svg text{font-size:11px;fill:var(--text-secondary)}
+.model-svg text.title{font-size:12px;font-weight:600;fill:var(--text-primary)}
+.model-svg text.dk{fill:#191919}
+.model-svg text.lt{fill:#ffffff}
+.model-svg text.bl{fill:#1b64be}
+:root[data-theme="dark"] .model-svg text.bl{fill:#6aabf1}
+.eqs{font-size:13px;line-height:1.5;color:var(--text-primary)}
+.eqs ol{margin:0;padding-left:20px}
+.eqs li{margin-bottom:10px}
+.eqs math{font-size:15px;margin:6px 0}
+.eqnote{display:block;font-size:12px;color:var(--text-secondary)}
+.params{font-size:12px;margin-top:6px}
+.params td,.params th{padding:2px 8px;text-align:left;border-bottom:1px solid var(--grid)}
+.params td:last-child{color:var(--text-secondary)}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media (max-width:560px){.pair{grid-template-columns:1fr}}
 footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px}
@@ -112,6 +128,88 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
   </div>
 
   <div class="card" style="margin-bottom:16px">
+    <h2>Land–water coupling: water colour, shelter and winter light across the lake district</h2>
+    <p class="note" id="lwNote"></p>
+    <div class="pair">
+      <div id="lightBars"></div>
+      <div>
+        <div class="filters" style="position:static;padding:0;margin:0 0 6px" role="group" aria-label="Map layer"><span>Map layer:</span><span id="mapBtns" style="display:contents"></span></div>
+        <div id="lakeMap"></div>
+        <div class="legend" style="justify-content:space-between;margin-top:4px"><span>less expected limitation</span><span><i class="ramp" id="divKey" style="width:160px"></i></span><span>more expected limitation</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>How the ice model works (<code>ice_model.py</code>)</h2>
+    <p class="note">A daily, one-dimensional model of the snow and ice on each lake, run from the Sentinel-2 ice-on date to ice-off. Inputs are UNDE daily air temperature <i>T</i><sub>a</sub> and the NOAA station's snow depth and precipitation. The numbered processes in the diagram match the equations. Black ice grows from below, white ice forms on top, and melt and refreezing happen at the surface.</p>
+    <div class="model-grid">
+      <svg viewBox="0 0 460 430" role="img" aria-label="Diagram of the ice model layers and processes" class="model-svg">
+        <defs>
+          <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--text-primary)"/></marker>
+          <marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b64be"/></marker>
+          <pattern id="snowdots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r="1" fill="#9c9c9c"/><circle cx="7" cy="8" r="1" fill="#9c9c9c"/></pattern>
+        </defs>
+        <!-- air -->
+        <text x="18" y="24" class="title">Air</text>
+        <text x="18" y="40">daily mean <tspan font-style="italic">T</tspan><tspan baseline-shift="sub" font-size="9">a</tspan> (UNDE tower)</text>
+        <!-- precipitation -->
+        <g stroke="var(--text-secondary)" stroke-width="1.5"><line x1="260" y1="20" x2="252" y2="44"/><line x1="285" y1="16" x2="277" y2="40"/><line x1="310" y1="22" x2="302" y2="46"/></g>
+        <text x="322" y="30">snow (<tspan font-style="italic">T</tspan>≤0) / rain (<tspan font-style="italic">T</tspan>&gt;0)</text>
+        <!-- layers -->
+        <rect x="20" y="70" width="300" height="70" fill="url(#snowdots)" stroke="var(--axis)"/>
+        <rect x="20" y="70" width="300" height="70" fill="#f4f4f4" fill-opacity="0.35"/>
+        <text x="30" y="92" class="title dk">Snow on ice</text><text x="30" y="110" class="dk">h<tspan baseline-shift="sub" font-size="9">s</tspan> = f · land snow</text><text x="30" y="126" class="dk">  − snow already used ①</text>
+        <rect x="20" y="140" width="300" height="50" fill="#b6d5f8"/>
+        <rect x="20" y="190" width="300" height="34" fill="#519ced"/>
+        <text x="30" y="162" class="title dk">White ice: slush ⑤</text><text x="30" y="178" class="dk">refrozen rain / meltwater</text>
+        <text x="30" y="212" class="title lt">White ice: snow-load flooding ④</text>
+        <rect x="20" y="224" width="300" height="86" fill="#0f4a96"/>
+        <text x="30" y="250" class="title lt">Black ice ②</text><text x="30" y="266" class="lt">grows downward from the</text><text x="30" y="280" class="lt">ice–water boundary</text>
+        <rect x="20" y="310" width="300" height="100" fill="#cce3fd" fill-opacity="0.55"/>
+        <text x="30" y="335" class="title">Lake water (0 °C at the ice)</text>
+        <!-- water level line for freeboard -->
+        <line x1="14" y1="148" x2="326" y2="148" stroke="#1b64be" stroke-width="1.5" stroke-dasharray="5 3"/>
+        <text x="332" y="152" class="bl">water level</text>
+        <!-- conductive heat flux arrow -->
+        <line x1="298" y1="300" x2="298" y2="80" stroke="var(--text-primary)" stroke-width="2" marker-end="url(#ar)"/>
+        <text x="332" y="210">heat conducted up</text><text x="332" y="224">through ice + snow, q ②</text>
+        <line x1="328" y1="215" x2="304" y2="215" stroke="var(--axis)"/>
+        <!-- water heat flux -->
+        <line x1="220" y1="395" x2="220" y2="316" stroke="#1b64be" stroke-width="2" marker-end="url(#arB)"/>
+        <text x="332" y="372" class="bl">heat from water,</text><text x="332" y="386" class="bl">F<tspan baseline-shift="sub" font-size="9">w</tspan> (slows growth) ③</text>
+        <line x1="328" y1="378" x2="226" y2="378" stroke="#1b64be" stroke-opacity="0.5"/>
+        <!-- flooding arrows -->
+        <path d="M255,300 C252,260 258,220 255,152" fill="none" stroke="#1b64be" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arB)"/>
+        <text x="30" y="300" class="lt" font-size="10">water floods up through cracks ④ →</text>
+        <!-- snow weight -->
+        <line x1="215" y1="76" x2="215" y2="128" stroke="var(--text-primary)" stroke-width="2" marker-end="url(#ar)"/>
+        <text x="221" y="124" class="dk" font-size="10">weight</text>
+        <!-- melt -->
+        <text x="332" y="80">melt when <tspan font-style="italic">T</tspan>&gt;0 ⑥:</text><text x="332" y="94">snow, then white,</text><text x="332" y="108">then black ice</text>
+      </svg>
+      <div class="eqs">
+        <ol>
+          <li><b>Snow on the ice:</b> the land-station depth scaled by the on-ice/land ratio <i>f</i> (median at NEON visits), minus snow already turned into ice or melted.
+            <math display="block"><mrow><msub><mi>h</mi><mi>s</mi></msub><mo>=</mo><mi>f</mi><mo>·</mo><msub><mi>S</mi><mtext>land</mtext></msub><mo>−</mo><msub><mi>h</mi><mtext>used</mtext></msub></mrow></math></li>
+          <li><b>Black-ice growth</b> (days with <i>T</i><sub>a</sub> &lt; 0 °C): heat flows up through ice, snow and the air boundary layer (resistances in series). With the calibrated snow density, snow insulates about 6× better than ice per cm (k<sub>i</sub>/k<sub>s</sub> ≈ 6).
+            <math display="block"><mrow><mfrac><mrow><mi>d</mi><msub><mi>h</mi><mi>b</mi></msub></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>q</mi><mo>−</mo><msub><mi>F</mi><mi>w</mi></msub></mrow><mrow><msub><mi>ρ</mi><mi>i</mi></msub><mi>L</mi></mrow></mfrac><mo>,</mo><mspace width="0.6em"/><mi>q</mi><mo>=</mo><mfrac><mrow><msub><mi>k</mi><mi>i</mi></msub><mo>(</mo><msub><mi>T</mi><mi>f</mi></msub><mo>−</mo><msub><mi>T</mi><mi>a</mi></msub><mo>)</mo></mrow><mrow><mi>h</mi><mo>+</mo><mfrac><msub><mi>k</mi><mi>i</mi></msub><msub><mi>k</mi><mi>s</mi></msub></mfrac><msub><mi>h</mi><mi>s</mi></msub><mo>+</mo><mfrac><msub><mi>k</mi><mi>i</mi></msub><mi>H</mi></mfrac></mrow></mfrac></mrow></math>
+            <span class="eqnote">with total ice <i>h</i> = <i>h</i><sub>b</sub> + <i>h</i><sub>w</sub> and snow conductivity <i>k</i><sub>s</sub> = 2.85×10⁻⁶ <i>ρ</i><sub>s</sub>² (W m⁻¹ K⁻¹).</span></li>
+          <li><b>Heat from the water</b> <i>F</i><sub>w</sub> slows growth every day and melts ice from below on warm days. It's calibrated.</li>
+          <li><b>White ice from snow-load flooding:</b> when the snow is heavy enough to push the ice surface below water level (Archimedes), water floods the bottom of the snow, which freezes:
+            <math display="block"><mrow><msub><mi>ρ</mi><mi>s</mi></msub><msub><mi>h</mi><mi>s</mi></msub><mo>&gt;</mo><mo>(</mo><msub><mi>ρ</mi><mi>w</mi></msub><mo>−</mo><msub><mi>ρ</mi><mi>i</mi></msub><mo>)</mo><mi>h</mi><mspace width="0.6em"/><mo>⇒</mo><mspace width="0.6em"/><mi>Δ</mi><msub><mi>h</mi><mi>w</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>ρ</mi><mi>s</mi></msub><msub><mi>h</mi><mi>s</mi></msub><mo>−</mo><mo>(</mo><msub><mi>ρ</mi><mi>w</mi></msub><mo>−</mo><msub><mi>ρ</mi><mi>i</mi></msub><mo>)</mo><mi>h</mi></mrow><mrow><msub><mi>ρ</mi><mi>s</mi></msub><mo>+</mo><msub><mi>ρ</mi><mi>w</mi></msub><mo>−</mo><msub><mi>ρ</mi><mi>i</mi></msub></mrow></mfrac></mrow></math>
+            <span class="eqnote">That depth of snow moves into the white-ice layer, which restores the balance.</span></li>
+          <li><b>White ice from rain and meltwater (slush):</b> liquid water <i>W</i> (rain on days above 0 °C, plus snowmelt) is held in the snow. On bare ice a share <i>d</i> drains away and at most 2 cm stays. On cold days it refreezes at <i>r</i> = min(<i>W</i>, <i>a</i><sub>r</sub>·(−<i>T</i><sub>a</sub>)). It fills the snow's pores, and any excess forms superimposed ice:
+            <math display="block"><mrow><mi>Δ</mi><msub><mi>h</mi><mtext>slush</mtext></msub><mo>=</mo><mo>min</mo><mo>(</mo><msub><mi>h</mi><mi>s</mi></msub><mo>,</mo><mfrac><mi>r</mi><mi>φ</mi></mfrac><mo>)</mo><mo>,</mo><mspace width="0.6em"/><mi>φ</mi><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><msub><mi>ρ</mi><mi>s</mi></msub><msub><mi>ρ</mi><mi>i</mi></msub></mfrac></mrow></math></li>
+          <li><b>Melt</b> (days with <i>T</i><sub>a</sub> &gt; 0 °C, degree-day method): snow melts at <i>a</i><sub>s</sub>·<i>T</i><sub>a</sub>, and the remaining energy melts slush ice, then flood ice, then black ice at <i>a</i><sub>i</sub>·<i>T</i><sub>a</sub>.</li>
+        </ol>
+        <div id="modelParams"></div>
+        <p class="eqnote" style="margin-top:10px"><b>Sources:</b> the black ice / snow ice / snow structure follows Leppäranta (1983, <i>Nordic Hydrology</i>). Growth uses Stefan's law (1891) with snow and air resistances in series. Snow-ice flooding works as in lake-ice models such as CLIMo (Duguay et al. 2003). Snow conductivity is the Abels (1892) density relation. The on-ice snow fraction, slush rules, degree-day melt and calibration are simplifications written for this project. <b>Limitations:</b> the black/white split isn't validated (NEON measures total ice only). The calibrated F<sub>w</sub> = 16 W m⁻² is far above measured water-to-ice fluxes (about 1–2 W m⁻²; Bogdanov et al. 2023), so it is likely compensating for missing snow processes. <b>Temperature source:</b> driving the model with NOAA's homogenized daily temperatures (Vilas County) instead of the UNDE tower barely changes the results: mean white share 23.0% vs 24.6%, and the same ranking of winters (Spearman 0.97). Comparable models fit total thickness well but get snow-ice fractions wrong (Kallel et al. 2024; Strötz et al. 2026). Full methods and references: <code>lake_ice_research_ideas.md</code> §9.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
     <h2>White ice vs black ice by winter (modelled)</h2>
     <p class="note" id="whiteNote"></p>
     <div class="legend"><span><i style="background:#0f4a96;height:9px;width:12px"></i>Black ice</span><span><i style="background:#519ced;height:9px;width:12px"></i>White ice from snow load (flooding)</span><span><i style="background:#b6d5f8;height:9px;width:12px"></i>White ice from rain and meltwater (refrozen slush)</span><span><i class="dot" style="background:var(--text-primary)"></i>NEON measured total (thickest visit that winter)</span></div>
@@ -145,7 +243,7 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
 
   <div class="card" style="margin-bottom:16px">
     <h2>Days when air temperature crossed 0 °C at UNDE, per winter</h2>
-    <p class="note">A day counts when its minimum was below 0 °C and its maximum above 0 °C (Dec–Mar, measured above the canopy at the UNDERC tower, about 26 m). Swings around freezing are linked to white-ice formation (Weyhenmeyer et al. 2022). The bars show the share of days with data, since some winters have gaps. Hover a bar for the counts.</p>
+    <p class="note">A day counts when its minimum was below 0 °C and its maximum above 0 °C (Dec–Mar, measured above the canopy at the UNDERC tower, about 26 m). Swings around freezing are linked to white-ice formation (Weyhenmeyer et al. 2022). The bars show the share of days with data, since some winters have gaps. Hover a bar for the counts. The tower, 26 m up, records about 15% fewer freeze–thaw days than NOAA's ground-level county grid, so use these for comparing winters, not as absolute counts; the long-term trend card uses the county grid.</p>
     <div id="ftDays"></div>
   </div>
 
@@ -365,7 +463,7 @@ function seasonTicks(w) { const out = []; for (const [y, m] of [[w - 1, 9], [w -
 function s2Gantt() {
   const host = document.getElementById("s2gantt");
   const CM = DATA.cam;
-  if (CM) document.getElementById("camNote").innerHTML = `<b>Check against NEON's lakeshore cameras</b> (DP1.20002.001, via PhenoCam; diamonds). Every October–May midday image was scored over a lake-surface box using colour, brightness, texture and near-infrared, then classified as ice or open water by a random forest trained on the Sentinel-2 clear-sky days. Tested one winter at a time it agrees with Sentinel-2 on ${CM.acc ? Math.round(CM.acc[0] * 100) + "% of " + CM.acc[1] : "most"} days. Daily probabilities were smoothed over 5 days. Camera ice-on is the first day (from 1 Nov) of 7 straight iced days; ice-off is the last iced day before 7 straight open days. Agreement with Sentinel-2: ice-on median ${CM.on.med} days apart (${CM.on.w7} of ${CM.on.n} lake-winters within a week); ice-off median ${CM.off.med} days (${CM.off.w7} of ${CM.off.n}). Checking the images by eye explains the big gaps. Messy freeze-ups partly reopen (Crampton, Dec 2023), and the camera's ice-off can catch a temporary break-up: Little Rock opened in early March 2024, then refroze before the final ice-off. Calm, reflective water is the classifier's main error.`;
+  if (CM) document.getElementById("camNote").innerHTML = `<b>Check against NEON's lakeshore cameras</b> (DP1.20002.001, via PhenoCam; diamonds). Every October–May midday image was scored over a lake-surface box using colour, brightness, texture and near-infrared, then classified as ice or open water by a random forest trained on the Sentinel-2 clear-sky days. Tested one winter at a time it agrees with Sentinel-2 on ${CM.acc ? Math.round(CM.acc[0] * 100) + "% of " + CM.acc[1] : "most"} days. Daily probabilities were smoothed over 5 days. Camera ice-on is the first day (from 1 Nov) of 7 straight iced days; ice-off is the last iced day before 7 straight open days. Agreement with Sentinel-2: ice-on median ${CM.on.med} days apart (${CM.on.w7} of ${CM.on.n} lake-winters within a week); ice-off median ${CM.off.med} days (${CM.off.w7} of ${CM.off.n}). Checking the images by eye explains the big gaps. Messy freeze-ups partly reopen (Crampton, Dec 2023), and the camera's ice-off can catch a temporary break-up: Little Rock opened in early March 2024, then refroze before the final ice-off. Calm, reflective water is the classifier's main error.` + (DATA.ntl ? ` <b>Independent test on ${DATA.ntl.lakes} NTL-LTER lakes</b> (Allequash, Big Muskellunge, Crystal, Sparkling, Trout; winters ${DATA.ntl.winters}; rules unchanged, lake outlines from OpenStreetMap), against the NTL ice records (EDI knb-lter-ntl.32). <i>Ice-off:</i> mean error ${DATA.ntl.off.mae.toFixed(1)} days vs ${DATA.ntl.off.scl_mae.toFixed(1)} for Sentinel-2's built-in snow/ice label. The reflectance method was closer in ${DATA.ntl.off.better} lake-winters and the label in ${DATA.ntl.off.worse} (Wilcoxon p = ${DATA.ntl.off.p.toFixed(3)}); the label calls ice-off early (bias ${DATA.ntl.off.scl_bias.toFixed(1)} days). <i>Ice-on:</i> no difference (mean error ${DATA.ntl.on.mae.toFixed(1)} vs ${DATA.ntl.on.scl_mae.toFixed(1)} days, p = ${DATA.ntl.on.p.toFixed(2)}), except in the bare-ice winter 2023–24, when the label was 35–40 days late. Large lakes get early ice-on dates, because bays freeze before the whole lake, which is NTL's definition of ice-on.` : "");
   const rows = DATA.s2dates;
   if (!rows.length) { host.textContent = "No Sentinel-2 results yet: run s2_ice.py."; return; }
   const ws = [...new Set(rows.map(r => r[1]))].sort();
@@ -777,6 +875,83 @@ function chemCharts() {
   });
 }
 
+// ---------- ice model explainer: calibrated parameters ----------
+function modelParams() {
+  const C = DATA.whiteCal; if (!C) return;
+  const ks = 2.85e-6 * C.rho_s * C.rho_s;
+  const rows = [
+    ["k<sub>i</sub>", "2.2 W m⁻¹ K⁻¹", "ice thermal conductivity", "fixed"],
+    ["ρ<sub>i</sub>, ρ<sub>w</sub>", "917, 1000 kg m⁻³", "ice and water density", "fixed"],
+    ["L", "3.34×10⁵ J kg⁻¹", "latent heat of fusion", "fixed"],
+    ["T<sub>f</sub>", "0 °C", "freezing point at the ice–water boundary", "fixed"],
+    ["ρ<sub>s</sub>", `${C.rho_s} kg m⁻³`, `snow density (→ k<sub>s</sub> = ${ks.toFixed(2)} W m⁻¹ K⁻¹)`, "calibrated"],
+    ["H", `${C.h_air} W m⁻² K⁻¹`, "air–surface heat transfer", "calibrated"],
+    ["F<sub>w</sub>", `${C.f_w} W m⁻²`, "heat flux from lake water to ice", "calibrated"],
+    ["d", `${C.drain}`, "share of water on bare ice lost through cracks", "calibrated"],
+    ["f", `${C.snow_ratio.CRAM.toFixed(2)} (CRAM), ${C.snow_ratio.LIRO.toFixed(2)} (LIRO)`, "snow on ice ÷ snow on land", "NEON visits"],
+    ["a<sub>s</sub>, a<sub>i</sub>, a<sub>r</sub>", "4, 1.5, 2 mm °C⁻¹ d⁻¹", "snow melt, ice melt, refreeze rates", "fixed"],
+    ["h₀", "2 cm", "ice thickness on the ice-on date", "fixed"]];
+  document.getElementById("modelParams").innerHTML = `<b style="font-size:13px">Parameters</b> <span class="eqnote" style="display:inline">(calibrated by grid search against the 41 NEON thickness measurements: RMSE ${C.rmse.toFixed(1)} cm, bias ${C.bias > 0 ? "+" : ""}${C.bias.toFixed(1)} cm, r = ${C.r.toFixed(2)})</span><table class="params"><tr><th>Symbol</th><th>Value</th><th>Meaning</th><th>Source</th></tr>` + rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join("") + `</table>`;
+}
+
+// ---------- land-water coupling ----------
+const DIV = ["#1757ac", "#338ced", "#84b9f3", "#efefef", "#f5a3a3", "#ec4647", "#b52a2b"];
+function lwCharts() {
+  const LS = DATA.landscape; if (!LS) return;
+  document.getElementById("lwNote").innerHTML = `<b>1. Water colour vs clarity at the NEON lakes:</b> both are clear, low-colour lakes (DOC about 4.6 mg/L at Crampton, 3.7 at Little Rock). Across 207 paired dates, DOC and UV absorbance explain only 2–8% of the variation in light attenuation (Kd about 0.4–0.55 m⁻¹ from Secchi depth), and nothing within either lake. Colour effects need the browner lakes of the wider district. <b>2. Under-ice light budget (left):</b> the share of incoming light passing through the modelled snow, white ice and black ice in late February–March, using Donini et al. (2026) albedo and attenuation (snow 8.96, white ice 4.35, black ice 0.79 m⁻¹). It ranges from about 3% (Crampton 2018) to 38% (2024). It tracks NEON's under-ice light sensors day to day (ρ = 0.71–0.86 for the newer sensors). <b>But it predicts spring algal C:N less well than the white-ice share does</b>, and for 2019–2023 alone it points the wrong way. That argues against a simple light mechanism for the C:N pattern. <b>3. District map (right):</b> ${LS.lakes.length} lakes of 5 ha or more (USGS NHD). Each lake gets a <i>hypothesised</i> winter light-limitation index: the unweighted mean of z-scores for water colour (Sentinel-2 summer blue:green ratio; browner = higher), shoreline shelter (NLCD tree cover within 100 m; more shelter keeps snow on the ice) and small fetch (less wind to scour snow). The colour index ranks the known lakes sensibly (Crystal and Sparkling clearest, Crampton browner than Little Rock, matching NEON DOC). It's only weakly tied to wetland cover within 500 m (ρ = −0.09), and the weights are untested. <b>Treat the map as a sampling plan, not a result.</b> Testing it needs under-ice light or ice-quality measurements across contrasting lakes.`;
+  // left: late-winter light through ice
+  const R = LS.light || [], ws = [...new Set(R.map(r => r[1]))].sort();
+  const f = frame(document.getElementById("lightBars"), 520, 300, {l: 46, r: 10, t: 40, b: 30});
+  el("text", {x: 6, y: 12, class: "title"}, f.svg).textContent = "Light passing through snow + ice, late Feb–Mar (model)";
+  el("text", {x: 6, y: 26}, f.svg).textContent = "% of incoming light reaching the water under the ice (log scale)";
+  const yl = lin(Math.log10(2), Math.log10(50), f.y1, f.y0), y = v => yl(Math.log10(Math.max(2, v)));
+  yAxis(f, [2, 5, 10, 20, 50], y, "%", v => v + "%");
+  el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+  const band = (f.x1 - f.x0) / ws.length, bw = Math.min(14, band * 0.32);
+  ws.forEach((w, k) => {
+    const cx = f.x0 + band * (k + 0.5);
+    el("text", {x: cx, y: f.y1 + 16, "text-anchor": "middle"}, f.svg).textContent = `’${String(w).slice(2)}`;
+    SITES.forEach((site, j) => {
+      const r = R.find(q => q[0] === site && q[1] === w); if (!r) return;
+      const x0 = cx + (j ? 1 : -1 - bw), top = y(r[2]), h = f.y1 - top, rr = Math.min(3, h);
+      el("path", {d: `M${x0},${f.y1}V${top + rr}Q${x0},${top} ${x0 + rr},${top}H${x0 + bw - rr}Q${x0 + bw},${top} ${x0 + bw},${top + rr}V${f.y1}Z`, fill: SITE_VAR[site]}, f.svg);
+      const hit = el("rect", {x: x0, y: f.y0, width: bw, height: f.y1 - f.y0, fill: "transparent"}, f.svg);
+      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b> · winter ${w - 1}–${String(w).slice(2)}<br>Light through snow + ice, late Feb–Mar: <b>${fmt(r[2], 1)}%</b>`));
+      hit.addEventListener("mouseleave", hideTip);
+    });
+  });
+  // right: map
+  const layers = [["index", 3, "Light-limitation index (hypothesis)"], ["colour", 4, "Water colour (browner →)"], ["shelter", 5, "Shoreline shelter"], ["fetch", 6, "Small fetch"]];
+  let cur = 3;
+  const host = document.getElementById("mapBtns");
+  for (const [k, i, lab] of layers) { const b = document.createElement("button"); b.textContent = lab; b.onclick = () => { cur = i; drawMap(); for (const x of host.children) x.setAttribute("aria-pressed", x === b); }; if (i === 3) b.setAttribute("aria-pressed", true); host.appendChild(b); }
+  document.getElementById("divKey").style.background = `linear-gradient(90deg, ${DIV.join(",")})`;
+  const marks = {"Crampton Lake": "CRAM (NEON)", "Little Rock Lake": "LIRO (NEON)", "Trout Lake": "Trout (NTL)", "Sparkling Lake": "Sparkling (NTL)", "Allequash Lake": "Allequash (NTL)", "Big Muskellunge Lake": "Big Musky (NTL)"};
+  function drawMap() {
+    const L = LS.lakes, lons = L.map(r => r[0]), lats = L.map(r => r[1]);
+    const lo0 = Math.min(...lons) - 0.02, lo1 = Math.max(...lons) + 0.02, la0 = Math.min(...lats) - 0.02, la1 = Math.max(...lats) + 0.02;
+    const k = Math.cos((la0 + la1) / 2 * Math.PI / 180), W = 520, Hh = Math.round(W * (la1 - la0) / ((lo1 - lo0) * k)) + 20;
+    const g = frame(document.getElementById("lakeMap"), W, Math.min(Hh, 560), {l: 6, r: 6, t: 6, b: 14});
+    const sx = (g.x1 - g.x0) / ((lo1 - lo0) * k), sy = (g.y1 - g.y0) / (la1 - la0), sc = Math.min(sx, sy);
+    const px = lon => g.x0 + (lon - lo0) * k * sc, py = lat => g.y1 - (lat - la0) * sc;
+    const col = v => DIV[Math.max(0, Math.min(6, Math.round((v + 1.5) / 3 * 6)))];
+    el("rect", {x: g.x0, y: g.y0, width: g.x1 - g.x0, height: g.y1 - g.y0, fill: "none", stroke: "var(--grid)"}, g.svg);
+    for (const r of [...L].sort((a, b) => b[2] - a[2])) {
+      const rad = Math.max(1.6, Math.sqrt(r[2]) * 0.32), cx = px(r[0]), cy = py(r[1]);
+      const c = el("circle", {cx, cy, r: rad, fill: col(r[cur]), stroke: "var(--surface-1)", "stroke-width": 0.6}, g.svg);
+      c.addEventListener("mousemove", ev => showTip(ev, `<b>${r[7] || "Unnamed lake"}</b> · ${r[2]} ha<br>Light-limitation index: <b>${fmt(r[3], 2)}</b><br>z colour ${fmt(r[4], 1)} · z shelter ${fmt(r[5], 1)} · z small fetch ${fmt(r[6], 1)}`));
+      c.addEventListener("mouseleave", hideTip);
+    }
+    for (const r of L) if (marks[r[7]] && (r[7] !== "Crystal Lake")) {
+      const cx = px(r[0]), cy = py(r[1]);
+      el("circle", {cx, cy, r: Math.max(5, Math.sqrt(r[2]) * 0.32 + 2), fill: "none", stroke: "var(--text-primary)", "stroke-width": 1.5}, g.svg);
+      if (["Crampton Lake", "Little Rock Lake", "Trout Lake"].includes(r[7])) el("text", {x: cx + 8, y: cy + (r[7] === "Little Rock Lake" ? 12 : -6)}, g.svg).textContent = marks[r[7]];
+    }
+    el("text", {x: g.x1, y: g.y1 + 12, "text-anchor": "end"}, g.svg).textContent = "circles sized by lake area; outlined: NEON lakes and NTL-LTER lakes (Trout, Allequash, Big Musky, Sparkling)";
+  }
+  drawMap();
+}
+
 // ---------- 1. ice & snow dot strips (x = winter, jittered by visit date) ----------
 function visitDots(hostId, valueIdx, label) {
   const rows = DATA.ice.filter(r => r[valueIdx] != null);
@@ -811,7 +986,7 @@ const tColor = t => BLUE[Math.max(0, Math.min(BLUE.length - 1, Math.round(t / TM
 function heatmap(site, w) {
   const host = document.getElementById("hm" + site);
   const rows = [];
-  for (const c of DATA.chain) if (c[0] === site && c[1] === w) c[4].forEach((v, k) => { if (v) rows.push([site, w, c[3] + k, c[2], v[1], v[0]]); });
+  for (const c of DATA.chain) if (c[0] === site && c[1] === w) c[5].forEach((v, k) => { if (v != null) rows.push([site, w, c[3] + k, c[2], c[4], v]); });
   const f = frame(host, 520, 260, {l: 44, r: 10, t: 26, b: 28});
   el("text", {x: f.x0, y: 12, class: "title"}, f.svg).textContent = SITE_NAME[site];
   if (!rows.length) { el("text", {x: (f.x0 + f.x1) / 2, y: (f.y0 + f.y1) / 2, "text-anchor": "middle", class: "empty"}, f.svg).textContent = "No temperature-chain data this winter"; return; }
@@ -936,6 +1111,8 @@ warmCharts();
 ftLongChart();
 iceTempCharts();
 thickCharts();
+lwCharts();
+modelParams();
 whiteCharts();
 whiteFtCharts();
 chemCharts();

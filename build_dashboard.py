@@ -21,18 +21,20 @@ ice_rows = [[r.site, int(r.winter), r.d, r.iceThickness,
 
 ch = pd.read_csv(os.path.join(D, "temp_chain_daily.csv"))
 ch["i"] = day_idx(ch["day"], ch["winter"])
-# compact: one record per sensor-winter -> [site, winter, hor_ver, firstDay, [temp per day or None]]
+# compact: one record per sensor-winter -> [site, winter, hor_ver, firstDay, meanDepth, [temp per day or None]]
 chain_rows = []
 for (site, w, hv), grp in ch.groupby(["site", "winter", "hor_ver"]):
     grp = grp.sort_values("i")
     i0 = int(grp["i"].min())
     series = [None] * (int(grp["i"].max()) - i0 + 1)
     for r in grp.itertuples():
-        series[int(r.i) - i0] = [round(r.temp, 2), round(r.depth, 2)]
-    chain_rows.append([site, int(w), hv, i0, series])
+        series[int(r.i) - i0] = round(r.temp, 2)
+    chain_rows.append([site, int(w), hv, i0, round(float(grp["depth"].mean()), 2), series])
 
 par = pd.read_csv(os.path.join(D, "par_daily.csv"))
 par["i"] = day_idx(par["day"], par["winter"])
+par["par_mean"] = par["par_mean"].round(1)
+par["par_max"] = par["par_max"].round(0)
 par_rows = par[["site", "winter", "i", "hor_ver", "par_mean", "par_max"]].values.tolist()
 
 pr = pd.read_csv(os.path.join(D, "do_profiles.csv"))
@@ -317,6 +319,7 @@ if os.path.exists(_nf):
     from scipy import stats as _st4
     _c = pd.read_csv(_nf, dtype={"fips": str}, parse_dates=["date"])
     _c = _c[_c["fips"] == "55125"].copy()
+    _c = _c[(_c["tmax"] > -999) & (_c["tmin"] > -999)]                 # drop NOAA missing-value codes
     _c["w"] = _c["date"].dt.year + (_c["date"].dt.month == 12).astype(int)
     _c["ft"] = (_c["tmin"] < 0) & (_c["tmax"] > 0)
     _h = _c.groupby("w").agg(n=("ft", "size"), ft=("ft", "sum"), tavg=("tavg", "mean"))
@@ -390,7 +393,36 @@ if os.path.exists(_cv):
     _acc = _re.findall(r"accuracy vs Sentinel-2 labels: ([0-9.]+) on (\d+) days", open(_log).read()) if os.path.exists(_log) else []
     cam["acc"] = [float(_acc[-1][0]), int(_acc[-1][1])] if _acc else None
 
-data = {"cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
+# ---- land-water coupling: light budget + district lake inventory ----
+landscape = None
+_li = os.path.join("data", "landscape", "lake_inventory.csv")
+if os.path.exists(_li):
+    _L = pd.read_csv(_li).dropna(subset=["light_limitation_index"])
+    landscape = {"lakes": [[round(r.lon, 3), round(r.lat, 3), round(r.area_ha), round(r.light_limitation_index, 2),
+                            round(r.z_colour, 1), round(r.z_shelter, 1), round(r.z_smallfetch, 1), r.name if isinstance(r.name, str) else ""]
+                           for r in _L.itertuples()]}
+_lt = os.path.join("data", "model", "underice_light_index.csv")
+if os.path.exists(_lt):
+    _T = pd.read_csv(_lt)
+    landscape = landscape or {}
+    landscape["light"] = [[r.site, int(r.winter), round(r.T_ice * 100, 1)] for r in _T.itertuples()]
+# NTL-LTER independent test of the Sentinel-2 method
+ntl = None
+_nv = os.path.join("data", "ntl", "ntl_validation.csv")
+if os.path.exists(_nv):
+    _V = pd.read_csv(_nv)
+    from scipy.stats import wilcoxon as _wx
+    ntl = {}
+    for k in ("on", "off"):
+        q = _V[[f"err_{k}", f"scl_err_{k}"]].dropna()
+        ntl[k] = {"n": len(q), "mae": float(q[f"err_{k}"].abs().mean()), "scl_mae": float(q[f"scl_err_{k}"].abs().mean()),
+                  "w7": int((q[f"err_{k}"].abs() <= 7).sum()), "scl_w7": int((q[f"scl_err_{k}"].abs() <= 7).sum()),
+                  "bias": float(q[f"err_{k}"].mean()), "scl_bias": float(q[f"scl_err_{k}"].mean()),
+                  "better": int((q[f"err_{k}"].abs() < q[f"scl_err_{k}"].abs()).sum()), "worse": int((q[f"err_{k}"].abs() > q[f"scl_err_{k}"].abs()).sum()),
+                  "p": float(_wx(q[f"err_{k}"].abs(), q[f"scl_err_{k}"].abs()).pvalue)}
+    ntl["lakes"] = int(_V["site"].nunique()); ntl["winters"] = f"{int(_V['winter'].min())}–{int(_V['winter'].max())}"
+
+data = {"ntl": ntl, "landscape": landscape, "cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
 html = open("dashboard_template.html").read().replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":")))
 open("winter_under_ice_dashboard.html", "w").write(html)
 print("wrote winter_under_ice_dashboard.html", round(len(html) / 1024), "KB")

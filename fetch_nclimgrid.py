@@ -42,6 +42,8 @@ def fetch(ym):
             continue
         df = pd.read_parquet(io.BytesIO(raw))
         df = df[df["fips"].isin(COUNTIES)].copy()
+        for c in ("tmax", "tmin", "tavg", "prcp"):                      # -999.99 = missing in NOAA files
+            df.loc[df[c] <= -999, c] = float("nan")
         df["status"] = status
         return df
     return None

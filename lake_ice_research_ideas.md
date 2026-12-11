@@ -202,6 +202,21 @@ Ice timing follows the temperature of the months when it happens, not the whole-
 - **Long-term change (open water, annual medians), checked within single-lab periods because labs changed:** **Little Rock DOC fell** (about −0.1 mg/L per year, 2015–2023, p = 0.03), and **total P fell at both lakes 2021–2026** (p = 0.056 each). Declining P supply is a possible alternative cause of the rising phytoplankton C:N since 2018. Apparent SUVA, iron and Crampton DOC trends weaken within single labs.
 - **Lab changes to keep in mind:** DOC, UV and Fe moved from Colorado State to the Illinois State Water Survey (2023–24); P moved from Colorado State to Florida International (2019–21).
 
+### 7.11 Independent test of the Sentinel-2 method on NTL-LTER lakes (`ntl_test.py`)
+- **Set-up:** the reflectance rules, tuned only on Crampton and Little Rock, were applied **unchanged** to 5 NTL-LTER lakes: Allequash, Big Muskellunge, Crystal, Sparkling and Trout (0.3–15 km²). Lake outlines came from OpenStreetMap; Trout Bog and Crystal Bog are too small for 20 m pixels. They were compared with the NTL ice records (EDI knb-lter-ntl.32; winters 2017–2025, 45 lake-winters), alongside dates from Sentinel-2's built-in snow/ice label under the same date rules.
+- **Ice-off:** mean error 7.3 days vs 10.0 for the built-in label. The reflectance method was closer in 14 lake-winters and the label in 3 (Wilcoxon p = 0.016). The label calls ice-off early (bias −7.6 days), because it reads wet, rotten ice as water.
+- **Ice-on:** no difference overall (9.4 vs 10.3 days, p = 0.96). In the bare-ice winter 2023–24 the reflectance method was within 2–7 days at Allequash, Big Muskellunge and Crystal, while the label was **35–40 days late**.
+- **Weak spots:** on large lakes the method gives early ice-on dates, because bays freeze before NTL's "whole lake covered" ice-on. In 2024 it dated the mid-March break-up rather than the final ice-off at two lakes. Overall accuracy (7–9 days mean error) is lower than the camera agreement at the NEON lakes. A whole-lake-coverage rule should be designed on the NEON lakes and then re-tested here.
+
+### 7.12 Land–water coupling: water colour, shelter and winter light (`underice_light.py`, `landscape_lakes.py`)
+- **Colour vs clarity at the NEON lakes:** both lakes are clear and low in colour (median DOC 4.6 mg/L at CRAM, 3.7 at LIRO; Kd ≈ 0.41–0.45 m⁻¹). DOC and UV₂₅₄ explain only 2–8% of the variation in clarity across 207 paired dates, with no relationship within either lake, and the two clarity measures don't even agree on the sign. **Colour effects need the browner lakes elsewhere in the district.**
+- **Under-ice light budget:** using Donini et al. (2026) albedo and attenuation with the modelled snow, white ice and black ice, late-winter transmission ranges from about **3% (CRAM 2018) to 38% (2024)**. It tracks NEON's under-ice PAR sensors day to day (ρ = 0.43–0.57 for the older sensors, **0.71–0.86** for the newer ones).
+- **Light vs algal C:N:** the modelled light predicts spring phytoplankton C:N *less* well than the white-ice share does (ρ = +0.53 vs −0.86), and for 2019–2023 alone it points the wrong way. **This weakens the light explanation of §7.8.** The white-ice share may be standing in for something else about snowy, cold winters, such as nutrient build-up, temperature or the timing of spring sampling.
+- **District inventory:** 1,170 lakes of 5 ha or more (USGS NHD). For each lake: area, shoreline development, fetch, tree cover within 100 m of shore and wetland within 500 m (NLCD 2021), and a Sentinel-2 summer blue:green colour index (lower = browner).
+  - **The colour index ranks the known lakes sensibly:** Crystal and Sparkling clearest, Allequash browner, and Crampton browner than Little Rock, matching NEON DOC.
+  - **It's only weakly related to wetland cover** within 500 m (ρ = −0.09). The index is also affected by algae, and a buffer isn't a true watershed.
+- **Hypothesis map:** an unweighted index of colour + shoreline shelter + small fetch marks where winter under-ice light limitation is *expected* to be strongest. It's on the dashboard as a **sampling plan**: pick contrasting lakes, then measure ice quality and under-ice light there.
+
 ## 8. Revised next steps (priority order)
 1. **Measure black vs white ice directly.** Take ice cores or auger holes at CRAM and LIRO on NEON visit dates and log black, white and slush layers plus snow depth. This is the single most valuable addition: it tests the white-ice model, the snow → thicker-ice result (§7.4), and the freeze–thaw hypothesis (§7.6), and it provides training data for optical ice-quality mapping. Check whether NTL-LTER already logs ice layers on its lakes.
 2. **Optical ice quality (Idea 2, revised):** on snow-free, cloud-free dates, use Sentinel-2 green/NIR/SWIR reflectance to separate bare black ice (green ≈ 0.03) from white ice (≈ 0.2+). Calibrate against the cores. Skip Sentinel-1 for black ice.
@@ -209,9 +224,152 @@ Ice timing follows the temperature of the months when it happens, not the whole-
 4. **Use homogenized daily climate at the lakes:** take nClimGrid-Daily grid cells (not county averages) at CRAM and LIRO to drive the ice model and count freeze–thaw days at each lake; rerun the white-ice model back to 1951 to estimate long-term white-ice change.
 5. **Under-ice light → ecology (Idea 3):** model under-ice PAR from black/white ice and snow (Donini et al. 2026 coefficients), compare with NEON PAR sensors, and relate it to DO depletion, CH₄ build-up and spring plankton.
 6. **CH₄:** ask NEON about inter-lab comparisons at the 2024 and 2026 lab changes and the March 2023 55.0 ppmv values; convert to dissolved concentrations (`neonUtilities::def.calc.sdg`).
+8. **Landscape test of winter light limitation (§7.12):** choose about 10–15 lakes spanning the hypothesis map (colour × shelter × fetch). At each, measure ice and snow layers and under-ice PAR on one or two late-winter dates, and take a DOC/colour sample. This tests whether landscape features predict ice quality and under-ice light, and then refines the index weights. Improve the colour index with true watersheds (NHDPlus catchments) and calibrate it against DOC from Wisconsin DNR or NTL lakes.
+9. **Sentinel-2 method v2 (§7.11):** add a whole-lake-coverage ice-on rule and a refreeze-aware ice-off rule. Design them on the NEON lakes and camera data, then re-test on the NTL lakes without further tuning.
 7. **Algal C:N and under-ice light (§7.8):** test the white-ice → lower spring C:N hypothesis.
    - **More years:** add 2026 and later springs as NEON releases them.
    - **Protocol change:** ask NEON whether the 2024 composite protocol shifts C:N.
    - **Measured light:** use NEON's under-water PAR in the late-winter weeks as a direct light measure instead of modelled white ice.
    - **Cores:** with the black/white ice cores (step 1) this becomes a direct test.
    - **Detritus:** separate algal from detrital seston, for example with chlorophyll : carbon ratios.
+
+## 9. Methods
+
+*Written as a draft methods section for a report or paper. Each subsection names the script that does the work. All analysis is in Python 3.10 (pandas 2.3, NumPy 2.2, SciPy 1.15, scikit-learn 1.7, rasterio 1.4 / GDAL 3.10; full list in `requirements.txt`). Data were accessed on 10–11 December 2026.*
+
+### 9.1 Study sites
+Crampton Lake (NEON site CRAM; 46.21° N, 89.47° W; maximum depth about 18 m) and Little Rock Lake (LIRO; 46.00° N, 89.70° W; about 9 m, a two-basin seepage lake) are NEON aquatic sites in the Northern Highland Lake District, Vilas County, Wisconsin. The University of Notre Dame Environmental Research Center tower (UNDE; 46.23° N, 89.54° W), a NEON terrestrial site about 6 km from Crampton and 29 km from Little Rock, supplies meteorology. A "winter" is labelled by its January year (e.g. Oct 2023 – May 2024 = winter 2024).
+
+### 9.2 NEON data and processing (`neon_download.py`, `download_winter.py`, `tidy_winter.py`)
+NEON data were retrieved through the NEON Data API (v0) with a personal API token.
+
+| Product | Use | Processing |
+|---|---|---|
+| DP1.20055.001 Water temperature (moored temperature chain) | Under-ice temperature by depth, winters 2022–2026 | 30-min values with `waterTempFinalQF = 0`; daily means from ≥ 24 half-hours |
+| DP1.20261.001 PAR below water surface (littoral) | Under-ice light | `uPARFinalQF = 0`, negatives set to 0; daily mean/max from ≥ 24 half-hours. Sensors replaced in winter 2024 (130/140 → 170/180), so levels across the change aren't compared |
+| DP1.20054.001 Littoral surface water temperature | Near-shore temperature | `sWatTempFinalQF = 0`; daily means |
+| DP1.20254.001 Depth profiles | DO and temperature profiles; **ice and snow thickness** at 2–3 winter visits | One LIRO value (Jan 2024 snow = 6.50 m) removed as an entry error |
+| DP1.20097.001 Dissolved gases | Under-ice CO₂, CH₄ | Headspace ppmv (not converted to dissolved), water samples, mean of replicates |
+| DP1.00002.001 Single-aspirated air temperature (UNDE, top level about 26 m) | Air temperature, Oct–May | `finalQF = 0`; daily mean/min/max from ≥ 36 of 48 half-hours |
+| DP1.20163.001 Periphyton, seston and phytoplankton chemistry | Algal C:N, δ¹³C, δ¹⁵N, active chlorophyll | Same-filter ratios only (see 9.9); lab-wide QA tables not used |
+| DP1.20093.001 Surface water chemistry | Nutrients, DOC, DIC, UV₂₅₄ | Lab-flagged values removed; replicates averaged; see 9.10 |
+| DP1.20002.001 Land-water interface images | Daily camera ice state | Via PhenoCam (9.6) |
+
+NEON field and lab methods are documented in each product's user guide. Lab changes affect long-term comparisons: CH₄ was analysed in Kansas (2017–2023), Utah State (2024–2025) and Boston University (2026). DOC, UV and Fe moved from Colorado State to the Illinois State Water Survey (2023–24), and P from Colorado State to Florida International (2019–21). Algal chemistry was analysed by the University of Utah SIRFER lab from 2017 on, and NEON moved to composite algae sampling in 2024.
+
+### 9.3 Other weather and climate data (`download_winter.py`, `fetch_nclimgrid.py`)
+- **Snow depth, snowfall and precipitation:** NOAA GHCN-Daily stations **LAND O LAKES 11.7 W** (US1WIVL0009, CoCoRaHS, about 2 km from Crampton) and **MINOCQUA** (USC00475516, NOAA COOP, about 13 km from Little Rock). One-day spikes were removed: a value more than 2.5× the 7-day centred median and more than 300 mm above it (e.g. 1,778 mm between two 178 mm days). These are *land* values; on-ice snow is estimated as a fixed fraction of them (9.7).
+- **Long raw temperature records:** GHCN-Daily TMAX/TMIN at Minocqua (since 1903) and 13 other regional stations. Winters need ≥ 110 (station trends) or ≥ 90 (composite) December–March days with data.
+- **Missing values:** NOAA's preliminary nClimGrid-Daily files use −999.99 for missing days (late February 2026); these are set to missing before any analysis.
+- **Homogenized climate:** NOAA nClimDiv county December–March mean temperature (Climate at a Glance) for Vilas, Oneida and Iron (WI) and Gogebic (MI). Global and Northern Hemisphere December–February anomalies come from NOAAGlobalTemp. Daily homogenized temperature comes from **nClimGrid-Daily**, using county area-averages of the "scaled" product, whose monthly means match the homogenized monthly nClimGrid. These were read from NOAA's public AWS bucket (EpiNOAA v1.0.0 parquet).
+- **Freeze–thaw day:** a day with minimum < 0 °C and maximum > 0 °C, counted over December–March and scaled to a 121-day season. From nClimGrid-Daily this uses the *county-average* daily max/min.
+
+### 9.4 Satellite lake-ice dates from Sentinel-2 (`s2_ice.py`)
+- **Imagery:** Sentinel-2 L2A (ESA Copernicus) Cloud-Optimized GeoTIFFs from the Element 84 Earth Search STAC (v1), October–May 2016/17–2025/26. A 1.8 × 1.8 km window is read around each lake on a single MGRS tile per lake (CRAM 16TCS, LIRO 15TYM). In total 656 (CRAM) and 671 (LIRO) scenes were read.
+- **Lake mask:** the scene-classification layer (SCL, 20 m) from clear July–August scenes 2018–2025. A pixel counts as lake if it was classified water in ≥ 70% of those scenes and is connected to the lake point. The mask is eroded by one pixel to remove mixed shoreline pixels (365 pixels at CRAM, 167 at LIRO).
+- **Valid pixels:** SCL classes 0, 1, 3, 8, 9 and 10 (no data, saturated, cloud shadow, clouds, cirrus) are excluded. A scene is used if ≥ 60% of lake pixels are valid.
+- **Ice classification:** a scene is iced when ≥ 50% of valid lake pixels have green (B03) > 0.02 and NIR (B8A) > 0.012 reflectance, **and** the lake-median green reflectance exceeds a seasonal threshold: 0.02 (Oct–Jan), 0.05 (Feb–Mar) or 0.10 (Apr–May).
+  - *Why the seasonal threshold:* open water is darkest in early winter and brightens in spring, while spring ice is bright (≥ 0.11 at every NEON-confirmed visit). Bare black ice measured about 0.03.
+  - *Isolated spring scenes:* a single iced scene between open scenes in April–May with green < 0.15 is treated as a false alarm.
+  - *Why not SCL's snow/ice class:* it labels bare and wet ice as water (e.g. CRAM, 6 Mar 2024).
+- **Dates:** ice-on is the midpoint between the last open scene and the first iced scene that isn't followed by an open scene before 1 February. Ice-off is the midpoint between the last iced scene and the next open scene. The uncertainty is ± half that gap. Open scenes inside the ice season are recorded (e.g. the March 2024 opening and refreeze).
+- **Validation:** 24 of 24 NEON visits with measured ice had an iced Sentinel-2 scene within 3 days.
+
+### 9.5 Sentinel-1 radar (`s1_ice.py`)
+Sentinel-1 radiometrically terrain-corrected backscatter (γ⁰ VV/VH) was read from Microsoft Planetary Computer and sampled at the Sentinel-2 lake-mask pixel centres, using the lake median in dB. It agreed with Sentinel-2 states about 80% of the time (best threshold about −18 dB VV). New smooth black ice reads as dark as calm water, and there are no scenes in 2023–2024 after the loss of Sentinel-1B. The radar data are shown for reference only and **not used to set dates**.
+
+### 9.6 Lakeshore camera ice state (`camera_ice.py`)
+- **Images:** NEON DP1.20002.001 midday RGB and infrared images from the PhenoCam Network archive (sites `NEON.D05.CRAM.DP1.20002` and `NEON.D05.LIRO.DP1.20002`), every October–May day since 30 Oct 2017: 2,183 days per lake.
+- **Features:** computed over a fixed lake-surface box (CRAM x 300–1200, y 300–480; LIRO x 500–1150, y 560–900 on 1296 × 960 frames). They are mean R, G and B, brightness, texture (standard deviation and edge energy), share of bright pixels, a blue/red ratio, and brightness and infrared relative to a fixed forest box (to cancel auto-exposure), plus infrared/visible.
+- **Classifier:** a random forest (300 trees, minimum leaf size 3) trained on days with a Sentinel-2 ice label. Leave-one-winter-out accuracy is 92% (461 days). Daily probabilities are smoothed with a 5-day centred rolling median and thresholded at 0.5.
+- **Camera dates:** ice-on is the first day from 1 November that starts 7 consecutive iced days. Ice-off is the last iced day before 7 consecutive open days. Disagreements over 7 days were checked by eye from image sequences.
+
+### 9.7 Black/white ice model (`ice_model.py`)
+A daily one-dimensional thermodynamic model of snow, white (snow) ice and black (congelation) ice, run for each lake and winter from the Sentinel-2 ice-on date (initial ice 2 cm) to ice-off. Its structure follows the black ice / snow ice / snow growth model of Leppäranta (1983) and the snow-ice flooding approach used in lake-ice models such as CLIMo (Duguay et al. 2003). The snow, slush and melt treatments are deliberate simplifications made for this project.
+
+1. **Snow on ice:** *h*ₛ = *f* · *S*_land − *h*_used. Here *S*_land is the NOAA station snow depth and *f* is the median ratio of NEON on-ice snow to land snow on visit days (0.30 CRAM, 0.52 LIRO). *h*_used is snow already converted to ice or melted.
+2. **Black-ice growth** on days with *T*ₐ < 0 °C, using resistances in series and a quasi-steady temperature profile (Stefan's law generalised):
+   d*h*_b/d*t* = (*q* − *F*_w)/(ρᵢ *L*), with *q* = *k*ᵢ(*T*_f − *T*ₐ) / (*h* + (*k*ᵢ/*k*ₛ)*h*ₛ + *k*ᵢ/*H*) and *h* = *h*_b + *h*_w.
+   Snow conductivity is *k*ₛ = 2.85 × 10⁻⁶ ρₛ² W m⁻¹ K⁻¹, a density relation usually attributed to Abels (1892).
+3. **Heat from the water,** *F*_w, is applied every day, slowing growth or melting from below.
+4. **Snow-load flooding (Archimedes):** if ρₛ*h*ₛ > (ρ_w − ρᵢ)*h*, then a snow thickness Δ*h* = [ρₛ*h*ₛ − (ρ_w − ρᵢ)*h*]/(ρₛ + ρ_w − ρᵢ) becomes white ice.
+5. **Rain and meltwater slush:** precipitation on days with *T*ₐ > 0 °C is rain. Rain plus snowmelt (in water equivalent) is stored as liquid water *W* in the snow. On bare ice a fraction *d* drains and at most 2 cm water equivalent is retained. On cold days *r* = min(*W*, *a*ᵣ(−*T*ₐ)) refreezes, saturating up to *r*/φ of the snow (φ = 1 − ρₛ/ρᵢ) as slush ice; any excess forms superimposed ice (*r*·ρ_w/ρᵢ). Both count as white ice.
+6. **Melt** on days with *T*ₐ > 0 °C (degree-day): snow first at *a*ₛ*T*ₐ, then slush ice, flood ice and black ice at *a*ᵢ*T*ₐ.
+
+**Constants:** *k*ᵢ = 2.2 W m⁻¹ K⁻¹, ρᵢ = 917 and ρ_w = 1000 kg m⁻³, *L* = 3.34 × 10⁵ J kg⁻¹, *T*_f = 0 °C, *a*ₛ = 4, *a*ᵢ = 1.5 and *a*ᵣ = 2 mm °C⁻¹ d⁻¹ (degree-day values chosen, not fitted).
+
+**Calibration:** a grid search over ρₛ ∈ {200, 250, 300, 350} kg m⁻³, *H* ∈ {10, 15, 20} W m⁻² K⁻¹, *F*_w ∈ {2, 5, 8, 12, 16} W m⁻² and *d* ∈ {0.25, 0.5, 0.75} (180 runs) minimised RMSE against the 41 NEON total-thickness measurements.
+- **Best fit:** ρₛ = 350, *H* = 10, *F*_w = 16, *d* = 0.25. RMSE 10.5 cm, bias +3.4 cm, r = 0.69.
+- **Uncertainty:** the 15 parameter sets within 15% of the best RMSE form an ensemble, and its min–max gives the white-fraction range. The year-to-year ranking of white ice is stable across the ensemble (Spearman ≥ 0.95).
+
+**Limitations:**
+- The black/white split is **not validated**: NEON records only total ice.
+- The calibrated *F*_w = 16 W m⁻² is well above typical measured water-to-ice heat fluxes (about 1–2 W m⁻² at the ice base; Bogdanov et al. 2023). It probably compensates for missing processes: snow compaction and density change, a fixed on-ice snow fraction, no radiation balance, and no drifting.
+- Comparable models report good total thickness but poor snow-ice fractions (Kallel et al. 2024; Strötz et al. 2026).
+
+**Sensitivity to the temperature record:** the model is driven by NEON's automated UNDE tower (2016–2026), so the observation-time bias in raw cooperative stations (§7.6) doesn't apply. Against NOAA's homogenized nClimGrid-Daily (Vilas County), UNDE daily means correlate at r = 0.85 (RMSE 4.0 °C). UNDE runs about 1.0 °C warmer, as expected for a single tower point above the canopy vs a county-average 2 m grid. Re-running the model with the homogenized Vilas temperatures (best-fit parameters unchanged) gives thickness RMSE 12.9 vs 10.5 cm and a mean white share of 23.0% vs 24.6%. The **ranking of winters is nearly identical** (Spearman 0.97; mean difference 2.6 percentage points). **The white-ice results don't depend on the temperature source.** UNDE does record fewer freeze–thaw days than the county grid (359 vs 420 over the same days; 78% day-by-day agreement), likely because a sensor 26 m up has a smaller daily temperature range. So the freeze–thaw *trend* comes from the homogenized grid, and UNDE counts are used only within the 2016–2026 analyses.
+
+### 9.8 Ice thickness analysis (`build_dashboard.py`)
+Freezing degree-days (FDD) were summed from the Sentinel-2 ice-on date to each NEON visit using UNDE daily mean temperature (scaled for missing days; ≥ 70% coverage required). A Stefan-type fit through the origin (thickness = *k*√FDD) gave *k* = 1.48 cm (°C d)^−½. Residuals were related to mean land snow depth since ice-on. The pooled snow coefficient comes from ordinary least squares, ice ~ √FDD + snow + lake, with a 95% CI from 1,000 bootstrap resamples of whole lake-winters.
+
+### 9.9 Algal chemistry (`algae_vs_ice.py`)
+Ratios use values measured on the same filter: molar C:N = (C/12.011)/(N/14.007), δ¹³C and δ¹⁵N, and the active chlorophyll fraction chl *a*/(chl *a* + pheophytin). This avoids volume and area conversions. Samples were linked to sample type (phytoplankton or epixylon) through NEON's domain-lab and field tables (2015–2023) or composite sample IDs (2024+). Results were averaged by lake × type × year × season (spring Apr–Jun, summer Jul–Aug, fall Sep–Oct). Each response was screened against each winter predictor (Sentinel-2 ice-off and duration, modelled white fraction and white thickness, NOAA snow, nClimGrid winter temperature and freeze–thaw days, days since ice-off) with Spearman correlation and Benjamini–Hochberg false-discovery-rate (FDR) correction across all 352 tests. Cross-lake patterns were tested with lake-mean-centred values. Robustness checks were leave-one-out, excluding 2024–25 (protocol change), and a joint regression with spring total P.
+
+### 9.10 Water chemistry (`chem_vs_ice.py`)
+Surface samples at 0.5 m: buoy station C0 (through the ice, December–March) and C1 (open water, May–October). Units: N and P in µg L⁻¹; DIN = NO₃+NO₂ + NH₄; SUVA₂₅₄ = UV₂₅₄/DOC × 100. Tests:
+- **Under ice vs open water:** Mann–Whitney.
+- **Late-winter (Feb–Mar) chemistry vs that winter's ice duration, white fraction and snow:** Spearman.
+- **Spring nutrients vs spring algal C:N:** Spearman on lake-centred values.
+- **Long-term change:** Kendall τ with Theil–Sen slopes on annual open-water medians, repeated within single-lab periods.
+
+FDR correction was applied across all chemistry tests.
+
+### 9.11 Climate statistics (`build_dashboard.py`)
+- **Trends:** Theil–Sen slopes with 95% CIs and Mann–Kendall (Kendall τ) p-values.
+- **Ice timing vs temperature and snow:** ordinary least-squares lines with Pearson r and p (SciPy `linregress`).
+- **Partial correlations:** Pearson correlation of residuals after regressing both variables on the relevant air temperature (Nov–Apr for duration, Mar–Apr for ice-off).
+- **Snow melt-out:** the first day from 1 March with zero land snow on 3 consecutive reported days.
+- **Long-term counts:** 11-winter centred running means need ≥ 8 winters.
+
+### 9.12 Figures (`build_dashboard.py`, `make_timelapse.py`)
+- **Dashboard:** a single self-contained HTML file with inline SVG charts and native MathML equations, published with GitHub Pages.
+- **Time-lapse videos:**
+  - *Frames:* every October–May Sentinel-2 date with ≥ 90% of the lake cloud-free, as 1.8 km true-colour chips (B04/B03/B02, 10 m).
+  - *Stretch:* log, (ln(1 + 40ρ)/ln 41).
+  - *Labels:* the Sentinel-2 ice state.
+  - *Encoding:* H.264 at 6 frames per second.
+
+### 9.14 NTL-LTER validation (`ntl_test.py`)
+NTL-LTER ice records: EDI knb-lter-ntl.32 (downloaded manually, as EDI now requires a login). The file has lake ID, year (ice-off year), last open date, ice-on, last ice date and ice-off. Lake outlines from OpenStreetMap (Nominatim) were rasterised onto the Sentinel-2 20 m grid and eroded by one pixel. The read window is half the lake extent + 300 m (900 m–4.2 km). Rules are identical to 9.4. The built-in label used SCL class 11 with ≥ 80% (iced) / < 20% (open) of the snow/ice + water pixels and the same date rules. Errors are satellite minus observed date; the paired comparison used a Wilcoxon signed-rank test on absolute errors.
+
+### 9.15 Water clarity and under-ice light (`underice_light.py`)
+Secchi and euphotic depth (DP1.20252.001; excluding "clear to bottom") were converted to Kd = 1.7/Secchi and 4.605/z_eu, and paired with same-day surface DOC and UV₂₅₄. Daily transmission through the modelled snow, white ice and black ice is T = (1 − α_top)·exp(−κₛhₛ − κ_w h_w − κ_b h_b), with Donini et al. (2026) median coefficients (α = 0.94 / 0.60 / 0.55; κ = 8.96 / 4.35 / 0.79 m⁻¹). It was summarised over 15 Feb – 31 Mar, compared daily with NEON under-water PAR (Spearman), and compared with lake-centred spring phytoplankton C:N.
+
+### 9.16 District lake inventory (`landscape_lakes.py`)
+- **Lakes:** USGS NHD "Waterbody – Large Scale" (ftype 390/436, ≥ 5 ha; bounding box 45.55–46.30° N, 88.90–90.05° W), projected to EPSG:5070.
+- **Shape:** shoreline development P/(2√(πA)); fetch = long side of the minimum rotated rectangle.
+- **Land cover:** NLCD 2021 (30 m; MRLC WCS, downloaded in four parts). Rings exclude all lake water. Tree cover within 100 m = classes 41/42/43/90; wetland within 500 m = 90/95.
+- **Colour:** the 4 clearest (< 3% cloud) July – mid-September 2022–2024 Sentinel-2 scenes per MGRS tile. Lake polygons are eroded by 20 m, and only SCL-water pixels are used, with lake-median B02/B03/B04 across scenes. The blue:green ratio B02/B03 is the colour index.
+- **Hypothesis index:** the mean of z-scores of −(blue:green), tree cover within 100 m, and −ln(fetch). The weights are not calibrated.
+
+### 9.13 References
+*Papers marked † were located and checked in this project's literature searches (Consensus); others are standard references cited from background knowledge and should be verified before publication.*
+- Abels, G. (1892). Beobachtungen der täglichen Periode der Temperatur im Schnee und Bestimmung des Wärmeleitungsvermögens des Schnees als Function seiner Dichtigkeit. *Repertorium für Meteorologie* 16. (snow conductivity relation)
+- Benjamini, Y. & Hochberg, Y. (1995). Controlling the false discovery rate. *J. R. Stat. Soc. B* 57, 289–300.
+- † Bogdanov, S. R. et al. (2023). [Calculation of black ice thickness and heat fluxes inside the ice and at the water–ice boundary in a boreal lake](https://consensus.app/papers/details/w:bd4fae0b-a954-4424-b155-d34ef9cace60/?utm_source=claude_desktop). *Limnological Review*.
+- Breiman, L. (2001). Random forests. *Machine Learning* 45, 5–32.
+- † Culpepper, J. A. et al. (2024). [Lake ice quality in a warming world](https://consensus.app/papers/details/w:087c3217-2d81-47ff-8480-92c3bc8edb6f/?utm_source=claude_desktop). *Nature Reviews Earth & Environment*.
+- † Duguay, C. et al. (2003). [Ice-cover variability on shallow lakes at high latitudes: model simulations and observations](https://consensus.app/papers/details/w:163963e1-40ef-4f7c-af82-cdc553ddfdc6/?utm_source=claude_desktop). *Hydrological Processes*. (CLIMo)
+- Durre, I. et al. (2022). Introducing the nClimGrid-Daily dataset. NOAA NCEI. (nClimGrid-Daily)
+- † Donini, G. et al. (2026). [Bayesian estimates of ice optical properties for lake ice modeling](https://consensus.app/papers/details/w:58c76870-d966-4bc9-b6a3-31329a77f13a/?utm_source=claude_desktop). *Geophysical Research Letters*.
+- † Fregona, M. et al. (2026). [Extending the air2water model to simulate lake ice phenology, thickness, and composition using minimal inputs](https://consensus.app/papers/details/w:dd5d65c8-ff57-4958-8b4a-aa62e3d1e042/?utm_source=claude_desktop). *JAMES*.
+- † Kallel, H. et al. (2024). [Modeling seasonal ice and its impact on the thermal regime of a shallow boreal lake using the Canadian Small Lake Model](https://consensus.app/papers/details/w:8f908d75-1108-4afb-918d-5db1ff754f37/?utm_source=claude_desktop). *Frontiers in Environmental Science*.
+- † Leppäranta, M. (1983). [A growth model for black ice, snow ice and snow thickness in subarctic basins](https://consensus.app/papers/details/w:2ffef518-e313-46d1-8659-e203385a2ba1/?utm_source=claude_desktop). *Hydrology Research (Nordic Hydrology)*.
+- Menne, M. J. & Williams, C. N. (2009). Homogenization of temperature series via pairwise comparisons. *J. Climate* 22, 1700–1717. (pairwise homogenization used by NOAA)
+- Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. *JASA* 63, 1379–1389.
+- Stefan, J. (1891). Über die Theorie der Eisbildung, insbesondere über die Eisbildung im Polarmeere. *Annalen der Physik* 278, 269–286.
+- † Strötz, L. et al. (2026). [Ice phenology and thickness in small Arctic lakes: field observations and mechanistic controls](https://consensus.app/papers/details/w:c0eeda7d-d1e0-4fc7-9d8a-d606c3090296/?utm_source=claude_desktop). *Water Resources Research*.
+- Vose, R. S. et al. (2014). Improved historical temperature and precipitation time series for U.S. climate divisions. *J. Appl. Meteor. Climatol.* 53, 1232–1251. (nClimDiv)
+- † Weyhenmeyer, G. A. et al. (2022). [Towards critical white ice conditions in lakes under global warming](https://consensus.app/papers/details/w:3ffdbfed-8d21-4a92-b955-2ace4e9ae4e4/?utm_source=claude_desktop). *Nature Communications*.
+- Data: NTL-LTER (North Temperate Lakes LTER), Ice Duration – Trout Lake Area, EDI knb-lter-ntl.32. USGS National Hydrography Dataset. MRLC NLCD 2021. OpenStreetMap contributors (lake outlines, ODbL).
+- Data: NEON (National Ecological Observatory Network), data products listed in 9.2, https://data.neonscience.org (cite each product's DOI and release). PhenoCam Network (Richardson et al.). NOAA NCEI GHCN-Daily, nClimDiv, nClimGrid-Daily and NOAAGlobalTemp. Copernicus Sentinel-2 and Sentinel-1 data (ESA).
