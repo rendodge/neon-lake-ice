@@ -195,6 +195,17 @@ def microbes():
             ul = np.log10(u["meanCopyNumber"])
             r.update({"v72_n": len(u), "v72_p": stats.kendalltau(uy, ul).pvalue,
                       "v72_pct_yr": (10 ** stats.theilslopes(ul, uy)[0] - 1) * 100})
+            # least-squares line drawn on the dashboard (t0 = Nov 2018), plain and with an offset for each v7.x revision
+            tt = (v7["date"] - pd.Timestamp("2018-11-01")).dt.days.to_numpy() / 365.25
+            lv = np.log10(v7["meanCopyNumber"]).to_numpy()
+            lr = stats.linregress(tt, lv)
+            X = np.column_stack([np.ones(len(tt)), tt, v7.subversion == "v7.2", v7.subversion == "v7.3"]).astype(float)
+            coef = np.linalg.lstsq(X, lv, rcond=None)[0]
+            res = lv - X @ coef
+            dof = len(lv) - X.shape[1]
+            se = np.sqrt(res @ res / dof * np.linalg.inv(X.T @ X)[1, 1])
+            r.update({"ols_pct_yr": (10 ** lr.slope - 1) * 100, "ols_r2": lr.rvalue ** 2, "ols_p": lr.pvalue,
+                      "adj_pct_yr": (10 ** coef[1] - 1) * 100, "adj_p": 2 * stats.t.sf(abs(coef[1] / se), dof)})
             rows.append(r)
     pd.DataFrame(rows).to_csv(os.path.join(OUT, "microbe_qpcr_trends.csv"), index=False)
     return q, w, t
