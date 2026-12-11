@@ -11,7 +11,7 @@ How is changing lake ice affecting lake ecosystems in the Northern Highland Lake
 
 and builds an interactive dashboard of winter, ice and climate conditions.
 
-> Open [`winter_under_ice_dashboard.html`](winter_under_ice_dashboard.html) in a browser to explore it. GitHub shows the file as code, so download it or use GitHub Pages to view it.
+> **Live dashboard: <https://rendodge.github.io/neon-lake-ice/>** (GitHub Pages; served from [`winter_under_ice_dashboard.html`](winter_under_ice_dashboard.html) on `main`, so it updates whenever a rebuilt dashboard is pushed).
 > The research background, literature and full findings are in [`lake_ice_research_ideas.md`](lake_ice_research_ideas.md).
 
 ## Key findings (winters 2016–2026; see §7 of the research doc for details)
