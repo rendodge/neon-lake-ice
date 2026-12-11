@@ -1,0 +1,2 @@
+uid,domainID,siteID,namedLocation,collectDate,referenceAirSampleID,referenceAirSampleCode,airVolumeSample,remarks,lowAirVolumeQF,sdgAirDataQF
+"153709c4-27f9-4f4c-8562-2bafbd0b75ea","D05","LIRO","LIRO","2018-02-12T18:09Z","LIRO.C0.20180212.AIR",,19.0,"Did not record storage water temp",0,

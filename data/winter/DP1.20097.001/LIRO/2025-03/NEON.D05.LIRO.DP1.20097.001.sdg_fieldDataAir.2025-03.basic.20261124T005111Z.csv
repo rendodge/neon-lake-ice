@@ -1,0 +1,4 @@
+uid,domainID,siteID,namedLocation,collectDate,referenceAirSampleID,referenceAirSampleCode,airVolumeSample,remarks,lowAirVolumeQF,sdgAirDataQF
+"50a9506d-74a1-48a5-ba55-8413867bfe0e","D05","LIRO","LIRO","2025-03-17T20:26Z","LIRO.C0.20250317.AIR","A00000467469",18.0,,0,
+"00c71729-5925-4dbc-8d06-53c71366170a","D05","LIRO","LIRO","2025-03-17T20:39Z","LIRO.C0.20250317.AIR.2","A00000467470",18.0,,0,
+"903b6723-6bb0-4917-b86b-03c07aecaea9","D05","LIRO","LIRO","2025-03-17T20:40Z","LIRO.C0.20250317.AIR.3","A00000470040",18.0,,0,

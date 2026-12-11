@@ -1,0 +1,6 @@
+uid,domainID,siteID,namedLocation,date,eventID,sampleDepth,waterTemp,specificConductance,dissolvedOxygen,dissolvedOxygenSaturation,dataQF
+"37ae4f1f-6495-46f9-b9d8-3014ac0c8f9b","D05","LIRO","LIRO.AOS.buoy.c0","2026-02-09T17:15Z","LIRO.20260209",0.5,2.3,12.6,,,
+"6b10f8e5-5866-4659-ab7d-f064818389cb","D05","LIRO","LIRO.AOS.buoy.c0","2026-02-09T17:15Z","LIRO.20260209",4.5,4.1,12.9,,,
+"5aa8b80c-1631-4481-885e-08669c09954d","D05","LIRO","LIRO.AOS.buoy.c0","2026-02-09T17:15Z","LIRO.20260209",6.0,4.1,12.9,,,
+"ed5c0469-1bfe-4f20-af63-557201ada4d2","D05","LIRO","LIRO.AOS.buoy.c0","2026-02-09T17:15Z","LIRO.20260209",3.0,3.9,12.5,,,
+"ccc2d35f-d7f6-4f11-86ba-5d3bd724d6fd","D05","LIRO","LIRO.AOS.buoy.c0","2026-02-09T17:15Z","LIRO.20260209",8.0,4.4,21.6,,,

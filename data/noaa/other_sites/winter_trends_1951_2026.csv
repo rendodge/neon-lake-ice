@@ -1,0 +1,9 @@
+series,neon_site,station_id,distance_km,season,trend_C_per_century,ci95_low,ci95_high,kendall_p,complete_winters
+Minocqua WI,UNDE/LIRO,USC00475516,13,Dec-Mar,0.8,-1.2,2.5,0.48,75
+Amherst MA,HARV,USC00190120,34,Dec-Mar,1.2,-0.4,3.0,0.11,75
+Jamestown Airport ND,PRLA,USW00014919,42,Dec-Mar,3.2,0.4,6.0,0.023,76
+Jamestown State Hospital ND (COOP check),PRLA,USC00324418,44,Dec-Mar,1.5,-1.1,4.1,0.23,75
+Bettles Airport AK,TOOK,USW00026533,205,Dec-Mar,5.3,3.0,8.0,0.0001,74
+Global land+ocean (NOAAGlobalTemp),,,,Dec-Feb,1.5,1.4,1.8,<0.001,76
+Global land (NOAAGlobalTemp),,,,Dec-Feb,2.6,2.2,3.0,<0.001,76
+Northern Hemisphere land (NOAAGlobalTemp),,,,Dec-Feb,3.2,2.7,3.7,<0.001,76

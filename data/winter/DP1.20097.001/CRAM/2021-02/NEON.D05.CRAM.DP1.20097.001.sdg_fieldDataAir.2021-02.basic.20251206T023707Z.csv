@@ -1,0 +1,2 @@
+uid,domainID,siteID,namedLocation,collectDate,referenceAirSampleID,referenceAirSampleCode,airVolumeSample,remarks,lowAirVolumeQF,sdgAirDataQF
+"8c7a7594-2fa3-4788-9335-881c6df11ba4","D05","CRAM","CRAM","2021-02-09T20:44Z","CRAM.C0.20210209.AIR","A00000203033",20.0,"Outside temperatures were -20C so warmer storage water used to prevent syringes from freezing.",0,

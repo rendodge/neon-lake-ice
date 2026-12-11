@@ -1,0 +1,4 @@
+uid,domainID,siteID,namedLocation,collectDate,parentSampleID,waterSampleID,waterSampleCode,sdgFieldDataQF
+"7d0ef985-4adc-4302-a66a-ff181150a1ae","D05","LIRO","LIRO.AOS.buoy.c0","2026-03-10T15:16Z","LIRO.C0.20260310","LIRO.C0.20260310",,
+"227ac5ee-ee01-41e5-800d-be738a195853","D05","LIRO","LIRO.AOS.buoy.c0","2026-03-10T15:16Z","LIRO.C0.20260310","LIRO.C0.20260310.2",,
+"74d60fa0-20c5-46a1-a7fd-e046a4286a03","D05","LIRO","LIRO.AOS.buoy.c0","2026-03-10T15:16Z","LIRO.C0.20260310","LIRO.C0.20260310.3",,

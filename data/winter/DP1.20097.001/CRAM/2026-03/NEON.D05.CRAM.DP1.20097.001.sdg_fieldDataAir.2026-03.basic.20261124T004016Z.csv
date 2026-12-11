@@ -1,0 +1,4 @@
+uid,domainID,siteID,namedLocation,collectDate,referenceAirSampleID,referenceAirSampleCode,airVolumeSample,remarks,lowAirVolumeQF,sdgAirDataQF
+"4fc36402-7fc8-46a2-8632-baaed8ec69ba","D05","CRAM","CRAM","2026-03-04T19:34Z","CRAM.C0.20260304.AIR","A00000413461",18.0,,0,
+"05224a11-ca00-4943-898e-b63a3b49a91c","D05","CRAM","CRAM","2026-03-04T19:36Z","CRAM.C0.20260304.AIR.2","A00000413465",18.0,,0,
+"7f59342e-f366-4930-8de4-63420ce2ef50","D05","CRAM","CRAM","2026-03-04T19:38Z","CRAM.C0.20260304.AIR.3","A00000413466",18.0,,0,

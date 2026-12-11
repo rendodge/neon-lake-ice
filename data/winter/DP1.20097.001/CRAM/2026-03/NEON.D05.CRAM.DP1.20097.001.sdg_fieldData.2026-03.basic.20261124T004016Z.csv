@@ -1,0 +1,4 @@
+uid,domainID,siteID,namedLocation,collectDate,parentSampleID,waterSampleID,waterSampleCode,sdgFieldDataQF
+"df372acb-421f-4b20-b680-262dcedf025e","D05","CRAM","CRAM.AOS.buoy.c0","2026-03-04T17:02Z","CRAM.C0.20260304","CRAM.C0.20260304",,
+"4dbdbbb3-7f7f-4ed5-a255-27d81072b81f","D05","CRAM","CRAM.AOS.buoy.c0","2026-03-04T17:02Z","CRAM.C0.20260304","CRAM.C0.20260304.3",,
+"fe3d9fa2-982c-4c0b-90b1-8dba20c0e8c1","D05","CRAM","CRAM.AOS.buoy.c0","2026-03-04T17:02Z","CRAM.C0.20260304","CRAM.C0.20260304.2",,

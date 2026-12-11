@@ -1,0 +1,6 @@
+uid,domainID,siteID,namedLocation,date,eventID,sampleDepth,waterTemp,specificConductance,dissolvedOxygen,dissolvedOxygenSaturation,dataQF
+"69c0afa7-8a56-4d39-b4d0-4a600126e015","D05","CRAM","CRAM.AOS.buoy.c0","2024-02-05T17:07Z","CRAM.20240205",6.0,3.7,12.2,8.0,60.1,
+"40a04c71-9b2e-4d36-b0df-91d4359878a3","D05","CRAM","CRAM.AOS.buoy.c0","2024-02-05T17:07Z","CRAM.20240205",0.5,1.5,13.0,16.5,116.1,
+"a7719505-37df-4d91-9d29-fca7db6f6fbf","D05","CRAM","CRAM.AOS.buoy.c0","2024-02-05T17:07Z","CRAM.20240205",17.5,4.4,60.5,0.3,2.5,
+"01781850-5603-4ac6-bb39-fe599df846fe","D05","CRAM","CRAM.AOS.buoy.c0","2024-02-05T17:07Z","CRAM.20240205",12.0,3.9,13.1,4.0,30.6,
+"8bad5bad-7d10-462c-8022-cea5c1925b1d","D05","CRAM","CRAM.AOS.buoy.c0","2024-02-05T17:07Z","CRAM.20240205",15.0,4.0,14.8,0.4,2.9,
