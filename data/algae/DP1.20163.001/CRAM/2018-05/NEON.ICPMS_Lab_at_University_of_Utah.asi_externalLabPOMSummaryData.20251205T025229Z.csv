@@ -1,0 +1,4 @@
+uid,startDate,endDate,analyte,sampleType,instrument,testMethod,method,qaReferenceID,standardReferenceKnownValue,standardReferenceMeasuredMean,analyteAccuracy,analyteStandardDeviation,analyteMetricsCount,laboratoryName,labSpecificStartDate,labSpecificEndDate
+"d6fdb42c-faf1-49b7-ac32-0b16f5a6ec1a","2025-06-18","2025-06-18","phosphorus","blank","Agilent 8900","ICPMetalsLab_P_V2.1","Ivanov et al 2012","chemical blank",0.00,0.01,0.01,0.02,,"ICPMS Lab at University of Utah","2023-09-19","2024-08-28"
+"290bb473-f255-462b-95e6-ac959654b76f","2025-06-18","2025-06-18","phosphorus","standard","Agilent 8900","ICPMetalsLab_P_V2.1","Ivanov et al 2012","PDHP",702.00,699.76,-2.24,17.89,,"ICPMS Lab at University of Utah","2023-09-19","2024-08-28"
+"4a5ee7b8-1fc9-4680-90c4-4776de44d05d","2025-06-18","2025-06-18","phosphorus","standard","Agilent 8900","ICPMetalsLab_P_V2.1","Ivanov et al 2012","SRM 1573a",0.22,0.22,0.01,0.01,,"ICPMS Lab at University of Utah","2023-09-19","2024-08-28"

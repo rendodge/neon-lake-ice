@@ -99,6 +99,19 @@ def main():
             os.remove(dest)
         fetch(f"{cag}/{path}/1950-{yr}/data.json", dest)
     print("NOAA Climate at a Glance county + global series updated")
+
+    # NEON algae chemistry (periphyton, seston, phytoplankton), all open-water months, expanded package
+    for s in api("/products/DP1.20163.001")["siteCodes"]:
+        if s["siteCode"] not in SITES:
+            continue
+        for m in s["availableMonths"]:
+            d = os.path.join("data", "algae", "DP1.20163.001", s["siteCode"], m)
+            os.makedirs(d, exist_ok=True)
+            for f in api(f"/data/DP1.20163.001/{s['siteCode']}/{m}?package=expanded")["files"]:
+                # skip the lab-wide QA tables NEON repeats in every month (~14 MB each, not site data)
+                if f["name"].endswith(".csv") and "ExternalLabQA" not in f["name"]:
+                    n_new += fetch(f["url"], os.path.join(d, os.path.basename(f["name"])))
+    print("NEON algae chemistry DP1.20163.001 updated")
     print(f"Done. {n_new} new files in {OUT}")
 
 

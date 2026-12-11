@@ -14,3 +14,9 @@ data/sentinel2/run.log
 .neon_token
 *.token
 .env
+
+# Time-lapse chip cache (re-created by make_timelapse.py)
+data/sentinel2/chips/
+
+# NEON lab-wide QA tables repeated in every monthly algae download (~780 MB, not site data)
+*alg_algaeExternalLabQA*

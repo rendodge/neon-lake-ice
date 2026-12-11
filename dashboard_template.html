@@ -59,6 +59,9 @@ td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
 .arrow{align-self:center;color:var(--text-secondary);font-size:18px}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media (max-width:760px){.trio{grid-template-columns:1fr}}
+.vid{margin:0}
+.vid video{display:block;width:100%;max-width:480px;margin:0 auto;border-radius:8px;background:#191919}
+.vid figcaption{text-align:center;font-size:12px;color:var(--text-secondary);margin-top:4px}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media (max-width:560px){.pair{grid-template-columns:1fr}}
 footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px}
@@ -68,6 +71,15 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
 <div class="viz-root"><div class="wrap">
   <h1>Under-ice conditions at Crampton Lake (CRAM) and Little Rock Lake (LIRO)</h1>
   <p class="sub">NEON winter data (Dec–Mar), Vilas County, WI. A winter is labelled by its January year (Dec 2023 – Mar 2024 = winter 2024). Only sensor values that passed NEON's final quality flag are shown.</p>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Sentinel-2 time-lapse: every clear October–May image, 2017–2026</h2>
+    <p class="note">True-colour Sentinel-2 images (10 m, 1.8 × 1.8 km around each lake), one frame per date when at least 90% of the lake was cloud-free (6 frames per second). The yellow line is the lake outline used for ice detection. The tag shows the <code>s2_ice.py</code> classification (ice or open water) and the lake's green reflectance. The log stretch keeps both dark water and bright snow visible. Use the controls to pause or scrub; made with <code>make_timelapse.py</code>.</p>
+    <div class="pair">
+      <figure class="vid"><video src="assets/timelapse_CRAM.mp4" poster="assets/timelapse_CRAM_poster.jpg" controls muted loop playsinline autoplay preload="metadata" aria-label="Sentinel-2 time-lapse of Crampton Lake, 2017 to 2026"></video><figcaption>Crampton Lake (CRAM)</figcaption></figure>
+      <figure class="vid"><video src="assets/timelapse_LIRO.mp4" poster="assets/timelapse_LIRO_poster.jpg" controls muted loop playsinline autoplay preload="metadata" aria-label="Sentinel-2 time-lapse of Little Rock Lake, 2017 to 2026"></video><figcaption>Little Rock Lake (LIRO)</figcaption></figure>
+    </div>
+  </div>
 
   <div class="grid2">
     <div class="card">
@@ -108,6 +120,13 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
     <p class="note">Freeze–thaw days are days at UNDE whose minimum was below 0 °C and whose maximum was above, counted from each lake's Sentinel-2 ice-on date to the day of thickest modelled ice (the day the white share refers to). Left: the count of those days. Right: the share of days with data, which removes the effect of season length. Longer seasons have more freeze–thaw days and more snow, which inflates the left panel. The white share is modelled, and the model itself uses air temperature, so this tests the model's behaviour, not independent measurements.</p>
     <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
     <div class="pair"><div id="sc_wft"></div><div id="sc_wfts"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Spring phytoplankton C:N vs the preceding winter's white ice (exploratory)</h2>
+    <p class="note" id="algNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--text-secondary);width:7px;height:7px"></i>2024+ (NEON composite sampling protocol)</span></div>
+    <div class="pair"><div id="algScatter"></div><div id="algSeries"></div></div>
   </div>
 
   <div class="card" style="margin-bottom:16px">
@@ -214,7 +233,7 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
     </div>
   </div>
 
-  <footer>Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
+  <footer>Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature), DP1.20163.001 (algae chemistry). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
 </div></div>
 <div id="tip" role="tooltip"></div>
 <script>
@@ -669,6 +688,57 @@ function warmCharts() {
   });
 }
 
+// ---------- algae C:N vs white ice ----------
+function algaeCharts() {
+  const A = DATA.algae; if (!A) return;
+  const pv = p => p < 0.001 ? "p < 0.001" : "p = " + p.toFixed(3);
+  const F = A.fits;
+  document.getElementById("algNote").innerHTML = `NEON algae chemistry (DP1.20163.001): molar C:N of phytoplankton/seston at the spring sampling (mid-April to mid-June, 2–59 days after Sentinel-2 ice-off), against the modelled white-ice share of the winter before. I screened ${A.screen.n_tests} pairings of algal chemistry (C:N, δ¹³C, δ¹⁵N, active chlorophyll; phytoplankton and periphyton; three seasons) against winter variables. ${A.screen.p05} had p < 0.05, about what chance alone would give, and <b>none survived false-discovery-rate correction</b>. This is the <b>only</b> pattern that repeats at both lakes: Crampton ρ = ${F.CRAM.rho.toFixed(2)} (${pv(F.CRAM.p)}, n = ${F.CRAM.n}), Little Rock ρ = ${F.LIRO.rho.toFixed(2)} (${pv(F.LIRO.p)}, n = ${F.LIRO.n}). Pooled after removing each lake's mean: ρ = ${A.pooled.rho.toFixed(2)} (${pv(A.pooled.p)}, n = ${A.pooled.n}), but only ρ = ${A.pooled_pre2024.rho.toFixed(2)} (${pv(A.pooled_pre2024.p)}, n = ${A.pooled_pre2024.n}) without 2024–25. That fits the light–nutrient hypothesis (less light under white ice and snow → less carbon fixed per unit nitrogen). <b>Caveats:</b> white ice is modelled, not measured. The two strongest years (2024–25, low snow, high C:N) are the first under NEON's new composite sampling protocol (same lab). Phytoplankton C:N has also drifted up since 2018 (right). Seston includes non-algal particles. Treat this as a hypothesis to test.`;
+  const pts = A.pts;
+  const f = frame(document.getElementById("algScatter"), 520, 300, {l: 46, r: 10, t: 64, b: 34});
+  el("text", {x: 6, y: 12, class: "title"}, f.svg).textContent = "Spring phytoplankton C:N vs white-ice share";
+  SITES.forEach((site, k) => { const r = F[site]; if (r) el("text", {x: 6, y: 27 + k * 12}, f.svg).textContent = `${site}: Spearman ρ = ${r.rho.toFixed(2)}, ${pv(r.p)}, n = ${r.n}`; });
+  const xmax = Math.max(...pts.map(p => p[4])) * 100 + 5, ymax = Math.max(...pts.map(p => p[3])) * 1.1;
+  const x = lin(0, xmax, f.x0, f.x1), y = lin(0, ymax, f.y1, f.y0);
+  yAxis(f, niceTicks(0, ymax, 5), y, "C:N (molar)", v => fmt(v, 0));
+  el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+  xTicks(f, niceTicks(0, xmax, 5).map(v => [v, v + "%"]), x, f.y1);
+  el("text", {x: f.x1, y: f.y1 + 30, "text-anchor": "end"}, f.svg).textContent = "white-ice share, preceding winter (model)";
+  for (const site of SITES) {
+    const r = F[site]; if (!r) continue;
+    const q = pts.filter(p => p[0] === site), x0v = Math.min(...q.map(p => p[4])), x1v = Math.max(...q.map(p => p[4]));
+    el("line", {x1: x(x0v * 100), x2: x(x1v * 100), y1: y(r.a0 + r.b * x0v), y2: y(r.a0 + r.b * x1v), stroke: SITE_VAR[site], "stroke-width": 2, "stroke-opacity": 0.8}, f.svg);
+  }
+  for (const p of pts) {
+    const cx = x(p[4] * 100), cy = y(p[3]), newp = p[1] >= 2024;
+    el("circle", {cx, cy, r: 4.5, fill: newp ? "var(--surface-1)" : SITE_VAR[p[0]], stroke: SITE_VAR[p[0]], "stroke-width": 2}, f.svg);
+    if (newp) el("text", {x: cx + 7, y: cy + 4}, f.svg).textContent = String(p[1]);
+    const hit = el("circle", {cx, cy, r: 9, fill: "transparent"}, f.svg);
+    hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[p[0]]}</b> · spring ${p[1]} (sampled ${dateLabel(p[2])})<br>Phytoplankton C:N <b>${fmt(p[3], 1)}</b><br>White-ice share of winter ${p[1] - 1}–${String(p[1]).slice(2)}: <b>${Math.round(p[4] * 100)}%</b><br>Dec–Mar snow on land: ${fmt(p[5], 1)} cm` + (newp ? "<br><i>Composite sampling protocol (2024+)</i>" : "")));
+    hit.addEventListener("mouseleave", hideTip);
+  }
+  // C:N by year
+  const S = A.series, ys = S.map(r => r[1]);
+  const g = frame(document.getElementById("algSeries"), 520, 300, {l: 46, r: 10, t: 64, b: 34});
+  el("text", {x: 6, y: 12, class: "title"}, g.svg).textContent = "Spring phytoplankton C:N by year";
+  el("text", {x: 6, y: 27}, g.svg).textContent = "Shaded: NEON composite sampling protocol (2024+)";
+  const gx = lin(Math.min(...ys) - 0.5, Math.max(...ys) + 0.5, g.x0, g.x1), gy = lin(0, Math.max(...S.map(r => r[2])) * 1.1, g.y1, g.y0);
+  el("rect", {x: gx(2023.5), y: g.y0, width: Math.max(0, g.x1 - gx(2023.5)), height: g.y1 - g.y0, fill: "var(--grid)", "fill-opacity": 0.6}, g.svg);
+  yAxis(g, niceTicks(0, Math.max(...S.map(r => r[2])) * 1.1, 5), gy, "C:N (molar)", v => fmt(v, 0));
+  el("line", {x1: g.x0, x2: g.x1, y1: g.y1, y2: g.y1, stroke: "var(--axis)"}, g.svg);
+  const yt = []; for (let yr = Math.min(...ys); yr <= Math.max(...ys); yr++) yt.push([yr, yr % 2 ? "" : String(yr)]); xTicks(g, yt, gx, g.y1);
+  for (const site of SITES) {
+    const q = S.filter(r => r[0] === site).sort((a, b) => a[1] - b[1]);
+    el("path", {d: q.map((r, j) => `${j ? "L" : "M"}${gx(r[1])},${gy(r[2])}`).join(""), fill: "none", stroke: SITE_VAR[site], "stroke-width": 2}, g.svg);
+    for (const r of q) {
+      el("circle", {cx: gx(r[1]), cy: gy(r[2]), r: 4, fill: r[1] >= 2024 ? "var(--surface-1)" : SITE_VAR[site], stroke: SITE_VAR[site], "stroke-width": 2}, g.svg);
+      const hit = el("circle", {cx: gx(r[1]), cy: gy(r[2]), r: 9, fill: "transparent"}, g.svg);
+      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b> · spring ${r[1]}<br>Phytoplankton C:N <b>${fmt(r[2], 1)}</b>`));
+      hit.addEventListener("mouseleave", hideTip);
+    }
+  }
+}
+
 // ---------- 1. ice & snow dot strips (x = winter, jittered by visit date) ----------
 function visitDots(hostId, valueIdx, label) {
   const rows = DATA.ice.filter(r => r[valueIdx] != null);
@@ -830,6 +900,7 @@ iceTempCharts();
 thickCharts();
 whiteCharts();
 whiteFtCharts();
+algaeCharts();
 ftColumns();
 visitDots("ice", 3, "ice (m)");
 visitDots("snow", 4, "snow (m)");

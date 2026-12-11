@@ -1,0 +1,3 @@
+uid,domainID,siteID,startDate,endDate,diBlankID,diBlankCode,filterBlankRep1,filterBlankRep1Code,filterBlank1Condition,filterBlankRep2,filterBlankRep2Code,filterBlank2Condition,filterBlankRep1Volume,filterBlankRep2Volume,dataQF
+"e5baf07a-7667-4059-9862-4bbab60c1d94","D05","CRAM","2024-07-12","2024-07-12","D05.20240712",,"D05.20240712.BLANK.1","A00000415753",,"D05.20240712.BLANK.2","A00000415754",,7.0,7.0,
+"8bf32faa-29f4-46b5-8230-1b9fba970a32","D05","CRAM","2024-07-12","2024-07-12","D05.20240712",,"D05.20240712.BLANK.1","A00000415753",,"D05.20240712.BLANK.2","A00000415754",,7.0,7.0,

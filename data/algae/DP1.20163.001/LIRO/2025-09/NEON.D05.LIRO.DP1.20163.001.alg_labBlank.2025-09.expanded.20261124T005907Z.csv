@@ -1,0 +1,2 @@
+uid,domainID,siteID,startDate,endDate,diBlankID,diBlankCode,filterBlankRep1,filterBlankRep1Code,filterBlank1Condition,filterBlankRep2,filterBlankRep2Code,filterBlank2Condition,filterBlankRep1Volume,filterBlankRep2Volume,dataQF
+"effe1071-b36f-438e-8552-3b0933ba447c","D05","LIRO","2025-09-09","2025-09-09","D05.20250909",,"D05.20250909.BLANK.1","A00000478482","OK","D05.20250909.BLANK.2","A00000478483","OK",7.0,7.0,

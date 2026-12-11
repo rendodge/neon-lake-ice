@@ -333,7 +333,33 @@ if os.path.exists(_nf):
                       "first_dec": [int(_dec.index[0]), round(float(_dec.iloc[0]), 1)],
                       "last_dec": [int(_dec.index[-1]), round(float(_dec.iloc[-1]), 1)]}
 
-data = {"ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
+# ---- algae: spring phytoplankton C:N vs the preceding winter's white ice (algae_vs_ice.py) ----
+algae = None
+_af = os.path.join("data", "algae", "algae_season_summary.csv")
+if os.path.exists(_af):
+    from scipy import stats as _st5
+    _a = pd.read_csv(_af)
+    _ph = _a[(_a["type"] == "phytoplankton") & (_a["season"] == "spring")]
+    _q = _ph.dropna(subset=["CN_molar", "white_frac"]).copy()
+    fits = {}
+    for site, g in _q.groupby("siteID"):
+        sp = _st5.spearmanr(g["white_frac"], g["CN_molar"]); lr = _st5.linregress(g["white_frac"], g["CN_molar"])
+        fits[site] = {"rho": sp.statistic, "p": sp.pvalue, "n": len(g), "b": lr.slope, "a0": lr.intercept}
+
+    def _pooled(z):
+        z = z.copy()
+        for c in ("CN_molar", "white_frac"):
+            z[c + "_c"] = z[c] - z.groupby("siteID")[c].transform("mean")
+        r = _st5.spearmanr(z["white_frac_c"], z["CN_molar_c"])
+        return {"rho": r.statistic, "p": r.pvalue, "n": len(z)}
+    _R = pd.read_csv(os.path.join("data", "algae", "algae_ice_correlations.csv"))
+    algae = {"pts": [[r.siteID, int(r.year), r.date[:10], round(float(r.CN_molar), 2), round(float(r.white_frac), 3),
+                      None if pd.isna(r.snow_decmar_cm) else round(float(r.snow_decmar_cm), 1)] for r in _q.itertuples()],
+             "fits": fits, "pooled": _pooled(_q), "pooled_pre2024": _pooled(_q[_q["year"] <= 2023]),
+             "series": [[r.siteID, int(r.year), round(float(r.CN_molar), 2)] for r in _ph.dropna(subset=["CN_molar"]).itertuples()],
+             "screen": {"n_tests": len(_R), "p05": int((_R["p"] < 0.05).sum()), "q10": int((_R["q_fdr"] < 0.10).sum())}}
+
+data = {"algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
 html = open("dashboard_template.html").read().replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":")))
 open("winter_under_ice_dashboard.html", "w").write(html)
 print("wrote winter_under_ice_dashboard.html", round(len(html) / 1024), "KB")

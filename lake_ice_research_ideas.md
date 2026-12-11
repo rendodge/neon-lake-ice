@@ -177,6 +177,13 @@ Ice timing follows the temperature of the months when it happens, not the whole-
 - **Methane:** surface winter CH₄ was higher in 2023–2026 (median 3.2 → 7.4 ppmv headspace; Kendall p = 0.001). However, the **analysing lab changed** (Kansas → Utah State in 2024 → Boston University in 2026), and both lakes' March 2023 values are an identical-looking 55.0 ppmv, so this is **not yet attributable to lake change**. Values are headspace ppmv, not dissolved concentrations.
 - **Under-ice light:** the littoral PAR sensors were replaced in winter 2024 (130/140 → 170/180), so levels across that change aren't comparable. Winter 2024, with little snow and thin ice, had the most under-ice light.
 
+### 7.8 Algae chemistry vs the preceding winter (exploratory; `algae_vs_ice.py`)
+- **Data:** NEON periphyton, seston and phytoplankton chemistry (`DP1.20163.001`), 2015–2025, open water only: spring (Apr–Jun), July and September. Sample types are phytoplankton (pelagic) and epixylon (periphyton on submerged wood). Values come from the per-sample lab table (2015–2023) and NEON's new composite tables (2024+). The lab was the University of Utah SIRFER from 2017 on.
+- **Responses:** measured on the same filter, so they need no volume conversion: molar C:N, δ¹³C, δ¹⁵N, and the active chlorophyll fraction chl a/(chl a + pheophytin).
+- **Screen:** 352 Spearman tests (lake × sample type × season × response × winter predictor). 12 had p < 0.05 against about 18 expected by chance, and **none survived Benjamini–Hochberg FDR correction**.
+- **The one cross-lake pattern:** **spring phytoplankton C:N is lower after whiter, snowier winters**. CRAM ρ = −0.86 (p = 0.014, n = 7); LIRO ρ = −0.82 (p = 0.023, n = 7). Pooled after removing lake means: ρ = −0.86 (p < 0.001, n = 14), robust to leaving out any one year. Snow depth gives ρ = −0.83. It fits the **light–nutrient hypothesis**: less under-ice light means lower C:N in algae.
+- **Caveats:** without 2024–25 the pooled correlation drops to ρ = −0.59 (p = 0.07, n = 10). Those two low-snow, high-C:N years are the first under NEON's **composite sampling protocol** (same lab). Phytoplankton C:N has also drifted up since 2018 (about 8 → 21). Seston includes detritus, and white ice is modelled. **Treat this as a hypothesis, not a result.**
+
 ## 8. Revised next steps (priority order)
 1. **Measure black vs white ice directly.** Take ice cores or auger holes at CRAM and LIRO on NEON visit dates and log black, white and slush layers plus snow depth. This is the single most valuable addition: it tests the white-ice model, the snow → thicker-ice result (§7.4), and the freeze–thaw hypothesis (§7.6), and it provides training data for optical ice-quality mapping. Check whether NTL-LTER already logs ice layers on its lakes.
 2. **Optical ice quality (Idea 2, revised):** on snow-free, cloud-free dates, use Sentinel-2 green/NIR/SWIR reflectance to separate bare black ice (green ≈ 0.03) from white ice (≈ 0.2+). Calibrate against the cores. Skip Sentinel-1 for black ice.
@@ -184,3 +191,9 @@ Ice timing follows the temperature of the months when it happens, not the whole-
 4. **Use homogenized daily climate at the lakes:** take nClimGrid-Daily grid cells (not county averages) at CRAM and LIRO to drive the ice model and count freeze–thaw days at each lake; rerun the white-ice model back to 1951 to estimate long-term white-ice change.
 5. **Under-ice light → ecology (Idea 3):** model under-ice PAR from black/white ice and snow (Donini et al. 2026 coefficients), compare with NEON PAR sensors, and relate it to DO depletion, CH₄ build-up and spring plankton.
 6. **CH₄:** ask NEON about inter-lab comparisons at the 2024 and 2026 lab changes and the March 2023 55.0 ppmv values; convert to dissolved concentrations (`neonUtilities::def.calc.sdg`).
+7. **Algal C:N and under-ice light (§7.8):** test the white-ice → lower spring C:N hypothesis.
+   - **More years:** add 2026 and later springs as NEON releases them.
+   - **Protocol change:** ask NEON whether the 2024 composite protocol shifts C:N.
+   - **Measured light:** use NEON's under-water PAR in the late-winter weeks as a direct light measure instead of modelled white ice.
+   - **Cores:** with the black/white ice cores (step 1) this becomes a direct test.
+   - **Detritus:** separate algal from detrital seston, for example with chlorophyll : carbon ratios.
