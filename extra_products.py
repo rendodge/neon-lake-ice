@@ -145,13 +145,14 @@ def microbes():
     for site in q.siteID.unique():
         m = q.siteID == site
         q.loc[m, "ice"] = ice_status(site, q.loc[m, "date"])
-    # the lab's qPCR SOP changed in Nov 2018 (v6 -> v7), raising copies per ng ~20x; compare within protocol version
+    # the lab's qPCR SOP changed in Nov 2018 (v6 -> v7), raising copies per ng ~15-28x; compare within protocol version
     q["protocol"] = q["testProtocolVersion"].str.extract(r"(v\d+)")[0]
     q["log10"] = np.log10(q["meanCopyNumber"])
     ref = q[q.ice == "open water"].groupby(["siteID", "targetGene", "protocol"])["log10"].median().rename("ref")
     q = q.join(ref, on=["siteID", "targetGene", "protocol"])
     q["anom"] = q["log10"] - q["ref"]  # log10 departure from the open-water median of the same protocol era
-    q = q[["siteID", "loc", "date", "dnaSampleID", "targetGene", "group", "protocol", "meanCopyNumber", "copyNumberStandardDeviation",
+    q["subversion"] = q["testProtocolVersion"].str.extract(r"(v[\d.]+)$")[0].replace({"v7": "v7.1"})  # v7 and v7.1 cover the same dates
+    q = q[["siteID", "loc", "date", "dnaSampleID", "targetGene", "group", "protocol", "subversion", "meanCopyNumber", "copyNumberStandardDeviation",
            "anom", "nucleicAcidConcentration", "ice"]].sort_values(["siteID", "date", "loc", "targetGene"])
     q.to_csv(os.path.join(OUT, "microbe_qpcr.csv"), index=False)
     w = None
@@ -166,6 +167,36 @@ def microbes():
                              "fold": 10 ** (a.median() - b.median()), "p": stats.mannwhitneyu(a, b).pvalue})
     t = pd.DataFrame(rows)
     t.to_csv(os.path.join(OUT, "microbe_qpcr_tests.csv"), index=False)
+    # protocol steps (open water, Mann-Whitney) and the trend within the long v7 era (Kendall tau, Theil-Sen % per year)
+    rows = []
+    for site in ("CRAM", "LIRO"):
+        for gene in ("16S", "ITS"):
+            o = q[(q.siteID == site) & (q.targetGene == gene) & (q.ice == "open water")]
+            lg = {p: np.log10(o[o.protocol == p]["meanCopyNumber"]) for p in ("v6", "v7", "v8")}
+            r = {"site": site, "var": gene, "n_v6": len(lg["v6"]), "n_v7": len(lg["v7"]), "n_v8": len(lg["v8"])}
+            for a, b in (("v6", "v7"), ("v7", "v8")):
+                if len(lg[a]) > 2 and len(lg[b]) > 2:
+                    r[f"step_{a}_{b}"] = 10 ** (lg[b].median() - lg[a].median())
+                    r[f"p_{a}_{b}"] = stats.mannwhitneyu(lg[a], lg[b]).pvalue
+            v7 = o[o.protocol == "v7"]
+            yr = v7["date"].dt.year + v7["date"].dt.dayofyear / 365.25
+            ly = np.log10(v7["meanCopyNumber"])
+            tau = stats.kendalltau(yr, ly)
+            sl = stats.theilslopes(ly, yr)
+            r.update({"v7_tau": tau.statistic, "v7_p": tau.pvalue, "v7_pct_yr": (10 ** sl[0] - 1) * 100,
+                      "v7_pct_lo": (10 ** sl[2] - 1) * 100, "v7_pct_hi": (10 ** sl[3] - 1) * 100})
+            dna = stats.kendalltau(yr, v7["nucleicAcidConcentration"])
+            r.update({"v7_dna_tau": dna.statistic, "v7_dna_p": dna.pvalue})
+            # the longest single revision (v7.2, Nov 2019 - Oct 2023): does the trend survive without the v7.x steps?
+            for sv in ("v7.1", "v7.2", "v7.3"):
+                r[f"med_{sv}"] = 10 ** np.log10(v7[v7.subversion == sv]["meanCopyNumber"]).median()
+            u = v7[v7.subversion == "v7.2"]
+            uy = u["date"].dt.year + u["date"].dt.dayofyear / 365.25
+            ul = np.log10(u["meanCopyNumber"])
+            r.update({"v72_n": len(u), "v72_p": stats.kendalltau(uy, ul).pvalue,
+                      "v72_pct_yr": (10 ** stats.theilslopes(ul, uy)[0] - 1) * 100})
+            rows.append(r)
+    pd.DataFrame(rows).to_csv(os.path.join(OUT, "microbe_qpcr_trends.csv"), index=False)
     return q, w, t
 
 

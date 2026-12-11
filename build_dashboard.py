@@ -437,6 +437,8 @@ if os.path.exists(os.path.join(_X, "riparian_summary.json")):
     extra["qpcr"] = [[r.siteID, r.loc, str(r.date)[:10], r.targetGene, float(f"{r.meanCopyNumber:.3g}"), 1 if r.ice == "under-ice" else 0]
                      for r in _Q.itertuples()]
     extra["qpcrTests"] = pd.read_csv(os.path.join(_X, "microbe_qpcr_tests.csv")).round(4).to_dict("records")
+    _tr = os.path.join(_X, "microbe_qpcr_trends.csv")
+    extra["qpcrTrends"] = pd.read_csv(_tr).round(6).to_dict("records") if os.path.exists(_tr) else []
     _S = pd.read_csv(os.path.join(_X, "sequencing_inventory.csv"))
     _S = _S.groupby(["siteID", "date", "kind", "ice"], as_index=False).agg(n=("dnaSampleID", "size"), reads=("reads", "median"),
                                                                        ok=("qaqcStatus", lambda x: int((x == "Pass").sum())))

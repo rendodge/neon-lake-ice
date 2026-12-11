@@ -989,7 +989,15 @@ function qpcrCharts() {
   const X = DATA.extra; if (!X || !X.qpcr) return;
   const T = X.qpcrTests, tf = (s, v) => T.find(r => r.site === s && r.var === v);
   const desc = (s, v) => { const r = tf(s, v); return r ? `${fmt(r.fold, 2)}× (p = ${r.p.toFixed(2)}, ${r.n_under} under-ice vs ${r.n_open} open-water samples)` : "–"; };
-  document.getElementById("qpcrNote").innerHTML = `NEON filters surface water (buoy and littoral stations) and measures, by quantitative PCR, how many copies of the bacterial+archaeal 16S rRNA gene and the fungal ITS region are in each nanogram of extracted DNA. The values are per ng of DNA, not per litre of water, so they show community make-up (how bacterial vs fungal the DNA is) more than total biomass. Bacteria and archaea outnumber fungi by about 1,000–10,000×. <b>The step up in late 2018 is a lab change, not the lakes</b>: the qPCR method moved from SOP v6 to v7 in November 2018 (dashed line), and median copies per ng rose roughly 10–20×. So under-ice samples are compared with open-water samples analysed under the same protocol version. <b>Under-ice samples do not stand out</b>. Relative to open water, 16S was ${desc("CRAM", "16S")} at Crampton and ${desc("LIRO", "16S")} at Little Rock. Fungi (ITS): ${desc("CRAM", "ITS")} and ${desc("LIRO", "ITS")}. None of these differences is significant. Under-ice samples are few (one February visit a year), so only large differences could be detected.`;
+  const R = X.qpcrTrends || [], rf = (s, v) => R.find(r => r.site === s && r.var === v);
+  const steps = R.map(r => r.step_v6_v7).filter(v => v != null), b8 = R.filter(r => r.var === "16S").map(r => r.step_v7_v8);
+  const stepRange = steps.length ? `${Math.round(Math.min(...steps))}–${Math.round(Math.max(...steps))}×` : "about 15–28×";
+  const stepV8 = b8.length ? `about ${fmt(Math.min(...b8), 1)}×` : "about 3×";
+  const trend = (s, v) => { const r = rf(s, v); return r ? `${r.v7_pct_yr >= 0 ? "+" : ""}${Math.round(r.v7_pct_yr)}% a year (95% range ${r.v7_pct_lo >= 0 ? "+" : ""}${Math.round(r.v7_pct_lo)} to +${Math.round(r.v7_pct_hi)}%, p = ${r.v7_p < 0.01 ? r.v7_p.toFixed(3) : r.v7_p.toFixed(2)}, n = ${r.n_v7})` : "–"; };
+  const cr = rf("CRAM", "16S");
+  const subSteps = cr ? `×${fmt(cr["med_v7.2"] / cr["med_v7.1"], 1)}, then ×${fmt(cr["med_v7.3"] / cr["med_v7.2"], 1)}` : "–";
+  const v72 = (s, v) => { const r = rf(s, v); return r ? `${r.v72_pct_yr >= 0 ? "+" : ""}${Math.round(r.v72_pct_yr)}% a year (p = ${r.v72_p.toFixed(2)}, n = ${r.v72_n})` : "–"; };
+  document.getElementById("qpcrNote").innerHTML = `NEON filters surface water (buoy and littoral stations) and measures, by quantitative PCR, how many copies of the bacterial+archaeal 16S rRNA gene and the fungal ITS region are in each nanogram of extracted DNA. The values are per ng of DNA, not per litre of water, so they show community make-up (how bacterial vs fungal the DNA is) more than total biomass. Bacteria and archaea outnumber fungi by about 1,000–10,000×. <b>The step up in late 2018 is a lab change, not the lakes</b>: the qPCR method moved from SOP v6 to v7 in November 2018 (dashed line), and every lake and gene jumped together between the October and November samples. Open-water medians rose ${stepRange} (all p &lt; 10⁻⁵), a statistically huge change that cannot be credited to the lakes. The April 2025 switch to v8 shows ${stepV8} more for bacteria, not significant (only 5–9 samples). <b>No lake trend survives the lab revisions either.</b> Across the whole v7 period (Nov 2018–Feb 2025) Crampton bacteria seem to rise ${trend("CRAM", "16S")}, while Crampton fungi, ${trend("CRAM", "ITS")}; Little Rock bacteria, ${trend("LIRO", "16S")}; and Little Rock fungi, ${trend("LIRO", "ITS")}, show nothing. But the lab revised v7 twice on the same dates for both lakes (v7.1 → v7.2 in Nov 2019, v7.2 → v7.3 in Nov 2023), and Crampton's bacterial median stepped up at each (${subSteps}). Within the longest single revision, v7.2 (Nov 2019–Oct 2023), Crampton bacteria show ${v72("CRAM", "16S")}, so the apparent rise comes from the revisions, not the lake. The solid lines are least-squares fits of log copies on time for open-water samples, with t0 = the November 2018 switch to v7 and ending before v8; their r² shows how little of the scatter time explains. Under-ice samples are compared with open-water samples analysed under the same protocol version. <b>Under-ice samples do not stand out</b>. Relative to open water, 16S was ${desc("CRAM", "16S")} at Crampton and ${desc("LIRO", "16S")} at Little Rock. Fungi (ITS): ${desc("CRAM", "ITS")} and ${desc("LIRO", "ITS")}. None of these differences is significant. Under-ice samples are few (one February visit a year), so only large differences could be detected.`;
   for (const [gene, host, title] of [["16S", "qpcr16S", "Bacteria + archaea (16S copies per ng DNA, log scale)"], ["ITS", "qpcrITS", "Fungi (ITS copies per ng DNA, log scale)"]]) {
     const pts = X.qpcr.filter(d => d[3] === gene && d[4] > 0);
     const lv = pts.map(d => Math.log10(d[4])), lo = Math.floor(Math.min(...lv)), hi = Math.ceil(Math.max(...lv));
@@ -1006,6 +1014,22 @@ function qpcrCharts() {
       dotsTip(el("circle", {cx: x(isoDate(date)), cy: y(Math.log10(v)), r: ice ? 4 : 3, fill: ice ? "var(--surface-1)" : SITE_VAR[s], stroke: ice ? "var(--text-primary)" : "none", "stroke-width": 2, "fill-opacity": ice ? 1 : 0.75}, f.svg),
         `<b>${SITE_NAME[s]}</b> · ${loc}<br>${dateLabel(date)}${ice ? " · <b>under ice</b>" : ""}<br>${fmt(v, 1)} ${gene} copies per ng DNA`);
     }
+    // least-squares trend of log10 copies on years since t0 = the v7 switch (open water, v7 era only: Nov 2018 - Feb 2025)
+    const T0 = isoDate("2018-11-01"), T1 = isoDate("2025-03-01");
+    SITES.forEach((s, k) => {
+      const q = pts.filter(d => d[0] === s && !d[5]).map(d => [isoDate(d[2]), Math.log10(d[4])]).filter(([t]) => t >= T0 && t < T1);
+      if (q.length < 5) return;
+      const n = q.length, mt = q.reduce((a, d) => a + d[0], 0) / n, my = q.reduce((a, d) => a + d[1], 0) / n;
+      let sxy = 0, sxx = 0, syy = 0;
+      for (const [t, v] of q) { sxy += (t - mt) * (v - my); sxx += (t - mt) ** 2; syy += (v - my) ** 2; }
+      const b = sxy / sxx, a = my - b * (mt - T0), r2 = sxy * sxy / (sxx * syy), tEnd = Math.max(...q.map(d => d[0]));
+      el("line", {x1: x(T0), x2: x(tEnd), y1: y(a), y2: y(a + b * (tEnd - T0)), stroke: SITE_VAR[s], "stroke-width": 2.5}, f.svg);
+      el("text", {x: x(T0) + 3, y: f.y1 - 20}, f.svg).textContent = k ? "" : "t0";
+      const pct = (10 ** b - 1) * 100;
+      if (!k) el("text", {x: f.x0, y: 32, fill: "var(--text-secondary)"}, f.svg).textContent = "trend since t0:";
+      el("text", {x: f.x0 + 92 + k * 150, y: 32, fill: SITE_VAR[s], "font-weight": 600}, f.svg).textContent =
+        `${s} ${pct >= 0 ? "+" : ""}${Math.round(pct)}%/yr, r² ${r2.toFixed(2)}`;
+    });
   }
 }
 
