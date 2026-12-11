@@ -1,0 +1,3 @@
+uid,domainID,siteID,namedLocation,collectDate,titrationDate,parentSampleID,domainSampleID,domainSampleCode,titrationLocation,sampleType,initialSamplepH,initialSampleTemp,normality,sampleVolume,methodType,remarks,measuredBy,alkMeqPerL,alkMgPerL,ancMeqPerL,ancMgPerL,dataQF
+"8fa0732c-50ba-40e6-8ec0-e99ca6a2c82d","D05","CRAM","CRAM.AOS.buoy.c0","2019-01-07T16:35Z","2019-01-08T14:30Z","CRAM.C0.20190107","CRAM.C0.20190107.ANC",,"support facility","ANC",6.54,18.4,"0.16",150.0,"Gran",,"jbuza",,,0.010,0.320,
+"79203202-83c2-4043-85e9-9c13978ab767","D05","CRAM","CRAM.AOS.buoy.c0","2019-01-07T16:35Z","2019-01-08T14:30Z","CRAM.C0.20190107","CRAM.C0.20190107.ALK",,"support facility","ALK",6.46,18.1,"0.16",150.0,"Gran",,"jbuza",0.010,0.400,,,

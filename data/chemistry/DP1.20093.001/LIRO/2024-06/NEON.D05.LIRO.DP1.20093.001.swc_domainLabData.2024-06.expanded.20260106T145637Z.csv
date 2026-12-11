@@ -1,0 +1,3 @@
+uid,domainID,siteID,namedLocation,collectDate,titrationDate,parentSampleID,domainSampleID,domainSampleCode,titrationLocation,sampleType,initialSamplepH,initialSampleTemp,normality,sampleVolume,methodType,remarks,measuredBy,alkMeqPerL,alkMgPerL,ancMeqPerL,ancMgPerL,dataQF
+"d7ef6f24-6235-4b86-9b09-422b04853f66","D05","LIRO","LIRO.AOS.buoy.c1","2024-06-11T16:43Z","2024-06-12T18:54Z","LIRO.C1.20240611","LIRO.C1.20240611.ANC",,"support facility","ANC",6.39,18.4,"0.16",150.0,"Gran",,"schoofs@battelleecology.org",,,0.050,2.340,
+"d2bf49ed-ec72-471d-a726-91ba4a346971","D05","LIRO","LIRO.AOS.buoy.c1","2024-06-11T16:43Z","2024-06-11T20:00Z","LIRO.C1.20240611","LIRO.C1.20240611.ALK",,"support facility","ALK",6.48,19.0,"0.16",150.0,"Gran",,"Willsg@battelleecology.org",0.050,2.520,,,

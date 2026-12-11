@@ -359,7 +359,38 @@ if os.path.exists(_af):
              "series": [[r.siteID, int(r.year), round(float(r.CN_molar), 2)] for r in _ph.dropna(subset=["CN_molar"]).itertuples()],
              "screen": {"n_tests": len(_R), "p05": int((_R["p"] < 0.05).sum()), "q10": int((_R["q_fdr"] < 0.10).sum())}}
 
-data = {"algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
+# ---- water chemistry: under-ice vs open water (chem_vs_ice.py) ----
+chem = None
+_cf = os.path.join("data", "chemistry", "chem_tests.csv")
+if os.path.exists(_cf):
+    _ct = pd.read_csv(_cf)
+    _u = _ct[_ct["test"] == "under-ice vs open water"]
+    _lw = _ct[_ct["test"] == "late-winter vs ice"]
+    _sp = _ct[_ct["test"].str.startswith("spring nutrients")]
+    chem = {"ratios": [[r.site, r.var, float(r.under_ice_median), float(r.open_median), float(r.p), float(r.q_fdr), str(r.n)]
+                       for r in _u.itertuples()],
+            "lateWinter": {"n": len(_lw), "p05": int((_lw["p"] < 0.05).sum())},
+            "springTP": {k: float(v) for k, v in _sp[_sp["var"] == "TP"][["rho", "p", "n"]].iloc[0].items()} if (_sp["var"] == "TP").any() else None}
+
+# ---- lakeshore camera ice dates (camera_ice.py) ----
+cam = None
+_cv = os.path.join("data", "camera", "camera_vs_s2_dates.csv")
+if os.path.exists(_cv):
+    _c = pd.read_csv(_cv)
+    _c = _c[_c["winter"] <= _c["winter"].max() - 1] if _c["cam_ice_off"].iloc[-1:].isna().all() else _c
+    _c = _c.dropna(subset=["s2_ice_on", "s2_ice_off"], how="all")
+    cam = {"dates": [[r.site, int(r.winter), r.cam_ice_on if isinstance(r.cam_ice_on, str) else None,
+                      r.cam_ice_off if isinstance(r.cam_ice_off, str) else None] for r in _c.itertuples()],
+           "on": {"n": int(_c["diff_on_days"].notna().sum()), "med": float(_c["diff_on_days"].abs().median()),
+                  "w7": int((_c["diff_on_days"].abs() <= 7).sum())},
+           "off": {"n": int(_c["diff_off_days"].notna().sum()), "med": float(_c["diff_off_days"].abs().median()),
+                   "w7": int((_c["diff_off_days"].abs() <= 7).sum())}}
+    _log = os.path.join("data", "camera", "run.log")
+    import re as _re
+    _acc = _re.findall(r"accuracy vs Sentinel-2 labels: ([0-9.]+) on (\d+) days", open(_log).read()) if os.path.exists(_log) else []
+    cam["acc"] = [float(_acc[-1][0]), int(_acc[-1][1])] if _acc else None
+
+data = {"cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
 html = open("dashboard_template.html").read().replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":")))
 open("winter_under_ice_dashboard.html", "w").write(html)
 print("wrote winter_under_ice_dashboard.html", round(len(html) / 1024), "KB")

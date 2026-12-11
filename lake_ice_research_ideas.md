@@ -184,6 +184,24 @@ Ice timing follows the temperature of the months when it happens, not the whole-
 - **The one cross-lake pattern:** **spring phytoplankton C:N is lower after whiter, snowier winters**. CRAM ρ = −0.86 (p = 0.014, n = 7); LIRO ρ = −0.82 (p = 0.023, n = 7). Pooled after removing lake means: ρ = −0.86 (p < 0.001, n = 14), robust to leaving out any one year. Snow depth gives ρ = −0.83. It fits the **light–nutrient hypothesis**: less under-ice light means lower C:N in algae.
 - **Caveats:** without 2024–25 the pooled correlation drops to ρ = −0.59 (p = 0.07, n = 10). Those two low-snow, high-C:N years are the first under NEON's **composite sampling protocol** (same lab). Phytoplankton C:N has also drifted up since 2018 (about 8 → 21). Seston includes detritus, and white ice is modelled. **Treat this as a hypothesis, not a result.**
 
+### 7.9 Lakeshore cameras check the satellite ice dates (`camera_ice.py`)
+- **Data:** NEON land–water interface images (`DP1.20002.001`). These aren't in the NEON API; they're distributed by **PhenoCam** (`NEON.D05.CRAM.DP1.20002`, `NEON.D05.LIRO.DP1.20002`). There's a midday RGB and an infrared image every day since 30 Oct 2017, about 2,180 October–May days per lake. Crampton's camera looks across open lake; Little Rock's looks past the NEON sensor post.
+- **Method:** features computed over a fixed lake-surface box: colour, brightness, texture and near-infrared, normalised by a forest box to cancel auto-exposure. A random forest is trained on Sentinel-2 clear-sky labels and gets **92% leave-one-winter-out agreement** (461 days). Daily probabilities are smoothed over 5 days; ice-on is the first 7-day iced run from 1 Nov, and ice-off is the last iced day before a 7-day open run.
+- **Agreement with Sentinel-2 (18 lake-winters):** ice-on median **3 days** apart (15/18 within a week); ice-off median **4 days** (15/18 within a week). **This validates the Sentinel-2 record.**
+- **What the images show for the disagreements:**
+  - **Messy freeze-ups:** Crampton froze 24–26 Nov 2023 (matching Sentinel-2), then partly reopened on 2, 8 and 14 Dec before freezing for good about 16 Dec.
+  - **Classifier errors:** calm, grey, reflective water in May can be mistaken for ice (Little Rock 2023).
+  - **Break-ups:** the camera's ice-off can catch a temporary break-up, as in Little Rock's early-March 2024 opening before it refroze.
+- **Use next:** daily ice and snow-surface state for the ice model, and possibly visual black vs white ice on snow-free days (Crampton, Feb 2024, shows grey bare ice).
+
+### 7.10 Surface water chemistry under the ice (`chem_vs_ice.py`)
+- **Data:** NEON surface water chemistry (`DP1.20093.001`), 2015–2026. Under-ice samples are taken through the ice at the buoy station (0.5 m, Dec–Mar, 2–3 per winter); open-water samples at 0.5 m (C1) and the deep station (C2).
+- **Strong result:** **inorganic nitrogen and CO₂ build up under the ice.** Ammonium is about 6–10× and nitrate about 4–13× the open-water medians, and DIC is 30–40% higher at both lakes (Mann–Whitney, FDR q < 0.01). That fits continued decomposition and nitrogen recycling while photosynthesis and gas exchange are limited.
+- **No link to ice severity:** late-winter chemistry did **not** track that winter's ice duration, white ice or snow (72 tests, none p < 0.05).
+- **Algal C:N, light vs nutrients:** spring total P is negatively related to spring phytoplankton C:N (ρ = −0.60, p = 0.02, not FDR-significant). In a joint model, though, **white ice stays (t = −3.6) and P drops out (t = 0.1)**. That supports the light explanation in §7.8 over a nutrient one.
+- **Long-term change (open water, annual medians), checked within single-lab periods because labs changed:** **Little Rock DOC fell** (about −0.1 mg/L per year, 2015–2023, p = 0.03), and **total P fell at both lakes 2021–2026** (p = 0.056 each). Declining P supply is a possible alternative cause of the rising phytoplankton C:N since 2018. Apparent SUVA, iron and Crampton DOC trends weaken within single labs.
+- **Lab changes to keep in mind:** DOC, UV and Fe moved from Colorado State to the Illinois State Water Survey (2023–24); P moved from Colorado State to Florida International (2019–21).
+
 ## 8. Revised next steps (priority order)
 1. **Measure black vs white ice directly.** Take ice cores or auger holes at CRAM and LIRO on NEON visit dates and log black, white and slush layers plus snow depth. This is the single most valuable addition: it tests the white-ice model, the snow → thicker-ice result (§7.4), and the freeze–thaw hypothesis (§7.6), and it provides training data for optical ice-quality mapping. Check whether NTL-LTER already logs ice layers on its lakes.
 2. **Optical ice quality (Idea 2, revised):** on snow-free, cloud-free dates, use Sentinel-2 green/NIR/SWIR reflectance to separate bare black ice (green ≈ 0.03) from white ice (≈ 0.2+). Calibrate against the cores. Skip Sentinel-1 for black ice.

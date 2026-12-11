@@ -123,6 +123,13 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
   </div>
 
   <div class="card" style="margin-bottom:16px">
+    <h2>Water chemistry under the ice vs open water (NEON surface water chemistry)</h2>
+    <p class="note" id="chemNote"></p>
+    <div class="legend"><span><i style="background:var(--s1);height:9px;width:12px"></i>Crampton (CRAM)</span><span><i style="background:var(--s2);height:9px;width:12px"></i>Little Rock (LIRO)</span></div>
+    <div id="chemRatios"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
     <h2>Spring phytoplankton C:N vs the preceding winter's white ice (exploratory)</h2>
     <p class="note" id="algNote"></p>
     <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--text-secondary);width:7px;height:7px"></i>2024+ (NEON composite sampling protocol)</span></div>
@@ -145,8 +152,9 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
   <div class="card" style="margin-bottom:16px">
     <h2>Ice cover period from Sentinel-2, per winter</h2>
     <p class="note">The bar runs from ice-on to ice-off. Each end is the midpoint between the last clear Sentinel-2 image before the change and the first one after it. The thin whiskers show ± half that gap, so wide whiskers mean cloudy weeks. A scene counts as ice when the lake's green and near-infrared reflectance are above a seasonal threshold. That catches bare ice, which Sentinel-2's built-in classifier mislabels as water. Very new, clear black ice can still be missed for a few days. Winter 2023–24: both lakes opened around 13 March and refroze in the 17–28 March cold snap before the final ice-off. Hover for dates.</p>
-    <div class="legend"><span><i style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+    <div class="legend"><span><i style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><svg width="12" height="12" style="display:inline;vertical-align:middle;width:12px;margin-right:4px"><path d="M6 1 L11 6 L6 11 L1 6 Z" fill="var(--text-primary)"/></svg>NEON lakeshore camera date</span></div>
     <div id="s2gantt"></div>
+    <p class="note" id="camNote" style="margin-top:8px"></p>
   </div>
 
   <div class="card" style="margin-bottom:16px">
@@ -233,7 +241,7 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
     </div>
   </div>
 
-  <footer>Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature), DP1.20163.001 (algae chemistry). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
+  <footer>Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature), DP1.20163.001 (algae chemistry), DP1.20093.001 (surface water chemistry), DP1.20002.001 (lakeshore camera images, via PhenoCam). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
 </div></div>
 <div id="tip" role="tooltip"></div>
 <script>
@@ -356,6 +364,8 @@ function seasonTicks(w) { const out = []; for (const [y, m] of [[w - 1, 9], [w -
 
 function s2Gantt() {
   const host = document.getElementById("s2gantt");
+  const CM = DATA.cam;
+  if (CM) document.getElementById("camNote").innerHTML = `<b>Check against NEON's lakeshore cameras</b> (DP1.20002.001, via PhenoCam; diamonds). Every October–May midday image was scored over a lake-surface box using colour, brightness, texture and near-infrared, then classified as ice or open water by a random forest trained on the Sentinel-2 clear-sky days. Tested one winter at a time it agrees with Sentinel-2 on ${CM.acc ? Math.round(CM.acc[0] * 100) + "% of " + CM.acc[1] : "most"} days. Daily probabilities were smoothed over 5 days. Camera ice-on is the first day (from 1 Nov) of 7 straight iced days; ice-off is the last iced day before 7 straight open days. Agreement with Sentinel-2: ice-on median ${CM.on.med} days apart (${CM.on.w7} of ${CM.on.n} lake-winters within a week); ice-off median ${CM.off.med} days (${CM.off.w7} of ${CM.off.n}). Checking the images by eye explains the big gaps. Messy freeze-ups partly reopen (Crampton, Dec 2023), and the camera's ice-off can catch a temporary break-up: Little Rock opened in early March 2024, then refroze before the final ice-off. Calm, reflective water is the classifier's main error.`;
   const rows = DATA.s2dates;
   if (!rows.length) { host.textContent = "No Sentinel-2 results yet: run s2_ice.py."; return; }
   const ws = [...new Set(rows.map(r => r[1]))].sort();
@@ -374,8 +384,10 @@ function s2Gantt() {
       for (const [d, pm] of [[on, r[3]], [off, r[5]]]) if (d != null) { el("line", {x1: x(d - pm), x2: x(d + pm), y1: y, y2: y, stroke: color, "stroke-width": 1.5}, f.svg); el("line", {x1: x(d - pm), x2: x(d - pm), y1: y - 3, y2: y + 3, stroke: color, "stroke-width": 1.5}, f.svg); el("line", {x1: x(d + pm), x2: x(d + pm), y1: y - 3, y2: y + 3, stroke: color, "stroke-width": 1.5}, f.svg); }
       if (on == null && off != null) el("circle", {cx: x(off), cy: y, r: 4, fill: color, stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
       if (off == null && on != null) el("circle", {cx: x(on), cy: y, r: 4, fill: color, stroke: "var(--surface-1)", "stroke-width": 2}, f.svg);
+      const cd = DATA.cam && DATA.cam.dates.find(q => q[0] === site && q[1] === w);
+      if (cd) for (const k of [2, 3]) if (cd[k]) { const cx = x(seasonIdx(w, cd[k])); el("path", {d: `M${cx},${y - 5}L${cx + 5},${y}L${cx},${y + 5}L${cx - 5},${y}Z`, fill: "var(--text-primary)", stroke: "var(--surface-1)", "stroke-width": 1}, f.svg); }
       const hit = el("rect", {x: f.x0, y: y - 5, width: f.x1 - f.x0, height: 10, fill: "transparent"}, f.svg);
-      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b> · winter ${w}<br>Ice-on: <b>${r[2] ? dateLabel(r[2]) + " ± " + fmt(r[3], 0) + " d" : "not determined"}</b><br>Ice-off: <b>${r[4] ? dateLabel(r[4]) + " ± " + fmt(r[5], 0) + " d" : "not determined"}</b>` + (r[6] != null ? `<br>Duration: ${r[6]} days` : "") + `<br>${r[7]} clear images Oct–May` + (r[8] ? `<br>Open mid-season on: ${r[8].split(";").map(dateLabel).join(", ")} (then refroze)` : "")));
+      hit.addEventListener("mousemove", ev => showTip(ev, (cd ? `Camera: ice-on ${cd[2] ? dateLabel(cd[2]) : "–"} · ice-off ${cd[3] ? dateLabel(cd[3]) : "–"}<br>` : "") + `<b>${SITE_NAME[site]}</b> · winter ${w}<br>Ice-on: <b>${r[2] ? dateLabel(r[2]) + " ± " + fmt(r[3], 0) + " d" : "not determined"}</b><br>Ice-off: <b>${r[4] ? dateLabel(r[4]) + " ± " + fmt(r[5], 0) + " d" : "not determined"}</b>` + (r[6] != null ? `<br>Duration: ${r[6]} days` : "") + `<br>${r[7]} clear images Oct–May` + (r[8] ? `<br>Open mid-season on: ${r[8].split(";").map(dateLabel).join(", ")} (then refroze)` : "")));
       hit.addEventListener("mouseleave", hideTip);
     }
   });
@@ -693,7 +705,7 @@ function algaeCharts() {
   const A = DATA.algae; if (!A) return;
   const pv = p => p < 0.001 ? "p < 0.001" : "p = " + p.toFixed(3);
   const F = A.fits;
-  document.getElementById("algNote").innerHTML = `NEON algae chemistry (DP1.20163.001): molar C:N of phytoplankton/seston at the spring sampling (mid-April to mid-June, 2–59 days after Sentinel-2 ice-off), against the modelled white-ice share of the winter before. I screened ${A.screen.n_tests} pairings of algal chemistry (C:N, δ¹³C, δ¹⁵N, active chlorophyll; phytoplankton and periphyton; three seasons) against winter variables. ${A.screen.p05} had p < 0.05, about what chance alone would give, and <b>none survived false-discovery-rate correction</b>. This is the <b>only</b> pattern that repeats at both lakes: Crampton ρ = ${F.CRAM.rho.toFixed(2)} (${pv(F.CRAM.p)}, n = ${F.CRAM.n}), Little Rock ρ = ${F.LIRO.rho.toFixed(2)} (${pv(F.LIRO.p)}, n = ${F.LIRO.n}). Pooled after removing each lake's mean: ρ = ${A.pooled.rho.toFixed(2)} (${pv(A.pooled.p)}, n = ${A.pooled.n}), but only ρ = ${A.pooled_pre2024.rho.toFixed(2)} (${pv(A.pooled_pre2024.p)}, n = ${A.pooled_pre2024.n}) without 2024–25. That fits the light–nutrient hypothesis (less light under white ice and snow → less carbon fixed per unit nitrogen). <b>Caveats:</b> white ice is modelled, not measured. The two strongest years (2024–25, low snow, high C:N) are the first under NEON's new composite sampling protocol (same lab). Phytoplankton C:N has also drifted up since 2018 (right). Seston includes non-algal particles. Treat this as a hypothesis to test.`;
+  document.getElementById("algNote").innerHTML = `NEON algae chemistry (DP1.20163.001): molar C:N of phytoplankton/seston at the spring sampling (mid-April to mid-June, 2–59 days after Sentinel-2 ice-off), against the modelled white-ice share of the winter before. I screened ${A.screen.n_tests} pairings of algal chemistry (C:N, δ¹³C, δ¹⁵N, active chlorophyll; phytoplankton and periphyton; three seasons) against winter variables. ${A.screen.p05} had p < 0.05, about what chance alone would give, and <b>none survived false-discovery-rate correction</b>. This is the <b>only</b> pattern that repeats at both lakes: Crampton ρ = ${F.CRAM.rho.toFixed(2)} (${pv(F.CRAM.p)}, n = ${F.CRAM.n}), Little Rock ρ = ${F.LIRO.rho.toFixed(2)} (${pv(F.LIRO.p)}, n = ${F.LIRO.n}). Pooled after removing each lake's mean: ρ = ${A.pooled.rho.toFixed(2)} (${pv(A.pooled.p)}, n = ${A.pooled.n}), but only ρ = ${A.pooled_pre2024.rho.toFixed(2)} (${pv(A.pooled_pre2024.p)}, n = ${A.pooled_pre2024.n}) without 2024–25. That fits the light–nutrient hypothesis (less light under white ice and snow → less carbon fixed per unit nitrogen). A nutrient alternative was checked against NEON's water chemistry: spring total P also relates to C:N, but in a model with both (each lake's mean removed, n = 13), white ice stays strong (t = −3.6) and P drops out (t = 0.1). <b>Caveats:</b> white ice is modelled, not measured. The two strongest years (2024–25, low snow, high C:N) are the first under NEON's new composite sampling protocol (same lab). Phytoplankton C:N has also drifted up since 2018 (right). Seston includes non-algal particles. Treat this as a hypothesis to test.`;
   const pts = A.pts;
   const f = frame(document.getElementById("algScatter"), 520, 300, {l: 46, r: 10, t: 64, b: 34});
   el("text", {x: 6, y: 12, class: "title"}, f.svg).textContent = "Spring phytoplankton C:N vs white-ice share";
@@ -737,6 +749,32 @@ function algaeCharts() {
       hit.addEventListener("mouseleave", hideTip);
     }
   }
+}
+
+// ---------- water chemistry ----------
+function chemCharts() {
+  const C = DATA.chem; if (!C) return;
+  const units = {DOC: "mg/L", SUVA254: "L/mg-C/m", DIC: "mg/L", NO3: "µg N/L", NH4: "µg N/L", DIN: "µg N/L", TN: "µg/L", TP: "µg/L", TDP: "µg/L", TN_TP: "molar", Fe: "mg/L", Si: "mg/L"};
+  const names = {DOC: "Dissolved organic C", SUVA254: "SUVA254 (DOC aromaticity)", DIC: "Dissolved inorganic C (CO₂ + carbonate)", NO3: "Nitrate + nitrite", NH4: "Ammonium", DIN: "Dissolved inorganic N", TN: "Total N", TP: "Total P", TDP: "Total dissolved P", TN_TP: "TN:TP ratio", Fe: "Iron", Si: "Silica"};
+  const sp = C.springTP;
+  document.getElementById("chemNote").innerHTML = `Surface samples (0.5 m): taken through the ice in December–March at the buoy station, and at the open-water station in May–October. Each bar is the under-ice median divided by the open-water median, on a log scale; a ratio above 1 means higher under ice. Bars with q < 0.10 after false-discovery-rate correction are solid; the rest are faded. <b>Inorganic nitrogen builds up strongly under the ice</b>: ammonium is about 6–10× higher and nitrate 4–13× higher. Dissolved inorganic carbon (CO₂) is 30–40% higher too, consistent with decomposition continuing while photosynthesis and gas exchange are limited. Late-winter chemistry did <b>not</b> track that winter's ice duration, white ice or snow (${C.lateWinter.n} tests, ${C.lateWinter.p05} with p < 0.05).` + (sp ? ` Spring total P was negatively related to spring phytoplankton C:N (ρ = ${sp.rho.toFixed(2)}, p = ${sp.p.toFixed(3)}). But in a model with both, white ice stays strong and P drops out, so the C:N pattern looks more like light than nutrients (see the card below).` : "") + ` Labs changed (DOC/UV/Fe in 2023–24, P in 2019–21), so long-term trends are discussed in the research doc, not shown here.`;
+  const order = ["NH4", "NO3", "DIN", "DIC", "TN", "Fe", "TN_TP", "TP", "TDP", "DOC", "SUVA254", "Si"];
+  const rows = order.flatMap(v => SITES.map(site => C.ratios.find(r => r[0] === site && r[1] === v)).filter(Boolean));
+  const rowH = 15, f = frame(document.getElementById("chemRatios"), 1040, 30 + rows.length * rowH + 30, {l: 230, r: 120, t: 14, b: 30});
+  const x = v => lin(Math.log10(0.25), Math.log10(16), f.x0, f.x1)(Math.log10(Math.max(0.25, Math.min(16, v))));
+  for (const t of [0.25, 0.5, 1, 2, 4, 8, 16]) { el("line", {x1: x(t), x2: x(t), y1: f.y0, y2: f.y1, stroke: t === 1 ? "var(--axis)" : "var(--grid)", "stroke-width": t === 1 ? 1.5 : 1}, f.svg); el("text", {x: x(t), y: f.y1 + 14, "text-anchor": "middle"}, f.svg).textContent = t + "×"; }
+  el("text", {x: f.x1, y: f.y1 + 27, "text-anchor": "end"}, f.svg).textContent = "under-ice median ÷ open-water median (log scale)";
+  let prevVar = null;
+  rows.forEach((r, k) => {
+    const [site, v, ui, ow, p, q, n] = r, yc = f.y0 + k * rowH + rowH / 2, ratio = ui / ow;
+    if (v !== prevVar) { el("text", {x: f.x0 - 10, y: yc + 4 + (site === "LIRO" ? -rowH / 2 : rowH / 2 - 2), "text-anchor": "end", class: ""}, f.svg).textContent = names[v]; prevVar = v; }
+    const a = Math.min(x(1), x(ratio)), b = Math.max(x(1), x(ratio));
+    el("rect", {x: a, y: yc - 5, width: Math.max(1.5, b - a), height: 10, rx: 3, fill: SITE_VAR[site], "fill-opacity": q < 0.10 ? 1 : 0.3}, f.svg);
+    el("text", {x: f.x1 + 8, y: yc + 4}, f.svg).textContent = `${fmt(ui, ui < 1 ? 3 : 1)} vs ${fmt(ow, ow < 1 ? 3 : 1)} ${units[v]}`;
+    const hit = el("rect", {x: 0, y: yc - rowH / 2, width: 1040, height: rowH, fill: "transparent"}, f.svg);
+    hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b> · ${names[v]}<br>Under ice: <b>${fmt(ui, 3)}</b> · open water: ${fmt(ow, 3)} ${units[v]}<br>Ratio ${fmt(ratio, 2)}× · Mann–Whitney p = ${p < 0.001 ? "< 0.001" : fmt(p, 3)}, q = ${fmt(q, 3)}<br>Samples (under ice / open): ${n}`));
+    hit.addEventListener("mouseleave", hideTip);
+  });
 }
 
 // ---------- 1. ice & snow dot strips (x = winter, jittered by visit date) ----------
@@ -900,6 +938,7 @@ iceTempCharts();
 thickCharts();
 whiteCharts();
 whiteFtCharts();
+chemCharts();
 algaeCharts();
 ftColumns();
 visitDots("ice", 3, "ice (m)");

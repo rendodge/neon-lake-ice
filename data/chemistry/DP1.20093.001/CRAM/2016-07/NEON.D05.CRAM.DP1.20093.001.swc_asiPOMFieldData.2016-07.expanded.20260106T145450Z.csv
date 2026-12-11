@@ -1,0 +1,5 @@
+uid,domainID,siteID,namedLocation,collectDate,parentSampleID,parentSampleCode,isotopePOMRep2SampleCond,isotopePOMRep2SampleID,isotopePOMRep2SampleCode,isotopePOMSampleCond,isotopePOMSampleID,isotopePOMSampleCode,processedDateFilters,sampleVolumeFilteredPOMRep1,sampleVolumeFilteredPOMRep2,fieldDataQF
+"daec5f7a-8d81-4f89-99a2-b9604ff0ffd9","D05","CRAM","CRAM.AOS.littoral2","2016-07-05T15:15Z","CRAM.OT.20160705",,,"CRAM.OT.20160705.POM.2",,,"CRAM.OT.20160705.POM.1",,"2016-07-05T19:46Z",300,300,"legacyData"
+"6da980e0-b6c4-47a0-b335-fd3321c54c0e","D05","CRAM","CRAM.AOS.littoral1","2016-07-05T15:55Z","CRAM.IN.20160705",,,"CRAM.IN.20160705.POM.2",,,"CRAM.IN.20160705.POM.1",,"2016-07-05T19:46Z",300,300,"legacyData"
+"f50c1c10-b2e2-4352-a75d-3658e0c600b1","D05","CRAM","CRAM.AOS.buoy.c1","2016-07-05T16:40Z","CRAM.C1.20160705",,,"CRAM.C1.20160705.POM.2",,,"CRAM.C1.20160705.POM.1",,"2016-07-05T20:20Z",300,300,"legacyData"
+"47941b20-db32-4aff-8a52-6c3b7fa961c5","D05","CRAM","CRAM.AOS.buoy.c2","2016-07-05T17:35Z","CRAM.C2.20160705",,,"CRAM.C2.20160705.POM.2",,,"CRAM.C2.20160705.POM.1",,"2016-07-05T21:15Z",100,100,"legacyData"

@@ -1,0 +1,9 @@
+uid,domainID,siteID,namedLocation,collectDate,parentSampleID,parentSampleCode,isotopePOMRep2SampleCond,isotopePOMRep2SampleID,isotopePOMRep2SampleCode,isotopePOMSampleCond,isotopePOMSampleID,isotopePOMSampleCode,processedDateFilters,sampleVolumeFilteredPOMRep1,sampleVolumeFilteredPOMRep2,fieldDataQF
+"141bbbb1-9a1e-41bb-b026-aabdbb3fb95c","D05","CRAM","CRAM.AOS.buoy.c1","2022-10-11T16:46Z","CRAM.C1.20221011",,,,,,,,,,,
+"6fcbaaf2-2f0d-4922-9eaa-346ea4d2972a","D05","CRAM","CRAM.AOS.buoy.c1","2022-10-11T16:46Z","CRAM.C1.20221011",,,,,,,,,,,
+"ca5bc9e2-ff44-44ca-bce9-b1a5ab23a88f","D05","CRAM","CRAM.AOS.buoy.c1","2022-10-11T16:46Z","CRAM.C1.20221011",,"Sample condition ok","CRAM.C1.20221011.POM.2","A00000359183","Sample condition ok","CRAM.C1.20221011.POM.1","A00000359184","2022-10-11T19:47Z",100,100,
+"292315d4-8c40-45ad-b43f-5c72a0220165","D05","CRAM","CRAM.AOS.buoy.c2","2022-10-11T17:14Z","CRAM.C2.20221011",,,,,,,,,,,
+"511bc6a8-2733-4d61-939d-77dbd34c8873","D05","CRAM","CRAM.AOS.buoy.c2","2022-10-11T17:14Z","CRAM.C2.20221011",,,,,,,,,,,
+"440aee6c-39ca-4c3d-be5a-1d1d086db08e","D05","CRAM","CRAM.AOS.buoy.c2","2022-10-11T17:14Z","CRAM.C2.20221011",,"Sample condition ok","CRAM.C2.20221011.POM.2","A00000359167","Sample condition ok","CRAM.C2.20221011.POM.1","A00000359151","2022-10-11T20:05Z",100,100,
+"08b80ab0-cfab-4beb-b019-40c19440a2e7","D05","CRAM","CRAM.AOS.buoy.c1","2022-10-24T17:23Z","CRAM.C1.20221024",,"Sample condition ok","CRAM.C1.20221024.POM.2","A00000359192","Sample condition ok","CRAM.C1.20221024.POM.1","A00000359165","2022-10-24T20:19Z",150,150,
+"0d9b79a5-4c17-45b9-888d-77cae2ddde67","D05","CRAM","CRAM.AOS.buoy.c2","2022-10-24T17:42Z","CRAM.C2.20221024",,"Sample condition ok","CRAM.C2.20221024.POM.2","A00000359176","Sample condition ok","CRAM.C2.20221024.POM.1","A00000359149","2022-10-24T20:29Z",100,100,

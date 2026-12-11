@@ -1,0 +1,5 @@
+uid,domainID,siteID,namedLocation,collectDate,parentSampleID,parentSampleCode,isotopePOMRep2SampleCond,isotopePOMRep2SampleID,isotopePOMRep2SampleCode,isotopePOMSampleCond,isotopePOMSampleID,isotopePOMSampleCode,processedDateFilters,sampleVolumeFilteredPOMRep1,sampleVolumeFilteredPOMRep2,fieldDataQF
+"9548d8a1-82e5-4232-959f-9e5bf2b2eb84","D05","LIRO","LIRO.AOS.buoy.c1","2020-10-05T15:42Z","LIRO.C1.20201005",,"Sample condition ok","LIRO.C1.20201005.POM.2","A00000204406","Sample condition ok","LIRO.C1.20201005.POM.1","A00000204405","2020-10-05T19:25Z",150,150,
+"9f61a36d-77b8-4009-a836-1b67389d2b96","D05","LIRO","LIRO.AOS.buoy.c1","2020-10-05T15:42Z","LIRO.C1.20201005",,,,,,,,,,,
+"06db2939-f183-42f1-9c05-a11a9137b711","D05","LIRO","LIRO.AOS.buoy.c1","2020-10-05T15:42Z","LIRO.C1.20201005",,,,,,,,,,,
+"74ee7760-4643-429d-9a11-3a4756cc7016","D05","LIRO","LIRO.AOS.buoy.c0","2020-10-27T18:58Z","LIRO.C0.20201027",,"Sample condition ok","LIRO.C0.20201027.POM.2","A00000204386","Sample condition ok","LIRO.C0.20201027.POM.1","A00000204384","2020-10-27T21:06Z",100,100,

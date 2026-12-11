@@ -1,0 +1,2 @@
+uid,domainID,siteID,namedLocation,collectDate,parentSampleID,parentSampleCode,isotopePOMRep2SampleCond,isotopePOMRep2SampleID,isotopePOMRep2SampleCode,isotopePOMSampleCond,isotopePOMSampleID,isotopePOMSampleCode,processedDateFilters,sampleVolumeFilteredPOMRep1,sampleVolumeFilteredPOMRep2,fieldDataQF
+"9152638c-ec59-4204-b174-75db5c7a7a57","D05","LIRO","LIRO.AOS.buoy.c0","2019-04-30T16:10Z","LIRO.C0.20190430",,"Sample condition ok","LIRO.C0.20190430.POM.2","A00000076001","Sample condition ok","LIRO.C0.20190430.POM.1","A00000076000","2019-04-30T18:33Z",200,200,

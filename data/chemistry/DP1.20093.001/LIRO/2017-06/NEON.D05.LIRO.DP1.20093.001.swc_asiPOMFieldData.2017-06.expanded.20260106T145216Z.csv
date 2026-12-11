@@ -1,0 +1,4 @@
+uid,domainID,siteID,namedLocation,collectDate,parentSampleID,parentSampleCode,isotopePOMRep2SampleCond,isotopePOMRep2SampleID,isotopePOMRep2SampleCode,isotopePOMSampleCond,isotopePOMSampleID,isotopePOMSampleCode,processedDateFilters,sampleVolumeFilteredPOMRep1,sampleVolumeFilteredPOMRep2,fieldDataQF
+"913f44f4-799c-407f-a071-1da3263403c0","D05","LIRO","LIRO.AOS.littoral2","2017-06-05T14:55Z","LIRO.OT.20170605",,"Sample condition ok",,,"Cold chain broken","LIRO.OT.20170605.POM.1",,"2017-06-05T18:32Z",150,,"legacyData"
+"38596a7b-ca26-46d5-9e69-0bd88ee1238c","D05","LIRO","LIRO.AOS.littoral1","2017-06-05T15:25Z","LIRO.IN.20170605",,"Sample condition ok",,,"Cold chain broken","LIRO.IN.20170605.POM.1",,"2017-06-05T18:48Z",150,,"legacyData"
+"5c686234-e368-461a-8a14-98312f8a6acf","D05","LIRO","LIRO.AOS.buoy.c1","2017-06-05T16:28Z","LIRO.C1.20170605",,"Sample condition ok",,,"Cold chain broken","LIRO.C1.20170605.POM.1",,"2017-06-05T19:00Z",150,,"legacyData"

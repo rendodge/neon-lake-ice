@@ -1,0 +1,3 @@
+uid,domainID,siteID,namedLocation,sampleID,sampleCode,startDate,collectDate,laboratoryName,analyte,analyteConcentration,analyteUnits,analysisDate,belowDetectionQF,coolerTemp,remarks,shipmentWarmQF,externalLabDataQF,sampleCondition
+"1dc76a4f-ae35-4a53-8d1b-057e19f14b72","D05","LIRO","LIRO.AOS.buoy.c0","LIRO.C0.20190122.POM.1","A00000040828","2019-01-22T17:16Z","2019-01-22T17:16Z","SIRFER Lab at University of Utah","TPC",96261.0601,"microgramsPerLiter",,,,,-1,,"OK"
+"2c3630ad-db7c-4c79-ac3d-9da65d4057ea","D05","LIRO","LIRO.AOS.buoy.c0","LIRO.C0.20190122.POM.1","A00000040828","2019-01-22T17:16Z","2019-01-22T17:16Z","SIRFER Lab at University of Utah","TPN",12699.0424,"microgramsPerLiter",,,,,-1,,"OK"

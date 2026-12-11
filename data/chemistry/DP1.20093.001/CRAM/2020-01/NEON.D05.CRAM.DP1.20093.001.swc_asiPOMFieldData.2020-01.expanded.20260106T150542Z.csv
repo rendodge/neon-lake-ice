@@ -1,0 +1,2 @@
+uid,domainID,siteID,namedLocation,collectDate,parentSampleID,parentSampleCode,isotopePOMRep2SampleCond,isotopePOMRep2SampleID,isotopePOMRep2SampleCode,isotopePOMSampleCond,isotopePOMSampleID,isotopePOMSampleCode,processedDateFilters,sampleVolumeFilteredPOMRep1,sampleVolumeFilteredPOMRep2,fieldDataQF
+"99356101-a908-4d69-a517-e86d5bd8ab49","D05","CRAM","CRAM.AOS.buoy.c0","2020-01-06T17:24Z","CRAM.C0.20200106",,"Sample condition ok","CRAM.C0.20200106.POM.2","A00000079223","Sample condition ok","CRAM.C0.20200106.POM.1","A00000079222","2020-01-06T17:24Z",250,250,

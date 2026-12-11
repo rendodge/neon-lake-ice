@@ -112,6 +112,19 @@ def main():
                 if f["name"].endswith(".csv") and "ExternalLabQA" not in f["name"]:
                     n_new += fetch(f["url"], os.path.join(d, os.path.basename(f["name"])))
     print("NEON algae chemistry DP1.20163.001 updated")
+
+    # NEON surface water chemistry, all months, expanded package (lab-wide summary tables skipped)
+    for s in api("/products/DP1.20093.001")["siteCodes"]:
+        if s["siteCode"] not in SITES:
+            continue
+        for m in s["availableMonths"]:
+            d = os.path.join("data", "chemistry", "DP1.20093.001", s["siteCode"], m)
+            os.makedirs(d, exist_ok=True)
+            for f in api(f"/data/DP1.20093.001/{s['siteCode']}/{m}?package=expanded")["files"]:
+                if f["name"].endswith(".csv") and "externalLabSummaryData" not in f["name"]:
+                    n_new += fetch(f["url"], os.path.join(d, os.path.basename(f["name"])))
+    print("NEON surface water chemistry DP1.20093.001 updated")
+    # lakeshore camera images (DP1.20002.001) come from PhenoCam: run camera_ice.py
     print(f"Done. {n_new} new files in {OUT}")
 
 

@@ -1,0 +1,3 @@
+uid,domainID,siteID,namedLocation,collectDate,titrationDate,parentSampleID,domainSampleID,domainSampleCode,titrationLocation,sampleType,initialSamplepH,initialSampleTemp,normality,sampleVolume,methodType,remarks,measuredBy,alkMeqPerL,alkMgPerL,ancMeqPerL,ancMgPerL,dataQF
+"a78b7416-2632-4b71-83f0-00e9354da6e7","D05","LIRO","LIRO.AOS.buoy.c1","2018-08-06T15:45Z","2018-08-07T13:30Z","LIRO.C1.20180806","LIRO.C1.20180806.ALK",,"support facility","ALK",6.31,19.5,"0.16",150.0,"Gran","final temp 21.4","jbuza",0.050,2.410,,,
+"7a09202e-87ad-4d06-80a8-624cc290aa66","D05","LIRO","LIRO.AOS.buoy.c1","2018-08-06T15:45Z","2018-08-07T13:30Z","LIRO.C1.20180806","LIRO.C1.20180806.ANC",,"support facility","ANC",6.32,19.1,"0.16",150.0,"Gran","final temp 20.7","jbuza",,,0.030,1.720,

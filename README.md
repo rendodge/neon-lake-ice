@@ -50,6 +50,8 @@ Correlations rest on only 9–10 winters, and the black/white split is modelled,
 | `s1_ice.py` | Sentinel-1 radar backscatter over the lakes → `data/sentinel1/` |
 | `ice_model.py` | Daily black/white ice model, calibrated against NEON thickness → `data/model/` |
 | `algae_vs_ice.py` | Screens NEON algae chemistry (C:N, δ¹³C, δ¹⁵N, active chlorophyll) against the preceding winter's ice and climate → `data/algae/` |
+| `camera_ice.py` | Daily ice/open-water classification from NEON's lakeshore cameras (PhenoCam), checked against the Sentinel-2 dates → `data/camera/` |
+| `chem_vs_ice.py` | NEON surface water chemistry: under-ice vs open water, links to ice and algal C:N, single-lab trends → `data/chemistry/` |
 | `make_timelapse.py` | True-colour Sentinel-2 time-lapse videos of each lake → `assets/timelapse_<SITE>.mp4` |
 | `build_dashboard.py` + `dashboard_template.html` | Builds `winter_under_ice_dashboard.html` from all of the above |
 | `lake_ice_research_ideas.md` | Literature review, research ideas, findings and next steps |
@@ -92,6 +94,8 @@ The scripts read `~/.neon_token` or `NEON_TOKEN`. **Never commit the token.**
 .venv/bin/python s1_ice.py               # Sentinel-1 backscatter
 .venv/bin/python ice_model.py            # black/white ice model + calibration
 .venv/bin/python algae_vs_ice.py         # algae chemistry vs winter conditions
+.venv/bin/python chem_vs_ice.py          # water chemistry under ice vs open water
+.venv/bin/python camera_ice.py           # lakeshore camera ice dates (downloads ~9,000 PhenoCam images; slow first run)
 .venv/bin/python make_timelapse.py       # Sentinel-2 time-lapse videos
 .venv/bin/python build_dashboard.py      # → winter_under_ice_dashboard.html
 ```

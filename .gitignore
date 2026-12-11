@@ -20,3 +20,7 @@ data/sentinel2/chips/
 
 # NEON lab-wide QA tables repeated in every monthly algae download (~780 MB, not site data)
 *alg_algaeExternalLabQA*
+
+# Camera thumbnails (re-created by camera_ice.py) and logs
+data/camera/thumbs/
+data/camera/run.log
