@@ -472,7 +472,29 @@ if os.path.exists(os.path.join(_F, "warmth_tests.json")):
               "warm": json.load(open(os.path.join(_F, "warmth_tests.json"))), "normal": json.load(open(os.path.join(_F, "ice_vs_normal.json"))),
               "test": json.load(open(os.path.join(_F, "white_ice_method_test.json")))}
 
-data = {"deaths": deaths, "extra": extra, "ntl": ntl, "landscape": landscape, "cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
+# ---- ice-on / ice-off dates by year: NTL-LTER observers since 1982, Sentinel-2 at CRAM and LIRO ----
+phen = None
+if os.path.exists(os.path.join("data", "ntl32_v10.csv")):
+    from scipy import stats as _st9
+    _p = pd.read_csv(os.path.join("data", "ntl32_v10.csv"))[["lakeid", "year", "ice_on", "ice_off"]]
+    _q = pd.read_csv(os.path.join("data", "sentinel2", "ice_dates.csv"))[["site", "winter", "ice_on", "ice_off"]]
+    _q.columns = _p.columns
+    def _days(d, c):     # days since 1 October of the winter's first year
+        return (pd.to_datetime(d[c]) - pd.to_datetime((d["year"] - 1).astype(str) + "-10-01")).dt.days
+    phen = {"lakes": {}, "stats": {}, "mean": {}}
+    for _d in (_p, _q):
+        for c in ("ice_on", "ice_off"):
+            _d[c + "_d"] = _days(_d, c)
+        for k, g in _d.groupby("lakeid"):
+            phen["lakes"][k] = [[int(r.year), None if pd.isna(r.ice_on_d) else int(r.ice_on_d), None if pd.isna(r.ice_off_d) else int(r.ice_off_d)] for r in g.sort_values("year").itertuples()]
+    _m = _p.groupby("year")[["ice_on_d", "ice_off_d"]].mean()
+    _m["dur_d"] = _m["ice_off_d"] - _m["ice_on_d"]
+    for c, k in (("ice_on_d", "on"), ("ice_off_d", "off"), ("dur_d", "dur")):
+        t = _st9.theilslopes(_m[c], _m.index)
+        phen["stats"][k] = {"slope": t[0], "a0": t[1], "lo": t[2], "hi": t[3], "p": _st9.kendalltau(_m.index, _m[c]).pvalue}
+        phen["mean"][k] = [[int(y), round(float(v), 1)] for y, v in _m[c].items()]
+
+data = {"phen": phen, "deaths": deaths, "extra": extra, "ntl": ntl, "landscape": landscape, "cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
 html = open("dashboard_template.html").read().replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":")))
 open("winter_under_ice_dashboard.html", "w").write(html)
 print("wrote winter_under_ice_dashboard.html", round(len(html) / 1024), "KB")

@@ -287,6 +287,13 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
   </div>
 
   <div class="card" style="margin-bottom:16px">
+    <h2>Ice-on and ice-off dates by year, 1982 to now</h2>
+    <p class="note" id="phenNote"></p>
+    <div class="legend"><span><i style="background:var(--text-secondary);opacity:.45;height:3px;width:14px"></i>Each NTL lake (observed)</span><span><i style="background:var(--text-primary);height:3px;width:14px"></i>Average of the seven NTL lakes</span><span><i class="dot" style="background:var(--s1)"></i>Crampton (Sentinel-2)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (Sentinel-2)</span></div>
+    <div id="phenOn"></div><div id="phenOff" style="margin-top:8px"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
     <h2>Ice cover period from Sentinel-2, per winter</h2>
     <p class="note">The bar runs from ice-on to ice-off. Each end is the midpoint between the last clear Sentinel-2 image before the change and the first one after it. The thin whiskers show ± half that gap, so wide whiskers mean cloudy weeks. A scene counts as ice when the lake's green and near-infrared reflectance are above a seasonal threshold. That catches bare ice, which Sentinel-2's built-in classifier mislabels as water. Very new, clear black ice can still be missed for a few days. Winter 2023–24: both lakes opened around 13 March and refroze in the 17–28 March cold snap before the final ice-off. Hover for dates.</p>
     <div class="legend"><span><i style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><svg width="12" height="12" style="display:inline;vertical-align:middle;width:12px;margin-right:4px"><path d="M6 1 L11 6 L6 11 L1 6 Z" fill="var(--text-primary)"/></svg>NEON lakeshore camera date</span></div>
@@ -1069,6 +1076,32 @@ function seqChart() {
   });
 }
 
+// ---------- ice-on / ice-off vs year ----------
+function phenCharts() {
+  const X = DATA.phen; if (!X) return;
+  const NM = {AL: "Allequash", BM: "Big Muskellunge", CB: "Crystal Bog", CR: "Crystal", SP: "Sparkling", TB: "Trout Bog", TR: "Trout"};
+  const day = (d, y = 2001) => { const t = new Date(Date.UTC(y - 1, 9, 1 + Math.round(d))); return `${t.getUTCDate()} ${MONTHS[t.getUTCMonth()]}`; };
+  const S = X.stats, per = (v, a, b) => `${Math.abs(10 * v).toFixed(1)} days ${v >= 0 ? a : b}`, pv = p => "p = " + p.toFixed(2);
+  const rng = (q, a, b) => `95% range ${per(q.lo, a, b)} to ${per(q.hi, a, b)}`, yrs = X.mean.on.map(d => d[0]);
+  document.getElementById("phenNote").innerHTML = `Grey lines are dates recorded by NTL-LTER observers on seven lakes near Trout Lake (${yrs[0]}–${yrs[yrs.length - 1]}). Dots are this project's Sentinel-2 dates for Crampton and Little Rock, so the two methods are not identical. Per decade, the seven-lake average shows ice-on <b>${per(S.on.slope, "later", "earlier")}</b> (${rng(S.on, "later", "earlier")}; ${pv(S.on.p)}), ice-off <b>${per(S.off.slope, "later", "earlier")}</b> (${rng(S.off, "later", "earlier")}; ${pv(S.off.p)}), and the ice season <b>${per(S.dur.slope, "longer", "shorter")}</b> (${pv(S.dur.p)}). <b>None of these trends is statistically clear</b>, because dates swing by weeks from year to year. Winters are labelled by their January year; trends are Theil–Sen slopes with a Kendall test. The season is counted from ice-on to ice-off every year; NTL's own duration column, which counts days a little differently in the 1980s and leaves out the March 2024 opening, gives 1.6 days shorter per decade (p = 0.40). Hover for dates.`;
+  [["phenOn", 1, "on", "Ice-on date", [[31, "1 Nov"], [45, "15 Nov"], [61, "1 Dec"], [75, "15 Dec"], [92, "1 Jan"], [106, "15 Jan"]], 28, 116], ["phenOff", 2, "off", "Ice-off date", [[151, "1 Mar"], [165, "15 Mar"], [182, "1 Apr"], [196, "15 Apr"], [212, "1 May"], [226, "15 May"]], 148, 232]].forEach(([id, j, key, title, ticks, lo, hi]) => {
+    const all = Object.values(X.lakes).flat().map(d => d[j]).filter(v => v != null), f = frame(document.getElementById(id), 1040, 270, {l: 56, r: 14, t: 32, b: 26});
+    const x = lin(1981, 2027, f.x0, f.x1), y = lin(Math.min(lo, ...all) - 2, Math.max(hi, ...all) + 2, f.y1, f.y0);
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = title + " by winter";
+    for (const [v, lab] of ticks) { el("line", {x1: f.x0, x2: f.x1, y1: y(v), y2: y(v), stroke: "var(--grid)"}, f.svg); el("text", {x: f.x0 - 6, y: y(v) + 4, "text-anchor": "end"}, f.svg).textContent = lab; }
+    xTicks(f, [1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2025].map(v => [v, String(v)]), x, f.y1);
+    const line = (pts, a) => el("polyline", {points: pts.map(d => `${x(d[0])},${y(d[1])}`).join(" "), fill: "none", "stroke-linejoin": "round", ...a}, f.svg);
+    for (const k of Object.keys(NM)) line(X.lakes[k].filter(d => d[j] != null).map(d => [d[0], d[j]]), {stroke: "var(--text-secondary)", "stroke-opacity": 0.35, "stroke-width": 1});
+    const s = X.stats[key], a = yrs[0], b = yrs[yrs.length - 1];
+    line([[a, s.a0 + s.slope * a], [b, s.a0 + s.slope * b]], {stroke: "var(--text-primary)", "stroke-dasharray": "5 4", "stroke-width": 1.4});
+    line(X.mean[key], {stroke: "var(--text-primary)", "stroke-width": 2});
+    for (const k of Object.keys(NM)) for (const d of X.lakes[k]) if (d[j] != null) dotsTip(el("circle", {cx: x(d[0]), cy: y(d[j]), r: 4, fill: "transparent"}, f.svg), `<b>${NM[k]}</b> · winter ${d[0] - 1}–${String(d[0]).slice(2)}<br>${title} ${day(d[j], d[0])}`);
+    for (const [yr, v] of X.mean[key]) dotsTip(el("circle", {cx: x(yr), cy: y(v), r: 2.6, fill: "var(--text-primary)"}, f.svg), `<b>Seven-lake average</b> · winter ${yr - 1}–${String(yr).slice(2)}<br>${title} ${day(v, yr)}`);
+    for (const k of SITES) for (const d of X.lakes[k] || []) if (d[j] != null) dotsTip(el("circle", {cx: x(d[0]), cy: y(d[j]), r: 4.5, fill: SITE_VAR[k], stroke: "var(--surface-1)", "stroke-width": 1}, f.svg), `<b>${SITE_NAME[k]}</b> · winter ${d[0] - 1}–${String(d[0]).slice(2)}<br>${title} ${day(d[j], d[0])} (Sentinel-2)`);
+    el("text", {x: f.x1, y: 14, "text-anchor": "end"}, f.svg).textContent = `dashed: trend, ${per(s.slope, "later", "earlier")} per decade, ${pv(s.p)}`;
+  });
+}
+
 // ---------- deaths through the ice ----------
 function deathCharts() {
   const X = DATA.deaths; if (!X) return;
@@ -1369,6 +1402,7 @@ isoCharts();
 qpcrCharts();
 seqChart();
 deathCharts();
+phenCharts();
 ftColumns();
 visitDots("ice", 3, "ice (m)");
 visitDots("snow", 4, "snow (m)");
