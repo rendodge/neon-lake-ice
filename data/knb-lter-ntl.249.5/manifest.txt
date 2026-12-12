@@ -1,0 +1,5 @@
+Manifest file for knb-lter-ntl.249.5.zip created on Sat Dec 12 12:34:31 UTC 2026
+lrwinter.csv (8041 bytes)
+knb-lter-ntl.249.5.xml (19560 bytes)
+knb-lter-ntl.249.5.txt (9857 bytes)
+knb-lter-ntl.249.5.report.xml (30952 bytes)

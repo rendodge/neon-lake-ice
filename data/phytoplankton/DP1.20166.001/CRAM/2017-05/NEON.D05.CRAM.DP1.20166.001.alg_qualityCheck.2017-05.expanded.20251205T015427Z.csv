@@ -1,0 +1,2 @@
+uid,laboratoryName,domainID,siteID,namedLocation,collectDate,identifiedDate,sampleID,sampleCode,identifiedBy,qcIdentifiedBy,individualCount,qcIndividualCount,enumerationDifference,qcPercentSimilarity,algalAnalysisMethod,dataQF,identificationHistoryID,remarks
+"8fd6704d-6db8-4f21-bfa8-12ef2bee8e19","Academy of Natural Sciences of Drexel University","D05","CRAM","CRAM.AOS.littoral2","2017-05-03T15:01Z","2017-05-03T15:01Z","CRAM.20170503.PHYTOPLANKTON.1",,"LAycock","KManoylov",,,,,,,,"Heavy dominant and chained forms caused 20% in both indices"

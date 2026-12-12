@@ -1,0 +1,1748 @@
+
+  
+    
+      esocha2@wisc.edu
+      all
+    
+    
+      public
+      read
+    
+  
+  
+    doi:10.6073/pasta/f6e271634a04819e25bc7c913cd67155Lake snow removal experiment phytoplankton community data, under ice, 2019-2021
+    
+      Ellen Socha
+      University of Wisconsin Madison
+      Graduate Student
+      elliesocha@gmail.com
+      0000-0003-3396-7587
+    
+    
+      Noah Lottig
+      Trout Lake Station
+      NTL LTER Scientist
+      nrlottig@wisc.edu
+      0000-0003-1599-8144
+      Principal Investigator for the research project
+    
+    2022-07-21Although it is a historically understudied season, winter is now recognized as a time
+      of biological activity and relevant to the annual cycle of north-temperate lakes. Emerging
+      research points to a future of reduced ice cover duration and changing snow conditions that
+      will impact aquatic ecosystems. The aim of the study was to explore how altered snow and ice
+      conditions, and subsequent changes to under-ice light environment, might impact ecosystem
+      dynamics in a north, temperate bog lake in northern Wisconsin, USA. This dataset resulted from
+      a snow removal experiment that spanned the periods of ice cover on South Sparkling Bog during
+      the winters of 2019, 2020, and 2021. During the winters 2020 and 2021, snow was removed from
+      the surface of South Sparkling Bog using an ARGO ATV with a snow plow attached. The 2019
+      season served as a reference year, and snow was not removed from the lake. This dataset
+      represents phytoplankton community samples (pooled epilimnion and hypolimnion samples
+      representative of 7 m water column) both under-ice and during some shoulder-season (open
+      water) dates. Samples were collected into amber bottles and preserved with Lugol's solution
+      before they were sent to Phycotech Inc. (St. Joseph MI, USA) for phytoplankton taxonomic
+      identification and quantification.
+    
+      phytoplankton
+      limnology
+      winter
+      snow
+      community composition
+      ice
+      biomass
+      LTER Controlled Vocabulary
+    
+    
+      dystrophic lake
+      biovolume
+      bog lake
+      snow removal
+      dystrophic
+    
+    This data package is released to the "public domain" under Creative Commons
+      CC0 1.0 "No Rights Reserved" (see: https://creativecommons.org/publicdomain/zero/1.0/). It is
+      considered professional etiquette to provide attribution of the original work if this data
+      package is shared in whole or by individual components. A generic citation is provided for
+      this data package on the website https://portal.edirepository.org (herein "website") in the
+      summary metadata page. Communication (and collaboration) with the creators of this data
+      package is recommended to prevent duplicate research or publication. This data package (and
+      its components) is made available "as is" and with no warranty of accuracy or fitness for use.
+      The creators of this data package and the website shall not be liable for any damages
+      resulting from misinterpretation or misuse of the data package or its components. Periodic
+      updates of this data package may be available from the website. Thank
+      you.
+    https://doi.org/10.6073/pasta/f6e271634a04819e25bc7c913cd67155
+      
+        South Sparkling Bog is located in the Northern Highlands Lakes district in Vilas County in northern Wisconsin, USA.
+        
+          -89.706015
+          -89.70492
+          46.003821
+          46.002891
+        
+      
+      
+        
+          
+            2019-01-18
+          
+          
+            2021-04-13
+          
+        
+      
+      
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+          
+        
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+            
+              class
+              Chlorophyceae
+              329
+              
+                order
+                Chlamydomonadales
+                8223403
+                
+                  family
+                  Chlorococcaceae
+                  4682
+                
+              
+            
+          
+        
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+            
+              class
+              Chlorophyceae
+              329
+              
+                order
+                Volvocales
+                632
+                
+                  family
+                  Chlamydomonadaceae
+                  8816
+                  
+                    genus
+                    Chlamydomonas
+                    5271044
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+            
+              class
+              Trebouxiophyceae
+              332
+              
+                order
+                Chlorellales
+                1359
+                
+                  family
+                  Chlorellaceae
+                  4852
+                  
+                    genus
+                    Dictyosphaerium
+                    2641996
+                    
+                      species
+                      Dictyosphaerium ehrenbergianum
+                      2642008
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+            
+              class
+              Mamiellophyceae
+              8176772
+              
+                order
+                Mamiellales
+                1376
+                
+                  family
+                  Monomastigaceae
+                  3229541
+                  
+                    genus
+                    Monomastix
+                    3229542
+                    
+                      species
+                      Monomastix minuta
+                      3202486
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+            
+              class
+              Trebouxiophyceae
+              332
+              
+                order
+                Oocystales
+                1361
+                
+                  family
+                  Oocystaceae
+                  4684
+                  
+                    genus
+                    Oocystis
+                    2641454
+                    
+                      species
+                      Oocystis parva
+                      5271694
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Ochrophyta
+            98
+            
+              class
+              Chrysophyceae
+              7073563
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Cryptophyta
+            69
+            
+              class
+              Cryptophyceae
+              257
+              
+                order
+                Cryptomonadales
+                1081
+                
+                  family
+                  Cryptomonadaceae
+                  7116
+                  
+                    genus
+                    Cryptomonas
+                    3202413
+                    
+                      species
+                      Cryptomonas erosa
+                      3202440
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Bacteria
+          3
+          
+            phylum
+            Cyanobacteria
+            68
+            
+              class
+              Cyanobacteriia
+              10774316
+              
+                order
+                Cyanobacteriales
+                10793096
+                
+                  family
+                  Chroococcaceae
+                  7102
+                
+              
+            
+          
+        
+        
+          kingdom
+          Bacteria
+          3
+          
+            phylum
+            Cyanobacteria
+            68
+            
+              class
+              Cyanobacteriia
+              10774316
+              
+                order
+                Cyanobacteriales
+                10793096
+                
+                  family
+                  Microcystaceae
+                  2882
+                  
+                    genus
+                    Aphanocapsa
+                    10972403
+                    
+                      species
+                      Aphanocapsa elachista
+                      9463673
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Bacteria
+          3
+          
+            phylum
+            Cyanobacteria
+            68
+            
+              class
+              Cyanobacteriia
+              10774316
+              
+                order
+                Cyanobacteriales
+                10793096
+                
+                  family
+                  Aphanothecaceae
+                  7618027
+                  
+                    genus
+                    Aphanothece
+                    3216476
+                    
+                      species
+                      Aphanothece nidulans
+                      3216499
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Bacteria
+          3
+          
+            phylum
+            Cyanobacteria
+            68
+            
+              class
+              Cyanobacteriia
+              10774316
+              
+                order
+                Synechococcales
+                10718904
+                
+                  family
+                  Synechococcaceae
+                  7109
+                  
+                    genus
+                    Synechococcus
+                    3216715
+                    
+                      species
+                      Synechococcus elongatus
+                      10786041
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Bacteria
+          3
+          
+            phylum
+            Cyanobacteria
+            68
+            
+              class
+              Cyanobacteriia
+              10774316
+              
+                order
+                Synechococcales
+                10718904
+                
+                  family
+                  Synechococcaceae
+                  7109
+                  
+                    genus
+                    Synechococcus
+                    3216715
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Bacteria
+          3
+          
+            phylum
+            Cyanobacteria
+            68
+            
+              class
+              Cyanobacteriia
+              10774316
+              
+                order
+                Cyanobacteriales
+                10793096
+                
+                  family
+                  Microcystaceae
+                  2882
+                  
+                    genus
+                    Synechocystis
+                    11031399
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Protozoa
+          7
+          
+            phylum
+            Euglenozoa
+            41
+            
+              class
+              Euglenoidea
+              7391750
+              
+                order
+                Euglenida
+                7885652
+                
+                  family
+                  Euglenaceae
+                  9158
+                  
+                    genus
+                    Euglena
+                    7446037
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Protozoa
+          7
+          
+            phylum
+            Euglenozoa
+            41
+            
+              class
+              Euglenoidea
+              7391750
+              
+                order
+                Euglenida
+                7885652
+                
+                  family
+                  Phacidae
+                  10046589
+                  
+                    genus
+                    Lepocinclis
+                    3208529
+                    
+                      species
+                      Lepocinclis acus
+                      7959863
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Myzozoa
+            8770992
+            
+              class
+              Dinophyceae
+              9049014
+              
+                order
+                Gymnodiniales
+                8920583
+                
+                  family
+                  Gymnodiniaceae
+                  7476073
+                  
+                    genus
+                    Gymnodinium
+                    3207519
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Ochrophyta
+            98
+            
+              class
+              Bacillariophyceae
+              7947184
+              
+                order
+                Thalassiosirales
+                508
+                
+                  family
+                  Stephanodiscaceae
+                  2981
+                  
+                    genus
+                    Cyclotella
+                    3193095
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+            
+              class
+              Chlorophyceae
+              329
+              
+                order
+                Sphaeropleales
+                7429582
+                
+                  family
+                  Selenastraceae
+                  6784780
+                  
+                    genus
+                    Monoraphidium
+                    9429634
+                    
+                      species
+                      Monoraphidium griffithii
+                      2641601
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Bacteria
+          3
+          
+            phylum
+            Cyanobacteria
+            68
+            
+              class
+              Cyanobacteriia
+              10774316
+              
+                order
+                Synechococcales
+                10718904
+                
+                  family
+                  Synechococcaceae
+                  7109
+                  
+                    genus
+                    Cyanodictyon
+                    3216578
+                    
+                      species
+                      Cyanodictyon planctonicum
+                      3216579
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Haptophyta
+            70
+            
+              class
+              Prymnesiophyceae
+              258
+              
+                order
+                Prymnesiales
+                1086
+                
+                  family
+                  Chrysochromulinaceae
+                  6789471
+                  
+                    genus
+                    Chrysochromulina
+                    3202213
+                    
+                      species
+                      Chrysochromulina parva
+                      3202214
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+            
+              class
+              Chlorophyceae
+              329
+              
+                order
+                Volvocales
+                632
+                
+                  family
+                  Haematococcaceae
+                  4848
+                  
+                    genus
+                    Chlorogonium
+                    2639146
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Ochrophyta
+            98
+            
+              class
+              Chrysophyceae
+              7073563
+              
+                order
+                Synurales
+                600
+                
+                  family
+                  Mallomonadaceae
+                  4581
+                  
+                    genus
+                    Mallomonas
+                    3195066
+                    
+                      species
+                      Mallomonas akrokomas
+                      4278067
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Cryptophyta
+            69
+            
+              class
+              Cryptophyceae
+              257
+              
+                order
+                Pyrenomonadales
+                1083
+                
+                  family
+                  Pyrenomonadaceae
+                  2902
+                  
+                    genus
+                    Rhodomonas
+                    3202546
+                    
+                      species
+                      Rhodomonas minuta
+                      5424008
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Protozoa
+          7
+          
+            phylum
+            Euglenozoa
+            41
+            
+              class
+              Euglenoidea
+              7391750
+              
+                order
+                Euglenida
+                7885652
+                
+                  family
+                  Phacidae
+                  10046589
+                  
+                    genus
+                    Lepocinclis
+                    3208529
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Ochrophyta
+            98
+            
+              class
+              Chrysophyceae
+              7073563
+              
+                order
+                Ochromonadales
+                7073605
+                
+                  family
+                  Chromulinaceae
+                  7131
+                  
+                    genus
+                    Uroglena
+                    9635629
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Myzozoa
+            8770992
+            
+              class
+              Dinophyceae
+              9049014
+              
+                order
+                Peridiniales
+                8907302
+                
+                  family
+                  Peridiniaceae
+                  8302476
+                  
+                    genus
+                    Peridinium
+                    7536081
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+            
+              class
+              Trebouxiophyceae
+              332
+              
+                order
+                Chlorellales
+                1359
+                
+                  family
+                  Chlorellaceae
+                  4852
+                  
+                    genus
+                    Mucidosphaerium
+                    6784722
+                    
+                      species
+                      Mucidosphaerium pulchellum
+                      7778185
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Bacteria
+          3
+          
+            phylum
+            Cyanobacteria
+            68
+            
+              class
+              Cyanobacteriia
+              10774316
+              
+                order
+                Pseudanabaenales
+                10745203
+                
+                  family
+                  Pseudanabaenaceae
+                  2890
+                  
+                    genus
+                    Pseudanabaena
+                    3218042
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Bacteria
+          3
+          
+            phylum
+            Cyanobacteria
+            68
+            
+              class
+              Cyanobacteriia
+              10774316
+              
+                order
+                Pseudanabaenales
+                10745203
+                
+                  family
+                  Pseudanabaenaceae
+                  2890
+                  
+                    genus
+                    Pseudanabaena
+                    3218042
+                    
+                      species
+                      Pseudanabaena limnetica
+                      4382311
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+            
+              class
+              Trebouxiophyceae
+              332
+              
+                order
+                Chlorellales
+                1359
+                
+                  family
+                  Chlorellaceae
+                  4852
+                  
+                    genus
+                    Actinastrum
+                    9386473
+                    
+                      species
+                      Actinastrum hantzschii
+                      2638622
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Ochrophyta
+            98
+            
+              class
+              Bacillariophyceae
+              7947184
+              
+                order
+                Tabellariales
+                1177
+                
+                  family
+                  Tabellariaceae
+                  3749
+                  
+                    genus
+                    Tabellaria
+                    3195700
+                    
+                      species
+                      Tabellaria flocculosa
+                      3195704
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+            
+              class
+              Pedinophyceae
+              192
+              
+                order
+                Scourfieldiales
+                7892413
+                
+                  family
+                  Scourfieldiaceae
+                  4375430
+                  
+                    genus
+                    Scourfieldia
+                    2688023
+                    
+                      species
+                      Scourfieldia cordiformis
+                      2688024
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Plantae
+          6
+          
+            phylum
+            Chlorophyta
+            36
+            
+              class
+              Ulvophyceae
+              195
+              
+                order
+                Ulotrichales
+                1356
+                
+                  family
+                  Ulotrichaceae
+                  4857
+                  
+                    genus
+                    Ulothrix
+                    8188194
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Ochrophyta
+            98
+            
+              class
+              Chrysophyceae
+              7073563
+              
+                order
+                Synurales
+                600
+                
+                  family
+                  Mallomonadaceae
+                  4581
+                  
+                    genus
+                    Mallomonas
+                    3195066
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Bacteria
+          3
+          
+            phylum
+            Cyanobacteria
+            68
+            
+              class
+              Cyanobacteriia
+              10774316
+              
+                order
+                Synechococcales
+                10718904
+                
+                  family
+                  Merismopediaceae
+                  7108
+                  
+                    genus
+                    Aphanocapsa
+                    11042819
+                    
+                      species
+                      Aphanocapsa delicatissima
+                      3217243
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Bacteria
+          3
+          
+            phylum
+            Cyanobacteria
+            68
+            
+              class
+              Cyanobacteriia
+              10774316
+              
+                order
+                Cyanobacteriales
+                10793096
+                
+                  family
+                  Chroococcaceae
+                  7102
+                  
+                    genus
+                    Chroococcus
+                    3216094
+                    
+                      species
+                      Chroococcus minutus
+                      8143245
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Ochrophyta
+            98
+            
+              class
+              Bacillariophyceae
+              7947184
+              
+                order
+                Fragilariales
+                1101
+                
+                  family
+                  Fragilariaceae
+                  7149
+                  
+                    genus
+                    Asterionella
+                    3192674
+                    
+                      species
+                      Asterionella formosa
+                      3192686
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Ochrophyta
+            98
+            
+              class
+              Bacillariophyceae
+              7947184
+              
+                order
+                Naviculales
+                7763029
+                
+                  family
+                  Naviculaceae
+                  8250979
+                  
+                    genus
+                    Navicula
+                    9446457
+                    
+                      species
+                      Navicula cryptocephala
+                      5269014
+                    
+                  
+                
+              
+            
+          
+        
+        
+          kingdom
+          Chromista
+          4
+          
+            phylum
+            Myzozoa
+            8770992
+            
+              class
+              Dinophyceae
+              9049014
+              
+                order
+                Peridiniales
+                8907302
+                
+                  family
+                  Kryptoperidiniaceae
+                  10390825
+                  
+                    genus
+                    Durinskia
+                    8230341
+                  
+                
+              
+            
+          
+        
+        
+          Miscellaneous
+        
+        
+          Schroederia judayi
+          
+        
+        
+          Plagioselmis minuta
+          
+        
+      
+    
+    
+      Maintenance will occur as-needed by data creator or contacts.
+      asNeeded
+    
+    
+      Hilary Dugan
+      University of Wisconsin Madison
+      Assistant Professor
+      			480 North Park Street
+			Madison, WI 53706  
+      hdugan@wisc.edu
+      0000-0003-4674-1149
+    
+    
+      Ellen Socha
+      University of Wisconsin Madison
+      Graduate Student
+      elliesocha@gmail.com
+      0000-0003-3396-7587
+    
+    Environmental Data Initiativeinfo@edirepository.orghttps://edirepository.org0330j0z60Environmental Data Initiative
+      
+        Phytoplankton samples were obtained from the epilimnion and hypolimnion by
+          slowly lowering weighted Tygon tubing through the water column to a depth of 7 m, such
+          that the tubing was filled with a representative water column sample. Based on the inner
+          diameter of the tubing, 205 mL of water was pumped from the tubing for the epilimnion
+          sample. Next, 267 mL of water was pumped from the tubing for the hypolimnion sample. Each
+          sample was collected into a 250 mL amber bottle that contained 2 mL of Lugol’s solution.
+          Phytoplankton samples were pooled by sampling date and sent to Phycotech Inc. (St. Joseph
+          MI, USA) for phytoplankton identification, and concentration and biovolume
+          quantification.
+      
+    
+    
+      South Sparkling Bog Snow Removal Experiment: Phytoplankton
+      
+        Ellen Socha
+        University of Wisconsin Madison
+        Graduate Student
+        elliesocha@gmail.com
+        0000-0003-3396-7587
+        Graduate student researcher
+      
+      
+        National Science Foundation
+        DEB 1856224
+        DEB 1856224
+      
+    
+    
+      SSB_phytoplankton
+      This dataset represents phytoplankton community samples (pooled epilimnion and hypolimnion samples representative of 7 m water column) both under-ice and during some shoulder-season (open water) dates. Data include taxonomic identification and quantifications.
+      
+        SSB_phytoplankton.csv
+        31149
+        84a5d007119c71f8d479509680144ad9
+        
+          
+            1
+            \r\n
+            column
+            
+              ,
+              "
+            
+          
+        
+        
+          
+            https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/418/1/ca13f1e6a710af364d11d02466f70189
+          
+        
+      
+      
+        
+          lakeid
+          lakeid
+          Lake Name: SSB (South Sparkling Bog)
+          string
+          
+            
+              
+                
+                  
+                    SSB
+                    South Sparkling Bog
+                  
+                
+              
+            
+          
+        
+        
+          year4
+          year4
+          Sample year
+          dateTime
+          
+            
+              YYYY
+              
+            
+          
+        
+        
+          sampledate
+          sampledate
+          Sample date
+          dateTime
+          
+            
+              YYYY-MM-DD
+              
+            
+          
+        
+        
+          depth_range
+          depth_range
+          Depth range
+          string
+          
+            
+              
+                
+                  
+                    0m
+                    Pooled epilimnion and hypolimnion sample
+                  
+                
+              
+            
+          
+        
+        
+          division
+          division
+          Phytoplankton taxonomic division
+          string
+          
+            
+              
+                
+                  
+                    Bacillariophyta
+                    Bacillariophyta
+                  
+                  
+                    Chlorophyta
+                    Chlorophyta
+                  
+                  
+                    Chrysophyta
+                    Chrysophyta
+                  
+                  
+                    Cryptophyta
+                    Cryptophyta
+                  
+                  
+                    Cyanophyta
+                    Cyanophyta
+                  
+                  
+                    Euglenophyta
+                    Euglenophyta
+                  
+                  
+                    Haptophyta
+                    Haptophyta
+                  
+                  
+                    Miscellaneous
+                    Miscellaneous
+                  
+                  
+                    Pyrrhophyta
+                    Pyrrhophyta
+                  
+                
+              
+            
+          
+        
+        
+          taxa_name
+          taxa_name
+          Phytoplankton taxonomic name: lowest taxonomic classification identified
+          string
+          
+            
+              
+                
+                  Phytoplankton taxonomic name: lowest taxonomic classification identified
+                
+              
+            
+          
+        
+        
+          gald
+          gald
+          GLAD
+          float
+          
+            
+              
+                micrometer
+              
+              
+                real
+              
+            
+          
+        
+        
+          relative_total_biovolume
+          relative_total_biovolume
+          Relative total biovolume 
+          float
+          
+            
+              
+                percent
+              
+              
+                real
+              
+            
+          
+        
+        
+          genus
+          genus
+          Phytoplankton genus classification (when possible)
+          string
+          
+            
+              
+                
+                  Phytoplankton genus classification (when possible)
+                
+              
+            
+          
+          
+            NA
+            Identification to genus level was not possible
+          
+        
+        
+          cells_per_nu
+          cells_per_nu
+          Cells per natural unit
+          float
+          
+            
+              
+                cells / natural unit
+              
+              
+                real
+              
+            
+          
+        
+        
+          nu_per_ml
+          nu_per_ml
+          Natural units per milliliter
+          float
+          
+            
+              
+                Natural units per milliliter
+              
+              
+                real
+              
+            
+          
+        
+        
+          cells_per_ml
+          cells_per_ml
+          Cells per milliliter
+          float
+          
+            
+              
+                cells per milliliter
+              
+              
+                real
+              
+            
+          
+        
+        
+          biovolume_conc
+          biovolume_conc
+          Biovolume concentration
+          float
+          
+            
+              
+                cubic micrometers per milliliter
+              
+              
+                real
+              
+            
+          
+        
+        
+          biomass_conc
+          biomass_conc
+          Biomass concentration
+          float
+          
+            
+              
+                milligramPerLiter
+              
+              
+                real
+              
+            
+          
+        
+        
+          taxa_id
+          taxa_id
+          Taxa identification number
+          float
+          
+            
+              
+                Taxa identification number
+              
+              
+                integer
+              
+            
+          
+        
+      
+      no
+      243
+    
+  
+  
+    
+      
+        
+          
+        
+        
+          
+        
+        
+          
+        
+        
+          
+        
+        
+          
+        
+      
+    
+  
+  
+    
+      
+    
+  

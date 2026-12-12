@@ -1,0 +1,439 @@
+{
+ "samples": 504,
+ "individuals_estimated": 478020,
+ "individuals_identified": 124289,
+ "names": 375,
+ "genera": 211,
+ "families": 82,
+ "samples_by_lab": {
+  "EcoAnalysts": 240,
+  "GEI": 24,
+  "Rhithron": 240
+ },
+ "share_by_level": {
+  "coarser": 0.196,
+  "family, subfamily or tribe": 0.13,
+  "genus or finer": 0.675
+ },
+ "turnover_jaccard": {
+  "as published (species-level names)": {
+   "within_lab": 0.51,
+   "across_switch": 0.589,
+   "n_within": 96,
+   "n_across": 12,
+   "p": 0.0001
+  },
+  "genus": {
+   "within_lab": 0.453,
+   "across_switch": 0.457,
+   "n_within": 96,
+   "n_across": 12,
+   "p": 0.5575
+  },
+  "family": {
+   "within_lab": 0.489,
+   "across_switch": 0.455,
+   "n_within": 96,
+   "n_across": 12,
+   "p": 0.4253
+  },
+  "harmonized table": {
+   "within_lab": 0.47,
+   "across_switch": 0.482,
+   "n_within": 96,
+   "n_across": 12,
+   "p": 0.3789
+  }
+ },
+ "ostracod_share_of_samples": {
+  "EcoAnalysts": 0.046,
+  "GEI": 0.0,
+  "Rhithron": 0.7
+ },
+ "dna": {
+  "family": {
+   "microscope": 11.267,
+   "dna": 11.633,
+   "both": 5.767,
+   "microscope_taxa_found_by_dna": 0.527,
+   "dna_taxa_seen_by_microscope": 0.506,
+   "individuals_in_taxa_found_by_dna": 0.91,
+   "by_year": {
+    "2018": 0.55,
+    "2019": 0.54,
+    "2020": 0.58,
+    "2021": 0.41,
+    "2022": 0.56
+   }
+  },
+  "genus": {
+   "microscope": 26.7,
+   "dna": 18.133,
+   "both": 9.6,
+   "microscope_taxa_found_by_dna": 0.356,
+   "dna_taxa_seen_by_microscope": 0.545,
+   "individuals_in_taxa_found_by_dna": 0.522,
+   "by_year": {
+    "2018": 0.43,
+    "2019": 0.32,
+    "2020": 0.37,
+    "2021": 0.28,
+    "2022": 0.38
+   }
+  },
+  "common_under_microscope_never_by_dna": {
+   "family": [
+    "Polycentropodidae"
+   ],
+   "genus": [
+    "Parakiefferiella",
+    "Larsia",
+    "Labrundinia",
+    "Nanocladius",
+    "Endochironomus",
+    "Cladopelma",
+    "Nilothauma",
+    "Pseudochironomus",
+    "Zavreliella"
+   ]
+  }
+ },
+ "level_by_group": {
+  "Midges (Chironomidae)": {
+   "share_of_all": 0.583,
+   "coarser": 0.0,
+   "family, subfamily or tribe": 0.109,
+   "genus or finer": 0.891
+  },
+  "Nematoda": {
+   "share_of_all": 0.084,
+   "coarser": 1.0,
+   "family, subfamily or tribe": 0.0,
+   "genus or finer": 0.0
+  },
+  "Ephemeroptera": {
+   "share_of_all": 0.066,
+   "coarser": 0.229,
+   "family, subfamily or tribe": 0.042,
+   "genus or finer": 0.729
+  },
+  "Arachnida": {
+   "share_of_all": 0.056,
+   "coarser": 0.815,
+   "family, subfamily or tribe": 0.037,
+   "genus or finer": 0.148
+  },
+  "Oligochaeta": {
+   "share_of_all": 0.054,
+   "coarser": 0.0,
+   "family, subfamily or tribe": 0.162,
+   "genus or finer": 0.838
+  },
+  "Ostracoda": {
+   "share_of_all": 0.045,
+   "coarser": 1.0,
+   "family, subfamily or tribe": 0.0,
+   "genus or finer": 0.0
+  },
+  "Trichoptera": {
+   "share_of_all": 0.035,
+   "coarser": 0.009,
+   "family, subfamily or tribe": 0.312,
+   "genus or finer": 0.679
+  },
+  "Diptera": {
+   "share_of_all": 0.035,
+   "coarser": 0.001,
+   "family, subfamily or tribe": 0.621,
+   "genus or finer": 0.378
+  },
+  "Bivalvia": {
+   "share_of_all": 0.017,
+   "coarser": 0.022,
+   "family, subfamily or tribe": 0.632,
+   "genus or finer": 0.346
+  },
+  "Odonata": {
+   "share_of_all": 0.01,
+   "coarser": 0.196,
+   "family, subfamily or tribe": 0.685,
+   "genus or finer": 0.119
+  },
+  "Gastropoda": {
+   "share_of_all": 0.004,
+   "coarser": 0.024,
+   "family, subfamily or tribe": 0.418,
+   "genus or finer": 0.558
+  }
+ },
+ "composition": {
+  "CRAM": [
+   {
+    "year": 2015,
+    "samples": 16,
+    "Caddisflies": 0.0516,
+    "Mayflies": 0.0856,
+    "Midges": 0.5498,
+    "Mites": 0.0176,
+    "Other": 0.0579,
+    "Other flies": 0.1488,
+    "Roundworms": 0.0675,
+    "Segmented worms": 0.0211
+   },
+   {
+    "year": 2016,
+    "samples": 24,
+    "Caddisflies": 0.0286,
+    "Mayflies": 0.0221,
+    "Midges": 0.7016,
+    "Mites": 0.0307,
+    "Other": 0.0247,
+    "Other flies": 0.1099,
+    "Roundworms": 0.0408,
+    "Segmented worms": 0.0415
+   },
+   {
+    "year": 2017,
+    "samples": 24,
+    "Caddisflies": 0.031,
+    "Mayflies": 0.0264,
+    "Midges": 0.6484,
+    "Mites": 0.0063,
+    "Other": 0.0253,
+    "Other flies": 0.1467,
+    "Roundworms": 0.0759,
+    "Segmented worms": 0.04
+   },
+   {
+    "year": 2018,
+    "samples": 24,
+    "Caddisflies": 0.0145,
+    "Mayflies": 0.0496,
+    "Midges": 0.6074,
+    "Mites": 0.027,
+    "Other": 0.0457,
+    "Other flies": 0.0973,
+    "Roundworms": 0.1063,
+    "Segmented worms": 0.0522
+   },
+   {
+    "year": 2019,
+    "samples": 24,
+    "Caddisflies": 0.0368,
+    "Mayflies": 0.0273,
+    "Midges": 0.5264,
+    "Mites": 0.0408,
+    "Other": 0.0327,
+    "Other flies": 0.1483,
+    "Roundworms": 0.1473,
+    "Segmented worms": 0.0406
+   },
+   {
+    "year": 2020,
+    "samples": 24,
+    "Caddisflies": 0.03,
+    "Mayflies": 0.0393,
+    "Midges": 0.5235,
+    "Mites": 0.0411,
+    "Other": 0.0306,
+    "Other flies": 0.1029,
+    "Roundworms": 0.1803,
+    "Segmented worms": 0.0523
+   },
+   {
+    "year": 2021,
+    "samples": 24,
+    "Caddisflies": 0.0212,
+    "Mayflies": 0.0393,
+    "Midges": 0.597,
+    "Mites": 0.0261,
+    "Other": 0.0231,
+    "Other flies": 0.1332,
+    "Roundworms": 0.1024,
+    "Segmented worms": 0.0577
+   },
+   {
+    "year": 2022,
+    "samples": 24,
+    "Caddisflies": 0.0147,
+    "Mayflies": 0.0236,
+    "Midges": 0.516,
+    "Mites": 0.1464,
+    "Other": 0.0555,
+    "Other flies": 0.156,
+    "Roundworms": 0.051,
+    "Segmented worms": 0.0368
+   },
+   {
+    "year": 2023,
+    "samples": 24,
+    "Caddisflies": 0.0234,
+    "Mayflies": 0.0337,
+    "Midges": 0.5215,
+    "Mites": 0.1342,
+    "Other": 0.0585,
+    "Other flies": 0.1415,
+    "Roundworms": 0.047,
+    "Segmented worms": 0.0403
+   },
+   {
+    "year": 2024,
+    "samples": 24,
+    "Caddisflies": 0.0187,
+    "Mayflies": 0.03,
+    "Midges": 0.5939,
+    "Mites": 0.1271,
+    "Other": 0.0228,
+    "Other flies": 0.1239,
+    "Roundworms": 0.0379,
+    "Segmented worms": 0.0456
+   },
+   {
+    "year": 2025,
+    "samples": 24,
+    "Caddisflies": 0.0171,
+    "Mayflies": 0.0426,
+    "Midges": 0.5344,
+    "Mites": 0.121,
+    "Other": 0.0379,
+    "Other flies": 0.1372,
+    "Roundworms": 0.0369,
+    "Segmented worms": 0.073
+   },
+   {
+    "year": 2026,
+    "samples": 16,
+    "Caddisflies": 0.0153,
+    "Mayflies": 0.0442,
+    "Midges": 0.531,
+    "Mites": 0.1292,
+    "Other": 0.0508,
+    "Other flies": 0.13,
+    "Roundworms": 0.0406,
+    "Segmented worms": 0.0587
+   }
+  ],
+  "LIRO": [
+   {
+    "year": 2017,
+    "samples": 24,
+    "Caddisflies": 0.0481,
+    "Mayflies": 0.0308,
+    "Midges": 0.7143,
+    "Mites": 0.049,
+    "Other": 0.0602,
+    "Other flies": 0.0282,
+    "Roundworms": 0.0254,
+    "Segmented worms": 0.044
+   },
+   {
+    "year": 2018,
+    "samples": 24,
+    "Caddisflies": 0.0319,
+    "Mayflies": 0.0631,
+    "Midges": 0.547,
+    "Mites": 0.0378,
+    "Other": 0.048,
+    "Other flies": 0.0987,
+    "Roundworms": 0.0921,
+    "Segmented worms": 0.0814
+   },
+   {
+    "year": 2019,
+    "samples": 24,
+    "Caddisflies": 0.0212,
+    "Mayflies": 0.0666,
+    "Midges": 0.5314,
+    "Mites": 0.0248,
+    "Other": 0.0453,
+    "Other flies": 0.1236,
+    "Roundworms": 0.1144,
+    "Segmented worms": 0.0728
+   },
+   {
+    "year": 2020,
+    "samples": 24,
+    "Caddisflies": 0.019,
+    "Mayflies": 0.0437,
+    "Midges": 0.5348,
+    "Mites": 0.0176,
+    "Other": 0.0474,
+    "Other flies": 0.1038,
+    "Roundworms": 0.1632,
+    "Segmented worms": 0.0705
+   },
+   {
+    "year": 2021,
+    "samples": 24,
+    "Caddisflies": 0.0308,
+    "Mayflies": 0.0656,
+    "Midges": 0.5792,
+    "Mites": 0.0206,
+    "Other": 0.0523,
+    "Other flies": 0.0967,
+    "Roundworms": 0.1034,
+    "Segmented worms": 0.0513
+   },
+   {
+    "year": 2022,
+    "samples": 24,
+    "Caddisflies": 0.0422,
+    "Mayflies": 0.0555,
+    "Midges": 0.6102,
+    "Mites": 0.062,
+    "Other": 0.085,
+    "Other flies": 0.0723,
+    "Roundworms": 0.0245,
+    "Segmented worms": 0.0484
+   },
+   {
+    "year": 2023,
+    "samples": 24,
+    "Caddisflies": 0.046,
+    "Mayflies": 0.045,
+    "Midges": 0.6017,
+    "Mites": 0.0697,
+    "Other": 0.0986,
+    "Other flies": 0.0646,
+    "Roundworms": 0.0324,
+    "Segmented worms": 0.0421
+   },
+   {
+    "year": 2024,
+    "samples": 24,
+    "Caddisflies": 0.0486,
+    "Mayflies": 0.048,
+    "Midges": 0.6158,
+    "Mites": 0.0463,
+    "Other": 0.0616,
+    "Other flies": 0.0713,
+    "Roundworms": 0.059,
+    "Segmented worms": 0.0494
+   },
+   {
+    "year": 2025,
+    "samples": 24,
+    "Caddisflies": 0.0721,
+    "Mayflies": 0.0484,
+    "Midges": 0.6662,
+    "Mites": 0.0375,
+    "Other": 0.0444,
+    "Other flies": 0.0654,
+    "Roundworms": 0.0302,
+    "Segmented worms": 0.0358
+   },
+   {
+    "year": 2026,
+    "samples": 16,
+    "Caddisflies": 0.0211,
+    "Mayflies": 0.0145,
+    "Midges": 0.5638,
+    "Mites": 0.0208,
+    "Other": 0.0838,
+    "Other flies": 0.0869,
+    "Roundworms": 0.0753,
+    "Segmented worms": 0.1339
+   }
+  ]
+ }
+}

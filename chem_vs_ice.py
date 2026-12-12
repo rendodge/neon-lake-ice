@@ -8,6 +8,8 @@ Analytes kept (mg/L unless noted; N and P converted to µg/L):
   DOC, TOC, DIC, UV254 (absorbance units; SUVA254 = UV254 / DOC x 100, L mg-C^-1 m^-1),
   NO3+NO2-N, NH4-N, TN, TDN, TP, TDP, Ortho-P, Fe, Si.
 Derived: DIN = NO3+NO2 + NH4; TN:TP molar ratio.
+Nitrate and ammonium non-detects are kept at half the lab's detection limit (nitrate_vs_algae.nitrogen); dropping them lost the low values.
+Iron and silica are compared (question 1) in the newer lab's samples only (Illinois State, 2023 on).
 
 Questions
  1. How does under-ice (Dec-Mar) surface chemistry differ from open water (May-Oct)?
@@ -27,6 +29,8 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
+from nitrate_vs_algae import nitrogen
+
 C = os.path.join("data", "chemistry")
 KEEP = {"DOC": "DOC", "TOC": "TOC", "DIC": "DIC", "UV Absorbance (254 nm)": "UV254", "NO3+NO2 - N": "NO3",
         "NH4 - N": "NH4", "TN": "TN", "TDN": "TDN", "TP": "TP", "TDP": "TDP", "Ortho - P": "PO4", "Fe": "Fe", "Si": "Si"}
@@ -45,7 +49,12 @@ def tidy():
     E["date"] = pd.to_datetime(E["collectDate"], utc=True).dt.tz_localize(None).dt.normalize()
     E["loc"] = E["sampleID"].str.split(".").str[1]
     T = E.groupby(["siteID", "date", "loc", "var"])["value"].mean().unstack("var").reset_index()
+    for v, a in (("NO3", "NO3+NO2 - N"), ("NH4", "NH4 - N")):   # keep non-detects (half the detection limit) instead of dropping them
+        T = T.drop(columns=v).merge(nitrogen(a)[["siteID", "date", "loc", "v"]].rename(columns={"v": v}), on=["siteID", "date", "loc"], how="left")
     T["DIN"] = T.get("NO3") + T.get("NH4")
+    new = E[E["laboratoryName"].str.contains("Illinois") & (E["var"] == "Fe")][["siteID", "date", "loc"]].drop_duplicates().assign(metals_new_lab=True)
+    T = T.merge(new, on=["siteID", "date", "loc"], how="left")
+    T["metals_new_lab"] = T["metals_new_lab"].eq(True)
     T["SUVA254"] = T["UV254"] / T["DOC"] * 100
     T["TN_TP"] = (T["TN"] / 14.007) / (T["TP"] / 30.974)
     T["month"] = T["date"].dt.month
@@ -85,8 +94,9 @@ def main():
     rows = []
     for site, g in surf.groupby("siteID"):
         for v in V:
-            a = g[g["period"] == "under-ice"][v].dropna()
-            b = g[g["period"] == "open water"][v].dropna()
+            h = g[g["metals_new_lab"]] if v in ("Fe", "Si") else g   # the older lab reported many Fe and Si values at or below its detection limit
+            a = h[h["period"] == "under-ice"][v].dropna()
+            b = h[h["period"] == "open water"][v].dropna()
             if len(a) >= 5 and len(b) >= 5:
                 u = stats.mannwhitneyu(a, b)
                 rows.append({"test": "under-ice vs open water", "site": site, "var": v, "x": "period",

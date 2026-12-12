@@ -1,0 +1,5 @@
+Manifest file for knb-lter-ntl.419.1.zip created on Sat Dec 12 12:38:09 UTC 2026
+SSB_ice_snow_secchi.csv (465 bytes)
+knb-lter-ntl.419.1.xml (15913 bytes)
+knb-lter-ntl.419.1.txt (7587 bytes)
+knb-lter-ntl.419.1.report.xml (30780 bytes)

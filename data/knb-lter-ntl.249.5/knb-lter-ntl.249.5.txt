@@ -1,0 +1,415 @@
+
+  
+    
+      uid=NTL,o=EDI,dc=edirepository,dc=org
+      all
+    
+    
+      public
+      read
+    
+  
+  
+    doi:10.6073/pasta/a9a588125decfd592a180d674844a3a2Little Rock Lake Experiment at North Temperate Lakes LTER: Snow and Ice Depth 1984 - 2000
+    
+      Timothy Kratz
+      University of Wisconsin
+      			10810 County Highway N
+			Boulder Junction, WI 54512  United States
+      (715) 356-9494
+      (715) 356-6866
+      tkkratz@wisc.edu
+    
+    
+      North Temperate Lakes LTER
+      			Center for Limnology, UW Madison
+			Madison, WI 53706  United States
+      infomgr@lter.limnology.wisc.edu
+    
+    2022-12-05
+    english
+    
+      The Little Rock Acidification Experiment was a joint project involving the USEPA (Duluth
+				Lab), University of Minnesota-Twin Cities, University of Wisconsin-Superior, University of
+				Wisconsin-Madison, and the Wisconsin Department of Natural Resources. Little Rock Lake is a
+				bi-lobed lake in Vilas County, Wisconsin, USA. In 1983 the lake was divided in half by an
+				impermeable curtain and from 1984-1989 the northern basin of the lake was acidified with
+				sulfuric acid in three two-year stages. The target pHs for 1984-5, 1986-7, and 1988-9 were
+				5.7, 5.2, and 4.7, respectively. Starting in 1990 the lake was allowed to recover naturally
+				with the curtain still in place. Data were collected through 2000. The main objective was to
+				understand the population, community, and ecosystem responses to whole-lake acidification.
+				Funding for this project was provided by the USEPA and NSF. Snow and ice depth are measured
+				during the winter months on the reference and treatment basins of Little Rock Lake. Sampling
+				Frequency: varies - Number of sites: 4 
+    
+    
+      ice
+      snow depth
+      LTER Keywords
+    
+    
+      NTL LTER
+      North Temperate Lakes - LTER
+      blue ice
+      ice thickness
+      lake ice
+      white ice
+      NTL Keywords
+    
+    This information is released under the Creative Commons license - Attribution -
+    CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User"
+    herein) is required to cite it appropriately in any publication that results from its use. The
+    Data User should realize that these data may be actively used by others for ongoing research and
+    that coordination may be necessary to prevent duplicate publication. The Data User is urged to
+    contact the authors of these data if any questions about methodology or results occur. Where
+    appropriate, the Data User is encouraged to consider collaboration or co-authorship with the
+    authors. The Data User should realize that misinterpretation of data may occur if used out of
+    context of the original study. While substantial efforts are made to ensure the accuracy of data
+    and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are
+    made available "as is." The Data User should be aware, however, that data are updated
+    periodically and it is the responsibility of the Data User to check for new versions of the
+    data. The data authors and the repository where these data were obtained shall not be liable for
+    damages resulting from any use or misinterpretation of the data. Thank you.
+    
+      Creative Commons Attribution 4.0 International
+      https://spdx.org/licenses/CC-BY-4.0.html
+      CC-BY-4.0
+    
+    https://doi.org/10.6073/pasta/a9a588125decfd592a180d674844a3a2
+      
+        Little Rock Lake,Vilas County, WI, USA
+
+        
+          -89.707
+          -89.696
+          46.001
+          45.994
+        
+      
+      
+        
+          
+            1984-01-04
+          
+          
+            2000-03-02
+          
+        
+      
+    
+    
+      
+        completed 
+      
+    
+    
+      NTL LTER
+      			680 North Park Street
+			Madison, WI 53706  United States
+      ntl.infomgr@gmail.com
+      04gq8q482
+    
+    
+    Environmental Data Initiativeinfo@edirepository.orghttps://edirepository.org0330j0z60Environmental Data Initiative
+    
+      
+        
+          Snow and ice depth are measured during the winter months on the reference and
+							treatment basins of Little Rock Lake. 
+        
+      
+    
+    
+      LTREB: Ecological Recovery Following Six Years of Experimental Acidification of Little Rock Lake, Wisconsin
+      
+        Thomas Frost
+        PI
+      
+      
+        National Science Foundation LTREB 
+        9020195
+        LTREB: Ecological Recovery Following Six Years of Experimental Acidification of Little Rock Lake, Wisconsin
+      
+      
+        LTREB: Continuing Assessment of Ecological Recovery Following Experimental Acidification of Little Rock Lake, Wisconsin
+        
+          Timothy Kratz
+          PI
+        
+        
+          National Scienct Foundation LTREB 
+          9527669
+          LTREB: Continuing Assessment of Ecological Recovery Following Experimental Acidification of Little Rock Lake, Wisconsin
+        
+      
+      
+        LTREB: Continuing Assessment of Ecological Recovery Following Experimental Acidification of Little Rock Lake, Wisconsin
+        
+          Timothy Kratz
+          PI
+        
+        
+          National Science Foundation LTREB 
+          9815519
+          LTREB: Continuing Assessment of Ecological Recovery Following Experimental Acidification of Little Rock Lake, Wisconsin
+        
+      
+    
+    
+      lr_winter
+      Little Rock Lake Experiment: Snow and Ice Depth
+      
+        lrwinter.csv
+        8041
+        b46c941d0140d1437d3f4daf70270a5f
+        
+          
+            1
+            \r\n
+            column
+            
+              ,
+              "
+            
+          
+        
+        
+          
+            https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/249/5/080141dce972211b3f09e1c2bb322094
+          
+        
+      
+      
+        
+          lakeid
+          lake name abbreviation
+          lake name abbreviation
+          string
+          
+            
+              
+                
+                  
+                    LR
+                    Little Rock Lake
+                  
+                
+              
+            
+          
+        
+        
+          year4
+          year
+          year
+          float
+          
+            
+              
+                nominalYear
+              
+              1
+              
+                real
+              
+            
+          
+        
+        
+          daynum
+          day of year
+          day of year
+          float
+          
+            
+              
+                nominalDay
+              
+              1
+              
+                real
+                
+                  1
+                  366
+                
+              
+            
+          
+        
+        
+          sampledate
+          sample date
+          sample date
+          date
+          
+            
+              YYYY-MM-DD
+            
+          
+        
+        
+          sta
+          station abbreviation
+          station abbreviation
+          string
+          
+            
+              
+                
+                  
+                    1
+                    Treatment
+                  
+                  
+                    2
+                    Reference
+                  
+                  
+                    3
+                    Treatment - Littoral 
+                  
+                  
+                    4
+                    Reference - Littoral
+                  
+                
+              
+            
+          
+        
+        
+          nsnow
+          number of snow measurements
+          number of snow measurements
+          float
+          
+            
+              
+                number
+              
+              
+                real
+              
+            
+          
+        
+        
+          avsnow
+          average snow depth
+          average snow depth
+          float
+          
+            
+              
+                centimeter
+              
+              
+                real
+              
+            
+          
+        
+        
+          sdsnow
+          stdev of snow depth
+          std deviation of snow depth
+          float
+          
+            
+              
+                centimeter
+              
+              
+                real
+                
+                  0
+                  250
+                
+              
+            
+          
+        
+        
+          wlevel
+          water level below ice
+          water level, distance below ice
+          float
+          
+            
+              
+                centimeter
+              
+              
+                real
+              
+            
+          
+        
+        
+          totice
+          total ice thickness
+          total ice thickness
+          float
+          
+            
+              
+                centimeter
+              
+              
+                real
+              
+            
+          
+        
+        
+          nice
+          number of ice measurements
+          number of ice measurements
+          float
+          
+            
+              
+                number
+              
+              
+                real
+              
+            
+          
+        
+        
+          whiteice
+          white ice thickness
+          white ice thickness
+          float
+          
+            
+              
+                centimeter
+              
+              
+                real
+              
+            
+          
+        
+        
+          blueice
+          blue ice thickness
+          blue ice thickness
+          float
+          
+            
+              
+                centimeter
+              
+              
+                real
+              
+            
+          
+        
+      
+      122
+    
+  

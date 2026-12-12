@@ -1,0 +1,5 @@
+Manifest file for knb-lter-ntl.418.1.zip created on Sat Dec 12 12:35:09 UTC 2026
+SSB_phytoplankton.csv (31149 bytes)
+knb-lter-ntl.418.1.xml (94877 bytes)
+knb-lter-ntl.418.1.txt (37395 bytes)
+knb-lter-ntl.418.1.report.xml (32574 bytes)

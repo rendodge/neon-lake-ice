@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml packageId="knb-lter-ntl.419.1"
+  system="https://pasta.edirepository.org"
+  xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0"
+  xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd">
+  <access
+    authSystem="https://pasta.edirepository.org/authentication"
+    order="allowFirst" scope="document"
+      system="https://pasta.edirepository.org">
+    <allow>
+      <principal>esocha2@wisc.edu</principal>
+      <permission>all</permission>
+    </allow>
+    <allow>
+      <principal>public</principal>
+      <permission>read</permission>
+    </allow>
+  </access>
+  <dataset>
+    <alternateIdentifier
+        system="https://doi.org">doi:10.6073/pasta/962fa57959ff9828eb6f1cbda79b82c0</alternateIdentifier><title>Lake snow removal experiment snow, ice, and Secchi depth, 2019-2021 </title>
+    <creator>
+      <individualName>
+        <givenName>Ellen</givenName>
+        <surName>Socha</surName>
+      </individualName>
+      <organizationName>University of Wisconsin Madison</organizationName>
+      <positionName>Graduate Student</positionName>
+      <electronicMailAddress>elliesocha@gmail.com</electronicMailAddress>
+      <userId
+        directory="https://orcid.org">0000-0003-3396-7587</userId>
+    </creator>
+    <creator>
+      <individualName>
+        <givenName>Adrianna</givenName>
+        <surName>Gorsky</surName>
+      </individualName>
+      <organizationName>University of Wisconsin Madison</organizationName>
+      <positionName>Graduate Student</positionName>
+      <electronicMailAddress>agrosky@wisc.edu</electronicMailAddress>
+      <userId
+      directory="https://orcid.org">0000-0002-5107-8188</userId>
+    </creator>
+    <pubDate>2022-09-26</pubDate><abstract>Although it is a historically understudied season, winter is now recognized as a time of biological activity and relevant to the annual cycle of north-temperate lakes. Emerging research points to a future of reduced ice cover duration and changing snow conditions that will impact aquatic ecosystems. The aim of the study was to explore how altered snow and ice conditions, and subsequent changes to under-ice light environment, might impact ecosystem dynamics in a north, temperate bog lake in northern Wisconsin, USA. This dataset resulted from a snow removal experiment that spanned the periods of ice cover on South Sparkling Bog during the winters of 2019, 2020, and 2021. During the winters 2020 and 2021, snow was removed from the surface of South Sparkling Bog using an ARGO ATV with a snow plow attached. The 2019 season served as a reference year, and snow was not removed from the lake. This dataset represents the snow depths, black and white ice thickness, and Secchi depths during the period of ice cover each winter.</abstract>
+    <keywordSet>
+      <keyword>limnology</keyword>
+      <keyword>winter</keyword>
+      <keyword>snow</keyword>
+      <keyword>ice</keyword>
+      <keywordThesaurus>LTER Controlled Vocabulary</keywordThesaurus>
+    </keywordSet>
+    <keywordSet>
+      <keyword>black ice</keyword>
+      <keyword>Secchi depth</keyword>
+      <keyword>dystrophic lake</keyword>
+      <keyword>snow removal</keyword>
+      <keyword>dystrophic</keyword>
+      <keyword>ice thickness</keyword>
+      <keyword>white ice</keyword>
+    </keywordSet>
+    <intellectualRights>This data package is released to the "public domain" under Creative Commons CC0 1.0 "No Rights Reserved" (see: https://creativecommons.org/publicdomain/zero/1.0/). It is considered professional etiquette to provide attribution of the original work if this data package is shared in whole or by individual components. A generic citation is provided for this data package on the website https://portal.edirepository.org (herein "website") in the summary metadata page. Communication (and collaboration) with the creators of this data package is recommended to prevent duplicate research or publication. This data package (and its components) is made available "as is" and with no warranty of accuracy or fitness for use. The creators of this data package and the website shall not be liable for any damages resulting from misinterpretation or misuse of the data package or its components. Periodic updates of this data package may be available from the website. Thank you.</intellectualRights>
+    <distribution
+      id="10.6073/pasta/962fa57959ff9828eb6f1cbda79b82c0" scope="system"
+          system="https://pasta.edirepository.org"><online><url
+        function="information">https://doi.org/10.6073/pasta/962fa57959ff9828eb6f1cbda79b82c0</url></online></distribution><coverage>
+      <geographicCoverage>
+        <geographicDescription>South Sparkling Bog is located in the Northern Highlands Lakes district in Vilas County in northern Wisconsin, USA.</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-89.706015</westBoundingCoordinate>
+          <eastBoundingCoordinate>-89.70492</eastBoundingCoordinate>
+          <northBoundingCoordinate>46.003821</northBoundingCoordinate>
+          <southBoundingCoordinate>46.002891</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>2019-01-08</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2021-03-15</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+    </coverage>
+    <maintenance>
+      <description>Maintenance will occur as-needed by data creators and contacts.</description>
+      <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+    </maintenance>
+    <contact>
+      <individualName>
+        <givenName>Ellen</givenName>
+        <surName>Socha</surName>
+      </individualName>
+      <organizationName>University of Wisconsin Madison</organizationName>
+      <positionName>Graduate Student</positionName>
+      <electronicMailAddress>elliesocha@gmail.com</electronicMailAddress>
+      <userId
+        directory="https://orcid.org">0000-0003-3396-7587</userId>
+    </contact>
+    <contact>
+      <individualName>
+        <givenName>Hilary</givenName>
+        <surName>Dugan</surName>
+      </individualName>
+      <organizationName>University of Wisconsin Madison</organizationName>
+      <positionName>Assistant Professor</positionName>
+      <electronicMailAddress>hdugan@wisc.edu</electronicMailAddress>
+      <userId
+        directory="https://orcid.org">0000-0003-4674-1149</userId>
+    </contact>
+    <contact>
+      <individualName>
+        <givenName>Adrianna</givenName>
+        <surName>Gorsky</surName>
+      </individualName>
+      <organizationName>University of Wisconsin Madison</organizationName>
+      <positionName>Graduate Student</positionName>
+      <electronicMailAddress>agrosky@wisc.edu</electronicMailAddress>
+      <userId
+        directory="https://orcid.org">0000-0002-5107-8188</userId>
+    </contact>
+    <publisher><organizationName>Environmental Data Initiative</organizationName><electronicMailAddress>info@edirepository.org</electronicMailAddress><onlineUrl>https://edirepository.org</onlineUrl><userId
+          directory="https://ror.org">0330j0z60</userId></publisher><pubPlace>Environmental Data Initiative</pubPlace><methods>
+      <methodStep>
+        <description>Snow depth was determined by averaging ten random samples taken with a meter stick.</description>
+      </methodStep>
+      <methodStep>
+        <description>Total ice thickness was determined with a meter stick and an eight-inch diameter ice auger hole; black and white ice were measured from total ice thickness (cm).</description>
+      </methodStep>
+      <methodStep>
+        <description>Secchi depth measurements were taken through by lowering the Secchi dick through an eight-inch diameter ice auger hole.</description>
+      </methodStep>
+    </methods>
+    <project>
+      <title>South Sparkling Bog Snow Removal Experiment: snow, ice, and Secchi data</title>
+      <personnel>
+        <individualName>
+          <givenName>Ellen</givenName>
+          <surName>Socha</surName>
+        </individualName>
+        <organizationName>University of Wisconsin Madison</organizationName>
+        <positionName>Graduate Student</positionName>
+        <electronicMailAddress>elliesocha@gmail.com</electronicMailAddress>
+        <userId
+          directory="https://orcid.org">0000-0003-3396-7587</userId>
+        <role>Graduate student researcher</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Adrianna</givenName>
+          <surName>Gorsky</surName>
+        </individualName>
+        <organizationName>University of Wisconsin Madison</organizationName>
+        <positionName>Graduate Student</positionName>
+        <electronicMailAddress>agrosky@wisc.edu</electronicMailAddress>
+        <userId
+          directory="https://orcid.org">0000-0002-5107-8188</userId>
+        <role>Graduate student researcher</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Hilary</givenName>
+          <surName>Dugan</surName>
+        </individualName>
+        <organizationName>University of Wisconsin Madison</organizationName>
+        <positionName>Assistant Professor</positionName>
+        <electronicMailAddress>hdugan@wisc.edu</electronicMailAddress>
+        <userId
+      directory="https://orcid.org">0000-0003-4674-1149</userId>
+        <role>Principal Investigator</role>
+      </personnel>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <awardNumber>1856224</awardNumber>
+        <title>The ecosystem ecology of lake ice loss in north-temperate lakes</title>
+        <awardUrl>https://nsf.gov/awardsearch/showAward?AWD_ID=1856224&amp;HistoricalAwards=false</awardUrl>
+      </award>
+    </project>
+    <dataTable
+      id="ccfb6a92c788f2069d093f085ea56c1e" scope="document"
+          system="https://pasta.edirepository.org">
+      <entityName>SSB_ice_snow_secchi</entityName>
+      <entityDescription>CSV file including measurements for average snow depth, ice thickness, and Secchi depth for the South Sparkling Bog snow manipulation experiment.</entityDescription>
+      <physical>
+        <objectName>SSB_ice_snow_secchi.csv</objectName>
+        <size
+          unit="byte">465</size>
+        <authentication
+              method="MD5">20367957997141e331137689df8d428a</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>\r\n</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+              <quoteCharacter>"</quoteCharacter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url
+            function="download">https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/419/1/ccfb6a92c788f2069d093f085ea56c1e</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>Lake</attributeName>
+          <attributeLabel>Lake</attributeLabel>
+          <attributeDefinition>Lake name</attributeDefinition>
+          <storageType
+                  typeSystem="XML Schema Datatypes">string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain
+            enforced="yes">
+                  <codeDefinition>
+                    <code>SSB</code>
+                    <definition>South Sparkling Bog</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>sample_date</attributeName>
+          <attributeLabel>sample_date</attributeLabel>
+          <attributeDefinition>Sample date</attributeDefinition>
+          <storageType
+            typeSystem="XML Schema Datatypes">dateTime</storageType>
+          <measurementScale>
+            <dateTime>
+              <formatString>YYYY-MM-DD</formatString>
+              <dateTimeDomain/>
+            </dateTime>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>avsnow</attributeName>
+          <attributeLabel>avsnow</attributeLabel>
+          <attributeDefinition>Average snow depth (cm)</attributeDefinition>
+          <storageType
+            typeSystem="XML Schema Datatypes">float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>totice</attributeName>
+          <attributeLabel>totice</attributeLabel>
+          <attributeDefinition>Total ice thickness (black and white ice) (cm)</attributeDefinition>
+          <storageType
+            typeSystem="XML Schema Datatypes">float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>whiteice</attributeName>
+          <attributeLabel>whiteice</attributeLabel>
+          <attributeDefinition>White ice thickness (cm)</attributeDefinition>
+          <storageType
+            typeSystem="XML Schema Datatypes">float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>blackice</attributeName>
+          <attributeLabel>blackice</attributeLabel>
+          <attributeDefinition>Black ice thickness (cm)</attributeDefinition>
+          <storageType
+            typeSystem="XML Schema Datatypes">float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>secchi</attributeName>
+          <attributeLabel>secchi</attributeLabel>
+          <attributeDefinition>Secchi depth (cm)</attributeDefinition>
+          <storageType
+        typeSystem="XML Schema Datatypes">float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>integer</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+      <caseSensitive>no</caseSensitive>
+      <numberOfRecords>13</numberOfRecords>
+    </dataTable>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <emlEditor
+        app="ezEML" release="2022.09.20"/>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>

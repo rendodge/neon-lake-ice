@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Under-ice conditions: Crampton & Little Rock Lakes (NEON)</title>
+<title>Lake ice in a warming Northwoods: Crampton &amp; Little Rock lakes</title>
 <style>
 .viz-root{
   color-scheme:light;
@@ -25,87 +25,263 @@
 }
 *{box-sizing:border-box}
 body{margin:0}
-.viz-root{background:var(--page);color:var(--text-primary);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;padding:24px 16px 48px}
+.viz-root{font-size:18px;background:var(--page);color:var(--text-primary);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;padding:24px 16px 48px}
 .wrap{max-width:1120px;margin:0 auto}
-h1{font-size:22px;font-weight:600;margin:0 0 4px}
-.sub{color:var(--text-secondary);font-size:13px;margin:0 0 16px;line-height:1.45}
+h1{font-size:24px;font-weight:600;margin:0 0 4px}
+.sub{color:var(--text-secondary);font-size:15px;margin:0 0 16px;line-height:1.45}
 .filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 16px;position:sticky;top:0;background:var(--page);padding:8px 0;z-index:5}
-.filters span{font-size:13px;color:var(--text-secondary);margin-right:4px}
-.filters button{font:inherit;font-size:13px;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);border-radius:6px;padding:4px 10px;cursor:pointer;font-variant-numeric:tabular-nums}
+.filters span{font-size:15px;color:var(--text-secondary);margin-right:4px}
+.filters button{font:inherit;font-size:15px;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);border-radius:6px;padding:4px 10px;cursor:pointer;font-variant-numeric:tabular-nums}
 .filters button[aria-pressed="true"]{border-color:var(--text-primary);font-weight:600}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:16px;margin-bottom:16px}
 .card{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:16px}
-.card h2{font-size:15px;font-weight:600;margin:0 0 2px}
-.card .note{font-size:12px;color:var(--text-secondary);margin:0 0 10px;line-height:1.4}
-.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--text-secondary);margin:0 0 6px}
+.card h2{font-size:17px;font-weight:600;margin:0 0 2px}
+.card .orig{font-size:14px;color:var(--text-secondary);margin:0 0 6px;line-height:1.4}
+.card .note{font-size:14px;color:var(--text-secondary);margin:0 0 10px;line-height:1.4}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--text-secondary);margin:0 0 6px}
 .legend i{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
 .legend i.dot{width:9px;height:9px;border-radius:50%}
 .legend i.ramp{width:120px;height:9px;border-radius:2px}
 svg{display:block;width:100%;height:auto;overflow:visible}
-svg text{font-family:inherit;font-size:11px;fill:var(--text-secondary);font-variant-numeric:tabular-nums}
-svg .title{fill:var(--text-primary);font-size:12px;font-weight:600}
-.empty{fill:var(--text-secondary);font-size:12px}
-#tip{position:fixed;pointer-events:none;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.45;box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;z-index:20;max-width:260px}
+svg text{font-family:inherit;font-size:13px;fill:var(--text-secondary);font-variant-numeric:tabular-nums}
+svg .title{fill:var(--text-primary);font-size:14px;font-weight:600}
+.empty{fill:var(--text-secondary);font-size:14px}
+#tip{position:fixed;pointer-events:none;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.45;box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;z-index:20;max-width:260px}
 #tip b{font-weight:600}
-details{margin-top:8px;font-size:12px}
+details{margin-top:8px;font-size:14px}
 details summary{cursor:pointer;color:var(--text-secondary)}
 table{border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
 td,th{padding:3px 10px;border-bottom:1px solid var(--grid);text-align:right}
 th{color:var(--text-secondary);font-weight:500}
 td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
 .steps{display:flex;gap:8px;align-items:stretch;margin:4px 0 12px;flex-wrap:wrap}
-.step{flex:1 1 200px;border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.4;color:var(--text-secondary)}
+.step{flex:1 1 200px;border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.4;color:var(--text-secondary)}
 .step b{display:block;color:var(--text-primary);font-weight:600;margin-bottom:2px}
-.arrow{align-self:center;color:var(--text-secondary);font-size:18px}
+.arrow{align-self:center;color:var(--text-secondary);font-size:20px}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media (max-width:760px){.trio{grid-template-columns:1fr}}
 .vid{margin:0}
 .vid video{display:block;width:100%;max-width:480px;margin:0 auto;border-radius:8px;background:#191919}
-.vid figcaption{text-align:center;font-size:12px;color:var(--text-secondary);margin-top:4px}
+.vid figcaption{text-align:center;font-size:14px;color:var(--text-secondary);margin-top:4px}
 .model-grid{display:grid;grid-template-columns:minmax(280px,460px) 1fr;gap:20px;align-items:start}
 @media (max-width:900px){.model-grid{grid-template-columns:1fr}}
-.model-svg text{font-size:11px;fill:var(--text-secondary)}
-.model-svg text.title{font-size:12px;font-weight:600;fill:var(--text-primary)}
+.model-svg text{font-size:13px;fill:var(--text-secondary)}
+.model-svg text.title{font-size:14px;font-weight:600;fill:var(--text-primary)}
 .model-svg text.dk{fill:#191919}
 .model-svg text.lt{fill:#ffffff}
 .model-svg text.bl{fill:#1b64be}
 :root[data-theme="dark"] .model-svg text.bl{fill:#6aabf1}
-.eqs{font-size:13px;line-height:1.5;color:var(--text-primary)}
+.eqs{font-size:15px;line-height:1.5;color:var(--text-primary)}
 .eqs ol{margin:0;padding-left:20px}
 .eqs li{margin-bottom:10px}
-.eqs math{font-size:15px;margin:6px 0}
-.eqnote{display:block;font-size:12px;color:var(--text-secondary)}
-.params{font-size:12px;margin-top:6px}
+.eqs math{font-size:17px;margin:6px 0}
+.eqnote{display:block;font-size:14px;color:var(--text-secondary)}
+.params{font-size:14px;margin-top:6px}
 .params td,.params th{padding:2px 8px;text-align:left;border-bottom:1px solid var(--grid)}
 .params td:last-child{color:var(--text-secondary)}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media (max-width:560px){.pair{grid-template-columns:1fr}}
-footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px}
+footer{font-size:14px;color:var(--text-secondary);line-height:1.5;margin-top:8px}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h1{font-size:30px;line-height:1.2;margin:8px 0 8px;text-wrap:balance}
+.sub{font-size:16px;max-width:75ch}
+.sec{margin:56px 0 0;scroll-margin-top:12px}
+.sec.first{margin-top:16px}
+.sechead{margin:0 0 16px;max-width:80ch}
+.sechead h2{font-size:24px;line-height:1.25;font-weight:650;margin:0 0 8px;text-wrap:balance}
+.sechead .why{font-size:17px;line-height:1.55;margin:0;color:var(--text-primary)}
+.scale{font-size:15px;color:var(--text-secondary);margin:0 0 6px;display:flex;align-items:center;gap:8px}
+.scale b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--text-primary);color:var(--page);font-size:15px}
+.panel{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:20px}
+.panel h3{font-size:17px;font-weight:600;margin:0 0 8px}
+.panel ul{margin:0;padding-left:18px;font-size:16px;line-height:1.5}
+.panel li{margin:0 0 8px}
+.panel.text p{font-size:17px;line-height:1.6;margin:0 0 12px;max-width:80ch}
+.panel.text p:last-child{margin:0}
+.panel .note{font-size:14px;color:var(--text-secondary);line-height:1.45}
+.lead{font-size:18px;line-height:1.55;margin:0 0 18px;max-width:80ch}
+.three{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:24px}
+.panel.two{display:grid;grid-template-columns:1fr 1.2fr;gap:24px}
+@media (max-width:860px){.three,.panel.two{grid-template-columns:1fr}}
+.ev{display:inline-block;font-size:13px;font-weight:600;line-height:1;padding:3px 6px;border-radius:4px;margin-right:6px;border:1px solid var(--text-secondary);color:var(--text-secondary)}
+.ev.e3{background:var(--text-primary);color:var(--page);border-color:var(--text-primary)}
+.ev.e2{color:var(--text-primary);border-color:var(--text-primary)}
+.ev.e1{border-style:dashed}
+.ladder{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:16px 0 0}
+.ladder a{display:block;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:var(--surface-1);color:var(--text-primary);text-decoration:none;font-size:15px;font-weight:600;line-height:1.35}
+.ladder a:hover,.ladder a:focus-visible{border-color:var(--text-primary)}
+.ladder i{display:block;font-style:normal;font-weight:400;font-size:14px;color:var(--text-secondary)}
+@media (max-width:860px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.more{font-size:15px;color:var(--text-secondary);margin:10px 0 0;line-height:1.9}
+.more a,.panel a,footer a{color:inherit;text-underline-offset:2px}
+.maprow{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(0,1fr);gap:20px;align-items:start}
+.insets{display:grid;gap:14px}
+.insets video{border:3px solid var(--s1)}
+.insets .in2 video{border-color:var(--s2)}
+@media (max-width:760px){.maprow{grid-template-columns:1fr}.insets{grid-template-columns:1fr 1fr}}
+#studyMap text.mk{font-size:14px;fill:#191919;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+#studyMap text.big{font-size:17px;font-weight:700}
+.filters.big{padding:12px 0;gap:10px;border-bottom:1px solid var(--border)}
+.filters.big span{font-size:18px;font-weight:600;color:var(--text-primary);margin-right:6px}
+.filters.big button{font-size:19px;min-width:72px;min-height:46px;padding:8px 16px;border-radius:8px}
+.filters.big button:hover{border-color:var(--text-primary)}
+.filters.big button[aria-pressed="true"]{background:var(--text-primary);color:var(--page)}
+.filters.big button:focus-visible,.ladder a:focus-visible{outline:3px solid var(--s1);outline-offset:2px}
+@media (max-width:600px){.filters.big{gap:6px}.filters.big button{font-size:17px;min-width:58px;min-height:44px;padding:6px 8px}.filters.big span{flex-basis:100%}}
+.rest[hidden]{display:none}
+.morebtn{font:inherit;font-size:15px;font-weight:600;color:var(--text-primary);background:none;border:0;padding:4px 2px;margin-left:4px;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.morebtn:focus-visible{outline:3px solid var(--s1);outline-offset:2px;border-radius:3px}
+#openAll{font:inherit;font-size:15px;color:var(--text-primary);background:var(--surface-1);border:1px solid var(--border);border-radius:6px;padding:6px 12px;cursor:pointer;margin-top:10px}
+#openAll:hover{border-color:var(--text-primary)}
+@media (max-width:640px){
+  .card div:has(> svg[viewBox^="0 0 1040"]){overflow-x:auto}
+  svg[viewBox^="0 0 1040"]{width:820px;max-width:none}
+  #modelParams,.eqs math[display="block"],#iceTable{display:block;max-width:100%;overflow-x:auto}
+  .card,.panel{padding:14px;min-width:0}
+  .grid2{grid-template-columns:minmax(0,1fr)}
+  .model-grid,.three,.panel.two,.trio{grid-template-columns:minmax(0,1fr)}
+  .eqs{min-width:0;overflow-wrap:anywhere}
+}
+@media print{.rest[hidden]{display:inline}.morebtn,#openAll{display:none}}
+.refs ul{list-style:none;padding:0}
+.refs li{padding-left:18px;text-indent:-18px}
 </style>
 </head>
 <body>
 <div class="viz-root"><div class="wrap">
-  <h1>Under-ice conditions at Crampton Lake (CRAM) and Little Rock Lake (LIRO)</h1>
-  <p class="sub">NEON winter data (Dec–Mar), Vilas County, WI. A winter is labelled by its January year (Dec 2023 – Mar 2024 = winter 2024). Only sensor values that passed NEON's final quality flag are shown.</p>
+  <h1>Lake ice in a warming Northwoods: from regional climate to microbes</h1>
+  <p class="sub">Crampton Lake (CRAM) and Little Rock Lake (LIRO), northern Wisconsin. A winter is labelled by its January year (Dec 2023 – Mar 2024 = winter 2024). Only sensor values that passed NEON's final quality flag are shown.</p>
 
-  <div class="card" style="margin-bottom:16px">
-    <h2>Sentinel-2 time-lapse: every clear October–May image, 2017–2026</h2>
-    <p class="note">True-colour Sentinel-2 images (10 m, 1.8 × 1.8 km around each lake), one frame per date when at least 90% of the lake was cloud-free (6 frames per second). The yellow line is the lake outline used for ice detection. The tag shows the <code>s2_ice.py</code> classification (ice or open water) and the lake's green reflectance. The log stretch keeps both dark water and bright snow visible. Use the controls to pause or scrub; made with <code>make_timelapse.py</code>.</p>
-    <div class="pair">
-      <figure class="vid"><video src="assets/timelapse_CRAM.mp4" poster="assets/timelapse_CRAM_poster.jpg" controls muted loop playsinline autoplay preload="metadata" aria-label="Sentinel-2 time-lapse of Crampton Lake, 2017 to 2026"></video><figcaption>Crampton Lake (CRAM)</figcaption></figure>
-      <figure class="vid"><video src="assets/timelapse_LIRO.mp4" poster="assets/timelapse_LIRO_poster.jpg" controls muted loop playsinline autoplay preload="metadata" aria-label="Sentinel-2 time-lapse of Little Rock Lake, 2017 to 2026"></video><figcaption>Little Rock Lake (LIRO)</figcaption></figure>
+  <section id="summary" class="sec first">
+  <div class="panel">
+    <p class="lead">Winters here are getting warmer. This page follows what that could mean for two small lakes, one step down in scale at a time: from regional climate, to the ice, to the water, to the life below. <b>The evidence is strongest at the top and thins out on the way down.</b></p>
+    <div class="three">
+      <div><h3>Hypotheses</h3><ul>
+        <li>Warmer winters shorten the ice season. Snow and thaws turn more of the ice from clear to cloudy.</li>
+        <li>Cloudy ice and snow limit the light that reaches the water.</li>
+        <li>Less light changes what grows under the ice, and the effect lasts into spring.</li>
+        <li>Each lake's surroundings change how it responds.</li></ul></div>
+      <div><h3>Conclusions so far</h3><ul>
+        <li><span class="ev e3">Strong</span>Winters have warmed about 2.4 °C since 1951, and freeze–thaw days have risen from about 29 to 43 a winter.</li>
+        <li><span class="ev e3">Strong</span>Nitrogen builds up under the ice at both lakes.</li>
+        <li><span class="ev e2">Moderate</span>Ice dates follow temperature, over only 9–10 winters. The trend toward shorter ice seasons since 1982 is not yet statistically clear.</li>
+        <li><span class="ev e2">Moderate</span>For the same amount of cold, snowier periods had thicker ice, probably because of added white ice.</li>
+        <li><span class="ev e1">Exploratory</span>Spring algae held less carbon per unit of nitrogen after snowier winters.</li>
+        <li><span class="ev e1">Exploratory</span>A nitrogen-cycling bacterium peaks under the ice, mostly in one lake.</li></ul></div>
+      <div><h3>Guiding questions</h3><ul>
+        <li>How is winter warming changing when ice forms, when it leaves and what it is made of?</li>
+        <li>What does a change in ice do to light, chemistry and life in the water below?</li>
+        <li>Would two lakes under the same sky respond the same way?</li></ul></div>
     </div>
   </div>
 
+  <nav class="ladder" aria-label="Sections"><a href="#s1"><i>Region</i>1. Climate and ice timing</a><a href="#s2"><i>Lake surface</i>2. Ice quality</a><a href="#s3"><i>Landscape</i>3. Lake settings</a><a href="#s4"><i>Under the ice</i>4. Light and chemistry</a><a href="#s5"><i>Food web</i>5. Algae and invertebrates</a><a href="#s6"><i>Microbes</i>6. Nitrogen cyclers</a></nav>
+  <p class="more">Also: <a href="#background">background</a> · <a href="#area">study area</a> · <a href="#explore">explore one winter</a> · <a href="#next">questions and next steps</a> · <a href="#appendix">appendix</a> · <a href="#references">references</a></p>
+  <button id="openAll" type="button" aria-pressed="false" hidden>Open all explanations</button>
+  </section>
+
+  <section id="background" class="sec">
+  <header class="sechead"><h2>Background</h2></header>
+  <div class="panel text">
+    <p><b>Lake ice is being lost across the Northern Hemisphere</b> as winters warm (<a class="cite" href="#r-sharma">Sharma et al. 2019</a>). Its quality matters too. <b>Black ice</b> is clear and grows downward from the water. <b>White ice</b> is cloudy and forms on top when snow gets wet and refreezes, so it lets less light through. Winters that swing around 0 °C favour it (<a class="cite" href="#r-wey">Weyhenmeyer et al. 2022</a>; <a class="cite" href="#r-culp">Culpepper et al. 2024</a>). Life goes on below: winter algae average about 43% of summer levels (<a class="cite" href="#r-hampton">Hampton et al. 2017</a>).</p>
+    <p><b>Why landscape ecology?</b> It asks how spatial pattern shapes ecological process (<a class="cite" href="#r-turner">Turner 1989</a>). Neighbouring lakes share a climate but not their surroundings: shoreline shelter, water colour, and how much water arrives as groundwater or as rain. In this lake district, a lake's position in the landscape is known to shape its chemistry and its response to drought (<a class="cite" href="#r-webster">Webster et al. 1996</a>; <a class="cite" href="#r-kratz">Kratz et al. 1997</a>).</p>
+    <p><b>Sources:</b> field and sensor data from the National Ecological Observatory Network (NEON); ice records from North Temperate Lakes Long-Term Ecological Research (NTL-LTER); NOAA weather records; Sentinel-2 satellite images; and lakeshore cameras (PhenoCam). White ice, black ice and light are <b>modelled</b> unless a card says measured.</p>
+  </div>
+  </section>
+
+  <section id="area" class="sec">
+  <header class="sechead"><h2>Study area: two lakes, one climate, different surroundings</h2><p class="why" id="areaNote"></p></header>
+  <div class="panel">
+    <div class="maprow">
+      <div><div id="studyMap"></div><div class="legend" style="margin-top:8px"><span><i style="background:#7ea678;height:9px"></i>Forest</span><span><i style="background:#baa47a;height:9px"></i>Wetland</span><span><i style="background:#78aad6;height:9px"></i>Open water</span><span><i style="background:#b06e68;height:9px"></i>Developed</span><span><i style="background:#d6d6ba;height:9px"></i>Open land</span></div></div>
+      <div class="insets">
+        <figure class="vid in1"><video src="assets/timelapse_CRAM.mp4" poster="assets/timelapse_CRAM_poster.jpg" controls muted playsinline preload="none" aria-label="Sentinel-2 time-lapse of Crampton Lake, 2017 to 2026"></video><figcaption><b>Crampton Lake (CRAM)</b> from space, 2017–2026</figcaption></figure>
+        <figure class="vid in2"><video src="assets/timelapse_LIRO.mp4" poster="assets/timelapse_LIRO_poster.jpg" controls muted playsinline preload="none" aria-label="Sentinel-2 time-lapse of Little Rock Lake, 2017 to 2026"></video><figcaption><b>Little Rock Lake (LIRO)</b> from space, 2017–2026</figcaption></figure>
+      </div>
+    </div>
+    <details><summary>About the satellite videos and the map</summary><p class="note" style="margin-top:8px">True-colour Sentinel-2 images (10 m, 1.8 × 1.8 km around each lake), one frame per date when at least 90% of the lake was cloud-free (6 frames per second). The yellow line is the lake outline used for ice detection. The tag shows the <code>s2_ice.py</code> classification (ice or open water) and the lake's green reflectance. The log stretch keeps both dark water and bright snow visible. Use the controls to pause or scrub; made with <code>make_timelapse.py</code>.</p><p class="note">Map: NLCD 2021 land cover, USGS NHD lake outlines, US Census state lines and Natural Earth (locator). Made with <code>study_map.py</code>.</p></details>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2>Watch both lakes freeze and thaw, day by day</h2>
+    <p class="orig">The two lakes from shore, one photo a day, October 2017 – December 2026</p>
+    <p class="note">Midday photos from NEON's lakeshore cameras (DP1.20002, via PhenoCam), 20 days per second, about 2 minutes 40 seconds each. Videos load only when you press play (26 MB each). The strip under each photo shows the year, with the ice season shaded. The ice and open-water tags come from satellite dates, not the photo, so they can be several days off. Both lakes opened and refroze in March 2024. Made with <code>make_camera_timelapse.py</code>.</p>
+    <div class="pair">
+      <figure class="vid "><video src="assets/camera_timelapse_CRAM_small.mp4" poster="assets/camera_timelapse_CRAM_poster.jpg" controls muted playsinline preload="none" aria-label="Daily lakeshore camera time-lapse of Crampton Lake"></video><figcaption>Crampton Lake (CRAM)</figcaption></figure>
+      <figure class="vid "><video src="assets/camera_timelapse_LIRO_small.mp4" poster="assets/camera_timelapse_LIRO_poster.jpg" controls muted playsinline preload="none" aria-label="Daily lakeshore camera time-lapse of Little Rock Lake"></video><figcaption>Little Rock Lake (LIRO)</figcaption></figure>
+    </div>
+  </div>
+  </section>
+
+  <section id="s1" class="sec">
+  <header class="sechead"><p class="scale"><b>1</b>Region</p><h2>Winters are warming, and lake ice timing follows temperature</h2><p class="why">NOAA's corrected record shows winters here about 2.4 °C warmer than in 1951. At both lakes, ice forms about 3 days later for each degree of extra warmth in November, and leaves about 5 days earlier for each degree in March–April. What isn't settled is the long-term trend: ice dates on seven nearby lakes lean toward shorter seasons since 1982, but swing too much from year to year to be sure.</p></header>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Winters here have warmed about 2.4 °C since 1951</h2>
+    <p class="orig">How much have winters warmed here? Raw station vs NOAA's corrected (homogenized) record</p>
+    <p class="note" id="warmNote"></p>
+    <div class="steps">
+      <div class="step"><b>1 · Collect</b><span>Daily max/min temperatures from every weather station in and around the county: cooperative volunteers, airports and others.</span></div>
+      <div class="arrow">→</div>
+      <div class="step"><b>2 · Find and fix jumps</b><span>Each station is compared with its neighbours. A sudden, lasting shift at one station only, from a move, new instrument or new reading time, is a station problem, not climate, and is removed.</span></div>
+      <div class="arrow">→</div>
+      <div class="step"><b>3 · Grid and average</b><span>The corrected data is put on a ~5 km grid and averaged over the county, giving one Dec–Mar temperature per winter since 1895 (NOAA nClimDiv).</span></div>
+    </div>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>NOAA Vilas County, homogenized</span><span><i style="background:var(--s1)"></i>Trend since 1951</span><span><i style="background:var(--s1);opacity:.45"></i>Trend since 1896</span><span><i class="dot" style="background:var(--text-secondary)"></i>NOAA Minocqua station, raw</span><span><i style="background:var(--text-secondary)"></i>Minocqua raw trend since 1951</span></div>
+    <div id="warmTS"></div>
+    <div class="pair" style="margin-top:8px"><div id="warmDiff"></div><div id="warmBars"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Ice seasons since 1982: a hint of later freeze-up, not yet clear</h2>
+    <p class="orig">Ice-on and ice-off dates by year, 1982 to now</p>
+    <p class="note" id="phenNote"></p>
+    <div class="legend"><span><i style="background:var(--text-secondary);opacity:.45;height:3px;width:14px"></i>Each NTL lake (observed)</span><span><i style="background:var(--text-primary);height:3px;width:14px"></i>Average of the seven NTL lakes</span><span><i class="dot" style="background:var(--s1)"></i>Crampton (Sentinel-2)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (Sentinel-2)</span></div>
+    <div id="phenOn"></div><div id="phenOff" style="margin-top:8px"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Warmer weather goes with later freeze-up and earlier ice-out</h2>
+    <p class="orig">Ice timing vs air temperature at UNDE, one dot per lake per winter</p>
+    <p class="note">Ice dates come from Sentinel-2 and air temperature from the UNDERC tower (about 26 m, above the canopy). Each panel pairs an ice measure with the months that drive it: ice duration with the November–April mean, ice-on with the November mean, and ice-off with the March–April mean. Lines are least-squares fits per lake, and r, p and the slope are shown in each panel. There are only 9–10 winters: ice-off includes 2016–17, which has no Sentinel-2 ice-on date, so it is missing from the other two panels. Treat the fits as indicative. Hover a dot for details.</p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+    <div class="trio"><div id="sc_dur"></div><div id="sc_on"></div><div id="sc_off"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Snowier winters tended to have longer ice seasons and later ice-out</h2>
+    <p class="orig">Ice duration and ice-off vs snow on land, one dot per lake per winter</p>
+    <p class="note">Ice duration comes from Sentinel-2. Snow depth is the mean daily depth on land, December–March, at each lake's NOAA station: Land O Lakes 11.7 W for Crampton and Minocqua for Little Rock. The two stations differ, so compare slopes within a lake, not dot positions between lakes. Snowy winters were also colder (snow vs air temperature r ≈ −0.6 to −0.7), so part of these relationships is temperature. Each partial r holds the matching air temperature constant: November–April for duration, March–April for ice-off. The ice-off panel uses mean March–April snow depth and includes 2016–17. Melt-out is the first day from 1 March with zero snow on 3 reported days in a row. Ice-off and melt-out both respond to spring warmth, so this is a predictor, not evidence of cause. The dashed line marks the same day for both.</p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+    <div class="trio"><div id="sc_snow"></div><div id="sc_snowoff"></div><div id="sc_melt"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Ice covers both lakes for about five months, but the dates shift by weeks</h2>
+    <p class="orig">Ice cover period from Sentinel-2, per winter</p>
+    <p class="note">The bar runs from ice-on to ice-off. Each end is the midpoint between the last clear Sentinel-2 image before the change and the first one after it. The thin whiskers show ± half that gap, so wide whiskers mean cloudy weeks. A scene counts as ice when the lake's green and near-infrared reflectance are above a seasonal threshold. That catches bare ice, which Sentinel-2's built-in classifier mislabels as water. Very new, clear black ice can still be missed for a few days. Winter 2023–24: both lakes opened around 13 March and refroze in the 17–28 March cold snap before the final ice-off. Hover for dates.</p>
+    <div class="legend"><span><i style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><svg width="12" height="12" style="display:inline;vertical-align:middle;width:12px;margin-right:4px"><path d="M6 1 L11 6 L6 11 L1 6 Z" fill="var(--text-primary)"/></svg>NEON lakeshore camera date</span></div>
+    <div id="s2gantt"></div>
+    <p class="note" id="camNote" style="margin-top:8px"></p>
+  </div>
+
+  </section>
+
+  <section id="s2" class="sec">
+  <header class="sechead"><p class="scale"><b>2</b>Lake surface</p><h2>Snow and thaws, not just cold, shape what kind of ice forms</h2><p class="why">Cold alone predicts ice thickness fairly well, but for the same cold, snowier periods had <i>thicker</i> ice. The likely reason is white ice built from flooded snow, which is how the ice model, checked against real ice cores, makes it too. Days that cross 0 °C have become more common since 1952, which could favour white ice, though our nine modelled winters are too few to show a trend. Thaws matter to people too: deaths through the ice tend to follow them.</p></header>
+
   <div class="grid2">
     <div class="card">
-      <h2>Ice thickness at each winter field visit</h2>
+      <h2>Ice is usually 30 to 45 cm thick, and was thinnest in 2024</h2>
+    <p class="orig">Ice thickness at each winter field visit</p>
       <p class="note">Total ice (NEON doesn't split black and white ice). Each dot is one visit, usually in Jan, Feb or Mar.</p>
       <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
       <div id="ice"></div>
     </div>
     <div class="card">
-      <h2>Snow depth on the ice at each winter field visit</h2>
+      <h2>Snow on the ice varies widely, and was nearly absent in 2024</h2>
+    <p class="orig">Snow depth on the ice at each winter field visit</p>
       <p class="note">LIRO Jan 2024 (recorded as 6.50 m) is left out as a likely entry error.</p>
       <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
       <div id="snow"></div>
@@ -114,21 +290,76 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
   </div>
 
   <div class="card" style="margin-bottom:16px">
-    <h2>Ice timing vs air temperature at UNDE, one dot per lake per winter</h2>
-    <p class="note">Ice dates come from Sentinel-2 and air temperature from the UNDERC tower (about 26 m, above the canopy). Each panel pairs an ice measure with the months that drive it: ice duration with the November–April mean, ice-on with the November mean, and ice-off with the March–April mean. Lines are least-squares fits per lake, and r, p and the slope are shown in each panel. There are only 9–10 winters: ice-off includes 2016–17, which has no Sentinel-2 ice-on date, so it is missing from the other two panels. Treat the fits as indicative. Hover a dot for details.</p>
-    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
-    <div class="trio"><div id="sc_dur"></div><div id="sc_on"></div><div id="sc_off"></div></div>
+    <h2>For the same cold, snowier periods had thicker ice</h2>
+    <p class="orig">Ice thickness vs cold and snow, one dot per NEON field visit</p>
+    <p class="note" id="thickNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i style="background:var(--axis)"></i>Stefan's law fit</span></div>
+    <div class="pair"><div id="th_fdd"></div><div id="th_snow"></div></div>
   </div>
 
   <div class="card" style="margin-bottom:16px">
-    <h2>Ice duration and ice-off vs snow on land, one dot per lake per winter</h2>
-    <p class="note">Ice duration comes from Sentinel-2. Snow depth is the mean daily depth on land, December–March, at each lake's NOAA station: Land O Lakes 11.7 W for Crampton and Minocqua for Little Rock. The two stations differ, so compare slopes within a lake, not dot positions between lakes. Snowy winters were also colder (snow vs air temperature r ≈ −0.6 to −0.7), so part of these relationships is temperature. Each partial r holds the matching air temperature constant: November–April for duration, March–April for ice-off. The ice-off panel uses mean March–April snow depth and includes 2016–17. Melt-out is the first day from 1 March with zero snow on 3 reported days in a row. Ice-off and melt-out both respond to spring warmth, so this is a predictor, not evidence of cause. The dashed line marks the same day for both.</p>
+    <h2>White ice made up anywhere from 11% to all of the ice, depending on the winter (modelled)</h2>
+    <p class="orig">White ice vs black ice by winter (modelled)</p>
+    <p class="note" id="whiteNote"></p>
+    <div class="legend"><span><i style="background:#0f4a96;height:9px;width:12px"></i>Black ice</span><span><i style="background:#519ced;height:9px;width:12px"></i>White ice from snow load (flooding)</span><span><i style="background:#b6d5f8;height:9px;width:12px"></i>White ice from rain and meltwater (refrozen slush)</span><span><i class="dot" style="background:var(--text-primary)"></i>NEON measured total (thickest visit that winter)</span></div>
+    <div class="pair"><div id="whCRAM"></div><div id="whLIRO"></div></div>
+    <h2 style="margin-top:16px">Winters with more frequent freeze–thaw days tended to have more white ice (modelled)</h2>
+    <p class="orig">White-ice share vs freeze–thaw days, one dot per lake per winter</p>
+    <p class="note">Freeze–thaw days are days at UNDE whose minimum was below 0 °C and whose maximum was above, counted from each lake's Sentinel-2 ice-on date to the day of thickest modelled ice (the day the white share refers to). Left: the count of those days. Right: the share of days with data, which removes the effect of season length. Longer seasons have more freeze–thaw days and more snow, which inflates the left panel. The white share is modelled, and the model itself uses air temperature, so this tests the model's behaviour, not independent measurements.</p>
     <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
-    <div class="trio"><div id="sc_snow"></div><div id="sc_snowoff"></div><div id="sc_melt"></div></div>
+    <div class="pair"><div id="sc_wft"></div><div id="sc_wfts"></div></div>
   </div>
 
   <div class="card" style="margin-bottom:16px">
-    <h2>Land–water coupling: water colour, shelter and winter light across the lake district</h2>
+    <h2>Freeze–thaw days have risen from about 29 to 43 a winter since the 1950s</h2>
+    <p class="orig">Freeze–thaw days per winter: NOAA homogenized (Vilas County, since 1951) vs raw Minocqua station (since 1904)</p>
+    <p class="note" id="ftLongNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Vilas County, NOAA homogenized (nClimGrid-Daily)</span><span><i style="background:var(--s1)"></i>Its 11-winter mean</span><span><i style="background:var(--s1);opacity:.6;height:2px"></i>Its trend since 1951 (dashed)</span><span><i class="dot" style="background:var(--text-secondary)"></i>Minocqua station, raw</span><span><i style="background:var(--axis)"></i>Raw trend (dashed gray)</span><span><i class="dot" style="background:var(--s7)"></i>NEON UNDE tower</span></div>
+    <div id="ftLong"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>In recent winters, 18% to 44% of days crossed the freezing point</h2>
+    <p class="orig">Days when air temperature crossed 0 °C at UNDE, per winter</p>
+    <p class="note">A day counts when its minimum was below 0 °C and its maximum above 0 °C (Dec–Mar, measured above the canopy at the UNDERC tower, about 26 m). Swings around freezing are linked to white-ice formation (Weyhenmeyer et al. 2022). The bars show the share of days with data, since some winters have gaps. Hover a bar for the counts. The tower, 26 m up, records about 15% fewer freeze–thaw days than NOAA's ground-level county grid, so use these for comparing winters, not as absolute counts; the long-term trend card uses the county grid.</p>
+    <div id="ftDays"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Deaths through the ice tend to follow a thaw</h2>
+    <p class="orig">Ice safety: the ice and weather when people died through lake ice, 2015–2026</p>
+    <p class="note" id="dthNote"></p>
+    <div class="legend"><span><i style="background:var(--s7);height:9px;width:12px"></i>Deaths or incidents, usable ice estimate</span><span><i style="background:var(--s7);opacity:.4;height:9px;width:12px"></i>Approximate ice estimate</span><span><i style="background:var(--text-secondary);opacity:.55;height:9px;width:12px"></i>Normal for the same lake and date</span></div>
+    <div class="pair"><div id="dthThick"></div><div id="dthShare"></div></div>
+    <div class="pair" style="margin-top:12px"><div id="dthAnom"></div><div id="dthThaw"></div></div>
+    <p class="note" id="dthCaveat" style="margin-top:10px"></p>
+  </div>
+
+  </section>
+
+  <section id="s3" class="sec">
+  <header class="sechead"><p class="scale"><b>3</b>Landscape</p><h2>The two lakes sit in different surroundings, which may change how they respond</h2><p class="why">Crampton has the heavier tree canopy along its shore, led by evergreen hemlock. Little Rock has a more open shore of pine, maple and oak, and its water is more evaporated, as expected for a lake fed mostly by rain and groundwater. Shelter, water colour and lake size could all change how much snow stays on the ice and how much light gets through. <b>That last link is a hypothesis:</b> the map shows where to test it, not a result.</p></header>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Crampton has the heavier tree canopy along its shore</h2>
+    <p class="orig">Lakeshore forest: riparian composition and structure (DP1.20275)</p>
+    <p class="note" id="ripNote"></p>
+    <div class="pair"><div id="ripSpecies"></div><div id="ripLayers"></div></div>
+    <div class="legend" style="margin-top:8px"><span><i style="background:var(--s1);height:9px;width:12px"></i>Crampton (CRAM)</span><span><i style="background:var(--s2);height:9px;width:12px"></i>Little Rock (LIRO)</span></div>
+    <div id="ripConifer"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Both lakes are strongly evaporated, Little Rock more so</h2>
+    <p class="orig">Water isotopes: lake water vs groundwater (DP1.20276 groundwater, DP1.20206 lake)</p>
+    <p class="note" id="isoNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton lake water</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock lake water</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--s1);width:7px;height:7px"></i>Crampton wells</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--s2);width:7px;height:7px"></i>Little Rock wells</span><span><i class="dot" style="background:var(--text-primary)"></i>sampled under ice (dark ring)</span></div>
+    <div class="pair"><div id="isoDual"></div><div id="isoSeries"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Light under the ice differs greatly between winters; the landscape's role is still a hypothesis</h2>
+    <p class="orig">Land–water coupling: water colour, shelter and winter light across the lake district</p>
     <p class="note" id="lwNote"></p>
     <div class="pair">
       <div id="lightBars"></div>
@@ -140,11 +371,186 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
     </div>
   </div>
 
+  </section>
+
+  <section id="s4" class="sec">
+  <header class="sechead"><p class="scale"><b>4</b>Under the ice</p><h2>Ice seals the lake: light drops and nutrients and gases build up</h2><p class="why">Beneath the ice, ammonium and nitrate reach roughly 5 to 14 times their open-water levels, and dissolved CO₂ rises too. In a snow-clearing experiment next door to Little Rock, the winters with less white ice had more algae. Both fit a lake cut off from light and air, but the experiment covers only three winters, and late-winter chemistry did not track how thick or white the ice was.</p></header>
+
   <div class="card" style="margin-bottom:16px">
-    <h2>How the ice model works (<code>ice_model.py</code>)</h2>
+    <h2>Nitrogen builds up under the ice at both lakes</h2>
+    <p class="orig">Water chemistry under the ice vs open water (NEON surface water chemistry)</p>
+    <p class="note" id="chemNote"></p>
+    <div class="legend"><span><i style="background:var(--s1);height:9px;width:12px"></i>Crampton (CRAM)</span><span><i style="background:var(--s2);height:9px;width:12px"></i>Little Rock (LIRO)</span></div>
+    <div id="chemRatios"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Across three winters, less white ice went with more algae</h2>
+    <p class="orig">Algae under the ice vs white ice: the South Sparkling Bog snow-clearing experiment, 2019–2021</p>
+    <p class="note" id="uiaNote"></p>
+    <div class="legend"><span><i style="background:var(--s3);height:9px;width:12px"></i>Green algae</span><span><i style="background:var(--s1);height:9px;width:12px"></i>Cyanobacteria</span><span><i style="background:var(--s2);height:9px;width:12px"></i>Golden algae</span><span><i style="background:var(--text-secondary);opacity:.55;height:9px;width:12px"></i>Other</span></div>
+    <div class="pair"><div id="uiaBars"></div><div id="uiaDots"></div></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Water under the ice holds more CO₂ than the air above it</h2>
+    <p class="orig">CO₂ in headspace equilibrated with lake water (all winters)</p>
+      <p class="note">ppmv in the headspace gas, not converted to dissolved concentration. Mean of replicate samples per visit.</p>
+      <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+      <div id="co2"></div>
+    </div>
+    <div class="card">
+      <h2>Methane readings rose in recent winters, but the lab changed too</h2>
+    <p class="orig">CH₄ in headspace equilibrated with lake water (all winters)</p>
+      <p class="note">ppmv in the headspace gas. Surface samples. Methane builds up under ice and is released at ice-off.</p>
+      <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+      <div id="ch4"></div>
+    </div>
+  </div>
+
+  </section>
+
+  <section id="s5" class="sec">
+  <header class="sechead"><p class="scale"><b>5</b>Food web</p><h2>Spring algae may carry a memory of the winter</h2><p class="why">After whiter, snowier winters, spring algae held less carbon per unit of nitrogen at both lakes, as expected if they had been short of light. Nitrate doesn't explain the pattern. But it rests on seven winters, and mostly on two of them. The composition cards show which algae and invertebrates live here. They are too short, or too affected by lab changes, to link to ice yet.</p></header>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Spring algae held less carbon per unit of nitrogen after whiter winters (exploratory)</h2>
+    <p class="orig">Spring phytoplankton C:N vs the preceding winter's white ice (exploratory)</p>
+    <p class="note" id="algNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--text-secondary);width:7px;height:7px"></i>2024+ (NEON composite sampling protocol)</span></div>
+    <div class="pair"><div id="algScatter"></div><div id="algSeries"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Nitrate doesn't explain the spring algae pattern</h2>
+    <p class="orig">Could nitrate explain the spring C:N pattern instead of light?</p>
+    <p class="note" id="ncnNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--text-secondary);width:7px;height:7px"></i>Older lab, less sensitive</span></div>
+    <div class="pair"><div id="ncnScatter"></div><div id="ncnBars"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>The two lakes have different algae, but the record is short and noisy</h2>
+    <p class="orig">Phytoplankton composition, 2015–2020 (DP1.20166)</p>
+    <p class="note" id="phyNote"></p>
+    <div class="legend" id="phyLegend"></div>
+    <div id="phyCRAM"></div><div id="phyLIRO" style="margin-top:8px"></div>
+    <p class="note" id="phyCaveat" style="margin-top:10px"></p>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Midge larvae dominate the lake bottom, and lab changes blur the trends</h2>
+    <p class="orig">Bottom-dwelling invertebrates: who lives there, and how far the names can be trusted (DP1.20120, DP1.20126)</p>
+    <p class="note" id="invNote"></p>
+    <div class="legend" id="invLegend"></div>
+    <div class="pair"><div id="invCRAM"></div><div id="invLIRO"></div></div>
+    <p class="note" id="invCaveat" style="margin-top:10px"></p>
+    <div class="pair" style="margin-top:12px"><div id="invTurn"></div><div id="invDna"></div></div>
+    <div id="invLevel" style="margin-top:12px"></div>
+  </div>
+
+  </section>
+
+  <section id="s6" class="sec">
+  <header class="sechead"><p class="scale"><b>6</b>Microbes</p><h2>A nitrogen-cycling bacterium peaks under the ice, mostly in one lake</h2><p class="why">This brings the scales together. Nitrate builds up under Little Rock's ice every winter, and the bacterium that starts making it shows up there under the ice and nearly vanishes in open water. Crampton, under the same winters, has much less of it. With one sample a winter this is a lead, not proof, and why the lakes differ is unknown.</p></header>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>A bacterium that starts nitrate production peaks under Little Rock's ice</h2>
+    <p class="orig">Nitrate-making microbes under the ice: <i>Nitrosospira</i> in surface water, 2018–2025 (DP1.20141)</p>
+    <p class="note" id="nifNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i style="background:#9dc8f7;opacity:.6;height:9px;width:12px"></i>Ice season at Little Rock</span></div>
+    <div id="nifTime"></div>
+    <div class="pair" style="margin-top:8px"><div id="nifNo3"></div><div id="nifSeason"></div></div>
+  </div>
+
+  </section>
+
+  <section id="explore" class="sec">
+  <header class="sechead"><h2>Explore one winter</h2><p class="why">Pick a winter to see its weather, its ice from space, and conditions under the ice. Try 2024, the least snowy and one of the warmest, when both lakes opened in mid-March and refroze, against 2023, one of the whitest.</p></header>
+  <div class="filters big" role="group" aria-label="Winter"><span>Choose a winter:</span><div id="winterBtns" style="display:contents"></div></div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>How cold was the winter?</h2>
+    <p class="orig">Air temperature at UNDE (daily mean, with daily min–max range)</p>
+    <p class="note">UNDERC tower, top level (about 26 m, above the canopy), about 6 km northwest of Crampton and 29 km northeast of Little Rock.</p>
+    <div id="airLine"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>How much snow was there?</h2>
+    <p class="orig">Snow depth on land near each lake (NOAA), with snow on the ice from NEON field visits</p>
+    <p class="note">Lines: daily snow depth on the ground from NOAA GHCN-Daily stations. Crampton uses LAND O LAKES 11.7 W (CoCoRaHS volunteer, about 2 km away); Little Rock uses MINOCQUA (NOAA COOP, about 13 km away). Dots: snow measured on the lake ice at NEON field visits. Wind usually leaves less snow on ice than on land. One-day spikes (likely typos) were removed.</p>
+    <div class="legend"><span><i style="background:var(--s1)"></i>Crampton: land station</span><span><i style="background:var(--s2)"></i>Little Rock: land station</span><span><i class="dot" style="background:var(--s1)"></i><i class="dot" style="background:var(--s2);margin-left:-2px"></i>Snow on ice (NEON visit)</span></div>
+    <div id="snowLine"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>When did the lake look frozen from space?</h2>
+    <p class="orig">Lake surface brightness in each clear Sentinel-2 image (Oct–May)</p>
+    <p class="note">Median green reflectance over the lake (log scale). Filled dots were classified as ice, hollow dots as open water. Open water is darker than 0.01–0.10, depending on the season; bare black ice is about 0.03 and snow or white ice 0.2–1. The stepped line is the threshold for calling a scene ice (0.02 Oct–Jan, 0.05 Feb–Mar, 0.10 Apr–May). Dashed lines mark the estimated ice-on and ice-off dates. Sentinel-2 agreed with all 24 NEON ice-visit measurements that had a clear image within 3 days.</p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
+    <div id="s2frac"></div>
+    <h2 style="margin-top:14px">Does radar agree?</h2>
+    <p class="orig">Sentinel-1 radar backscatter over the lake (VV, dB)</p>
+    <p class="note">This is an independent check that sees through cloud, but it isn't used to set the dates. Ice usually reads brighter than about −18 dB (dashed gray line), but new smooth black ice is as dark as calm water, and wind-roughened water can read bright. Radar agreed with Sentinel-2 in about 80% of paired dates. There are no Sentinel-1 images of these lakes in winters 2023–2024 and only 2 in 2025, because Sentinel-1B failed in 2021.</p>
+    <div id="s1vv"></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>How warm was the water under the ice?</h2>
+    <p class="orig">Under-ice water temperature by depth (moored temperature chain, daily mean)</p>
+    <p class="note">Temperature chain records start with winter 2022. Water at about 4 °C is at its maximum density and sinks to the bottom, so the bottom stays near 4 °C while water just under the ice is colder.</p>
+    <div class="legend"><span>0 °C <i class="ramp" id="rampKey"></i> 6 °C</span></div>
+    <div class="pair"><div id="hmCRAM"></div><div id="hmLIRO"></div></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>How much oxygen was left in the water?</h2>
+    <p class="orig">Dissolved oxygen profiles at winter field visits</p>
+      <p class="note">Oxygen (mg/L) against depth. Darker lines are later visits in the winter. Bottom water that drops toward 0 is going anoxic under the ice.</p>
+      <div id="doLegend" class="legend"></div>
+      <div class="pair"><div id="doCRAM"></div><div id="doLIRO"></div></div>
+    </div>
+    <div class="card">
+      <h2>How much light reached the water?</h2>
+    <p class="orig">Under-water light (PAR) at the littoral sensors, daily mean</p>
+      <p class="note">µmol m⁻² s⁻¹, averaged over 24 h including night. NEON replaced the sensors in winter 2024 (older units 130/140, low-profile units 170/180), so don't compare levels across that change.</p>
+      <div class="legend"><span><i style="background:var(--s3)"></i>Littoral sensor 1</span><span><i style="background:var(--s7)"></i>Littoral sensor 2</span></div>
+      <div id="parCRAM"></div><div id="parLIRO"></div>
+    </div>
+  </div>
+
+  </section>
+
+  <section id="next" class="sec">
+  <header class="sechead"><h2>Lingering questions and next steps</h2></header>
+  <div class="panel two">
+    <div><h3>Lingering questions</h3><ul>
+      <li>Is white ice actually increasing at these lakes, or only becoming more variable?</li>
+      <li>Which matters more for a lake's ice: shelter, water colour, size or depth?</li>
+      <li>What happens to life below when ice opens and refreezes mid-winter, as in March 2024?</li>
+      <li>Does the spring algae signal come from light, from nitrogen, or from a change in sampling?</li>
+      <li>Why does nitrate build up every winter at Little Rock but not at Crampton?</li></ul></div>
+    <div><h3>Next steps</h3><ul>
+      <li><b>Measure the ice layers.</b> Record black ice, white ice and snow at both lakes on NEON visit days. Crampton has no such record.</li>
+      <li><b>Test the landscape idea.</b> Sample 10–15 lakes spanning shelter, colour and size for ice layers and light.</li>
+      <li><b>Separate light from nitrogen.</b> Track light, nitrate and algal C:N from February to May, with snow cleared from part of the same lake.</li>
+      <li><b>Use the long record.</b> Compare NTL-LTER under-ice chlorophyll since 1981 with measured white ice.</li>
+      <li><b>Follow the microbes.</b> Sample DNA and nitrate at several depths through one winter, with a measure of activity.</li></ul></div>
+  </div>
+  </section>
+
+  <section id="appendix" class="sec">
+  <header class="sechead"><h2>Appendix: model, checks and data quality</h2><p class="why">How the ice model works, how well it matches real ice cores, and two microbe datasets that mainly show lab changes or what has been collected.</p></header>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>How the ice model turns daily weather into black and white ice</h2>
+    <p class="orig">How the ice model works (<code>ice_model.py</code>)</p>
     <p class="note">A daily, one-dimensional model of the snow and ice on each lake, run from the Sentinel-2 ice-on date to ice-off. Inputs are UNDE daily air temperature <i>T</i><sub>a</sub> and the NOAA station's daily snowfall and precipitation. The numbered processes in the diagram match the equations. Black ice grows from below, white ice forms on top, and melt and refreezing happen at the surface.</p>
     <div class="model-grid">
-      <svg viewBox="0 0 460 430" role="img" aria-label="Diagram of the ice model layers and processes" class="model-svg">
+      <svg viewBox="0 0 515 430" role="img" aria-label="Diagram of the ice model layers and processes" class="model-svg">
         <defs>
           <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--text-primary)"/></marker>
           <marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b64be"/></marker>
@@ -152,7 +558,7 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
         </defs>
         <!-- air -->
         <text x="18" y="24" class="title">Air</text>
-        <text x="18" y="40">daily mean <tspan font-style="italic">T</tspan><tspan baseline-shift="sub" font-size="9">a</tspan> (UNDE tower)</text>
+        <text x="18" y="40">daily mean <tspan font-style="italic">T</tspan><tspan baseline-shift="sub" font-size="11">a</tspan> (UNDE tower)</text>
         <!-- precipitation -->
         <g stroke="var(--text-secondary)" stroke-width="1.5"><line x1="260" y1="20" x2="252" y2="44"/><line x1="285" y1="16" x2="277" y2="40"/><line x1="310" y1="22" x2="302" y2="46"/></g>
         <text x="322" y="30">snow (snowfall or <tspan font-style="italic">T</tspan>&lt;0) / rain</text>
@@ -177,14 +583,14 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
         <line x1="328" y1="215" x2="304" y2="215" stroke="var(--axis)"/>
         <!-- water heat flux -->
         <line x1="220" y1="395" x2="220" y2="316" stroke="#1b64be" stroke-width="2" marker-end="url(#arB)"/>
-        <text x="332" y="372" class="bl">heat from water,</text><text x="332" y="386" class="bl">F<tspan baseline-shift="sub" font-size="9">w</tspan> (slows growth) ③</text>
+        <text x="332" y="372" class="bl">heat from water,</text><text x="332" y="386" class="bl">F<tspan baseline-shift="sub" font-size="11">w</tspan> (slows growth) ③</text>
         <line x1="328" y1="378" x2="226" y2="378" stroke="#1b64be" stroke-opacity="0.5"/>
         <!-- flooding arrows -->
         <path d="M255,300 C252,260 258,220 255,152" fill="none" stroke="#1b64be" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arB)"/>
-        <text x="30" y="300" class="lt" font-size="10">water floods up through cracks ④ →</text>
+        <text x="30" y="300" class="lt" font-size="12">water floods up through cracks ④ →</text>
         <!-- snow weight -->
-        <line x1="215" y1="76" x2="215" y2="128" stroke="var(--text-primary)" stroke-width="2" marker-end="url(#ar)"/>
-        <text x="221" y="124" class="dk" font-size="10">weight</text>
+        <line x1="240" y1="76" x2="240" y2="128" stroke="var(--text-primary)" stroke-width="2" marker-end="url(#ar)"/>
+        <text x="247" y="98" class="dk" font-size="12">weight</text>
         <!-- melt -->
         <text x="332" y="80">melt when <tspan font-style="italic">T</tspan>&gt;0 ⑥:</text><text x="332" y="94">snow, then white,</text><text x="332" y="108">then black ice</text>
       </svg>
@@ -205,187 +611,54 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
           <li><b>Melt</b> (days with <i>T</i><sub>a</sub> ≥ 0 °C, degree-day method): snow melts at <i>a</i><sub>s</sub>·<i>T</i><sub>a</sub>, and the remaining energy melts slush ice, then flood ice, then black ice at <i>a</i><sub>i</sub>·<i>T</i><sub>a</sub>.</li>
         </ol>
         <div id="modelParams"></div>
-        <p class="eqnote" style="margin-top:10px"><b>Sources:</b> the black ice / snow ice / snow structure follows Leppäranta (1983, <i>Nordic Hydrology</i>). Growth uses Stefan's law (1891) with snow and air resistances in series. Snow-ice flooding works as in lake-ice models such as CLIMo (Duguay et al. 2003). Snow conductivity is the Abels (1892) density relation. The snowpack bookkeeping, slush rules, degree-day melt and calibration are simplifications written for this project. <b>Limitations:</b> the black/white split is tested on NTL-LTER lakes 20–30 km away, not at Crampton or Little Rock (NEON measures total ice only). The calibrated F<sub>w</sub> = 16 W m⁻² is far above measured water-to-ice fluxes (about 1–2 W m⁻²; Bogdanov et al. 2023), so it is likely compensating for missing snow processes; in some late seasons it melts all the black ice, which gives the 100% white shares. Modelled snow on the ice is about half of measured snow. <b>Temperature source:</b> driving the model with Minocqua station temperatures instead of the UNDE tower barely changes the white-ice results: mean white share 58.7% vs 58.9%, and the same ranking of winters (Spearman 0.98). Comparable models fit total thickness well but get snow-ice fractions wrong (Kallel et al. 2024; Strötz et al. 2026). Full methods and references: <code>lake_ice_research_ideas.md</code> §9.</p>
+        <p class="eqnote" style="margin-top:10px"><b>Sources:</b> the black ice / snow ice / snow structure follows Leppäranta (1983, <i>Nordic Hydrology</i>). Growth uses Stefan's law (1891) with snow and air resistances in series. Snow-ice flooding works as in lake-ice models such as CLIMo (Duguay et al. 2003). Snow conductivity is the Abels (1892) density relation. The snowpack bookkeeping, slush rules, degree-day melt and calibration are simplifications written for this project. <b>Limitations:</b> the black/white split is tested on NTL-LTER lakes nearby and on 1984–2000 ice cores from Little Rock, but not at Crampton (NEON measures total ice only). At Little Rock it runs too low in some of the whitest winters. The calibrated F<sub>w</sub> = 16 W m⁻² is far above measured water-to-ice fluxes (about 1–2 W m⁻²; Bogdanov et al. 2023), so it is likely compensating for missing snow processes; in some late seasons it melts all the black ice, which gives the 100% white shares. Modelled snow on the ice is about half of measured snow. <b>Temperature source:</b> driving the model with Minocqua station temperatures instead of the UNDE tower barely changes the white-ice results: mean white share 58.7% vs 58.9%, and the same ranking of winters (Spearman 0.98). Comparable models fit total thickness well but get snow-ice fractions wrong (Kallel et al. 2024; Strötz et al. 2026). Full methods and references: <code>lake_ice_research_ideas.md</code> §9.</p>
       </div>
     </div>
   </div>
 
   <div class="card" style="margin-bottom:16px">
-    <h2>White ice vs black ice by winter (modelled)</h2>
-    <p class="note" id="whiteNote"></p>
-    <div class="legend"><span><i style="background:#0f4a96;height:9px;width:12px"></i>Black ice</span><span><i style="background:#519ced;height:9px;width:12px"></i>White ice from snow load (flooding)</span><span><i style="background:#b6d5f8;height:9px;width:12px"></i>White ice from rain and meltwater (refrozen slush)</span><span><i class="dot" style="background:var(--text-primary)"></i>NEON measured total (thickest visit that winter)</span></div>
-    <div class="pair"><div id="whCRAM"></div><div id="whLIRO"></div></div>
-    <h2 style="margin-top:16px">White-ice share vs freeze–thaw days, one dot per lake per winter</h2>
-    <p class="note">Freeze–thaw days are days at UNDE whose minimum was below 0 °C and whose maximum was above, counted from each lake's Sentinel-2 ice-on date to the day of thickest modelled ice (the day the white share refers to). Left: the count of those days. Right: the share of days with data, which removes the effect of season length. Longer seasons have more freeze–thaw days and more snow, which inflates the left panel. The white share is modelled, and the model itself uses air temperature, so this tests the model's behaviour, not independent measurements.</p>
-    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
-    <div class="pair"><div id="sc_wft"></div><div id="sc_wfts"></div></div>
+    <h2>The ice model usually lands within 6 to 8 cm of Little Rock's measured ice</h2>
+    <p class="orig">Testing the ice model on Little Rock Lake's own ice cores, 1984–2000</p>
+    <p class="note" id="lrlNote"></p>
+    <div class="legend"><span><i style="background:var(--text-secondary);opacity:.55;height:9px;width:12px"></i>Measured (NTL-LTER)</span><span><i style="background:var(--s2);height:9px;width:12px"></i>Model</span></div>
+    <div class="pair"><div id="lrlDots"></div><div id="lrlBars"></div></div>
   </div>
 
   <div class="card" style="margin-bottom:16px">
-    <h2>Ice safety: the ice and weather when people died through lake ice, 2015–2026</h2>
-    <p class="note" id="dthNote"></p>
-    <div class="legend"><span><i style="background:var(--s7);height:9px;width:12px"></i>Deaths or incidents, usable ice estimate</span><span><i style="background:var(--s7);opacity:.4;height:9px;width:12px"></i>Approximate ice estimate</span><span><i style="background:var(--text-secondary);opacity:.55;height:9px;width:12px"></i>Normal for the same lake and date</span></div>
-    <div class="pair"><div id="dthThick"></div><div id="dthShare"></div></div>
-    <div class="pair" style="margin-top:12px"><div id="dthAnom"></div><div id="dthThaw"></div></div>
-    <p class="note" id="dthCaveat" style="margin-top:10px"></p>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Water chemistry under the ice vs open water (NEON surface water chemistry)</h2>
-    <p class="note" id="chemNote"></p>
-    <div class="legend"><span><i style="background:var(--s1);height:9px;width:12px"></i>Crampton (CRAM)</span><span><i style="background:var(--s2);height:9px;width:12px"></i>Little Rock (LIRO)</span></div>
-    <div id="chemRatios"></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Spring phytoplankton C:N vs the preceding winter's white ice (exploratory)</h2>
-    <p class="note" id="algNote"></p>
-    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--text-secondary);width:7px;height:7px"></i>2024+ (NEON composite sampling protocol)</span></div>
-    <div class="pair"><div id="algScatter"></div><div id="algSeries"></div></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Lakeshore forest: riparian composition and structure (DP1.20275)</h2>
-    <p class="note" id="ripNote"></p>
-    <div class="pair"><div id="ripSpecies"></div><div id="ripLayers"></div></div>
-    <div class="legend" style="margin-top:8px"><span><i style="background:var(--s1);height:9px;width:12px"></i>Crampton (CRAM)</span><span><i style="background:var(--s2);height:9px;width:12px"></i>Little Rock (LIRO)</span></div>
-    <div id="ripConifer"></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Water isotopes: lake water vs groundwater (DP1.20276 groundwater, DP1.20206 lake)</h2>
-    <p class="note" id="isoNote"></p>
-    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton lake water</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock lake water</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--s1);width:7px;height:7px"></i>Crampton wells</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--s2);width:7px;height:7px"></i>Little Rock wells</span><span><i class="dot" style="background:var(--text-primary)"></i>sampled under ice (dark ring)</span></div>
-    <div class="pair"><div id="isoDual"></div><div id="isoSeries"></div></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Microbes in the surface water: qPCR group abundances (DP1.20278)</h2>
+    <h2>The big jumps in microbe gene counts come from lab changes, not the lakes</h2>
+    <p class="orig">Microbes in the surface water: qPCR group abundances (DP1.20278)</p>
     <p class="note" id="qpcrNote"></p>
     <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i class="dot" style="background:var(--surface-1);border:2px solid var(--text-primary);width:7px;height:7px"></i>sampled under ice</span></div>
     <div class="pair"><div id="qpcr16S"></div><div id="qpcrITS"></div></div>
   </div>
 
   <div class="card" style="margin-bottom:16px">
-    <h2>Microbial DNA sequencing: what exists for each lake (DP1.20281 metagenomes, DP1.20282 16S/ITS marker genes)</h2>
+    <h2>Microbe DNA exists for both lakes, but little of it is from under the ice</h2>
+    <p class="orig">Microbial DNA sequencing: what exists for each lake (DP1.20281 metagenomes, DP1.20282 16S/ITS marker genes)</p>
     <p class="note" id="seqNote"></p>
     <div class="legend"><span><i class="dot" style="background:var(--s3)"></i>open water</span><span><i class="dot" style="background:var(--s7)"></i>under ice</span><span>dot size = median reads per sample, scaled within each row type</span></div>
     <div id="seqTimeline"></div>
   </div>
 
-  <div class="card" style="margin-bottom:16px">
-    <h2>Ice thickness vs cold and snow, one dot per NEON field visit</h2>
-    <p class="note" id="thickNote"></p>
-    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i style="background:var(--axis)"></i>Stefan's law fit</span></div>
-    <div class="pair"><div id="th_fdd"></div><div id="th_snow"></div></div>
-  </div>
+  </section>
 
-  <div class="card" style="margin-bottom:16px">
-    <h2>Days when air temperature crossed 0 °C at UNDE, per winter</h2>
-    <p class="note">A day counts when its minimum was below 0 °C and its maximum above 0 °C (Dec–Mar, measured above the canopy at the UNDERC tower, about 26 m). Swings around freezing are linked to white-ice formation (Weyhenmeyer et al. 2022). The bars show the share of days with data, since some winters have gaps. Hover a bar for the counts. The tower, 26 m up, records about 15% fewer freeze–thaw days than NOAA's ground-level county grid, so use these for comparing winters, not as absolute counts; the long-term trend card uses the county grid.</p>
-    <div id="ftDays"></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Ice-on and ice-off dates by year, 1982 to now</h2>
-    <p class="note" id="phenNote"></p>
-    <div class="legend"><span><i style="background:var(--text-secondary);opacity:.45;height:3px;width:14px"></i>Each NTL lake (observed)</span><span><i style="background:var(--text-primary);height:3px;width:14px"></i>Average of the seven NTL lakes</span><span><i class="dot" style="background:var(--s1)"></i>Crampton (Sentinel-2)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (Sentinel-2)</span></div>
-    <div id="phenOn"></div><div id="phenOff" style="margin-top:8px"></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Ice cover period from Sentinel-2, per winter</h2>
-    <p class="note">The bar runs from ice-on to ice-off. Each end is the midpoint between the last clear Sentinel-2 image before the change and the first one after it. The thin whiskers show ± half that gap, so wide whiskers mean cloudy weeks. A scene counts as ice when the lake's green and near-infrared reflectance are above a seasonal threshold. That catches bare ice, which Sentinel-2's built-in classifier mislabels as water. Very new, clear black ice can still be missed for a few days. Winter 2023–24: both lakes opened around 13 March and refroze in the 17–28 March cold snap before the final ice-off. Hover for dates.</p>
-    <div class="legend"><span><i style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><svg width="12" height="12" style="display:inline;vertical-align:middle;width:12px;margin-right:4px"><path d="M6 1 L11 6 L6 11 L1 6 Z" fill="var(--text-primary)"/></svg>NEON lakeshore camera date</span></div>
-    <div id="s2gantt"></div>
-    <p class="note" id="camNote" style="margin-top:8px"></p>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>How much have winters warmed here? Raw station vs NOAA's corrected (homogenized) record</h2>
-    <p class="note" id="warmNote"></p>
-    <div class="steps">
-      <div class="step"><b>1 · Collect</b><span>Daily max/min temperatures from every weather station in and around the county: cooperative volunteers, airports and others.</span></div>
-      <div class="arrow">→</div>
-      <div class="step"><b>2 · Find and fix jumps</b><span>Each station is compared with its neighbours. A sudden, lasting shift at one station only, from a move, new instrument or new reading time, is a station problem, not climate, and is removed.</span></div>
-      <div class="arrow">→</div>
-      <div class="step"><b>3 · Grid and average</b><span>The corrected data is put on a ~5 km grid and averaged over the county, giving one Dec–Mar temperature per winter since 1895 (NOAA nClimDiv).</span></div>
-    </div>
-    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>NOAA Vilas County, homogenized</span><span><i style="background:var(--s1)"></i>Trend since 1951</span><span><i style="background:var(--s1);opacity:.45"></i>Trend since 1896</span><span><i class="dot" style="background:var(--text-secondary)"></i>NOAA Minocqua station, raw</span><span><i style="background:var(--text-secondary)"></i>Minocqua raw trend since 1951</span></div>
-    <div id="warmTS"></div>
-    <div class="pair" style="margin-top:8px"><div id="warmDiff"></div><div id="warmBars"></div></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Freeze–thaw days per winter: NOAA homogenized (Vilas County, since 1951) vs raw Minocqua station (since 1904)</h2>
-    <p class="note" id="ftLongNote"></p>
-    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Vilas County, NOAA homogenized (nClimGrid-Daily)</span><span><i style="background:var(--s1)"></i>Its 11-winter mean</span><span><i style="background:var(--s1);opacity:.6;height:2px"></i>Its trend since 1951 (dashed)</span><span><i class="dot" style="background:var(--text-secondary)"></i>Minocqua station, raw</span><span><i style="background:var(--axis)"></i>Raw trend (dashed gray)</span><span><i class="dot" style="background:var(--s7)"></i>NEON UNDE tower</span></div>
-    <div id="ftLong"></div>
-  </div>
-
-  <div class="filters" role="group" aria-label="Winter"><span>Winter shown below:</span><div id="winterBtns" style="display:contents"></div></div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Lake surface brightness in each clear Sentinel-2 image (Oct–May)</h2>
-    <p class="note">Median green reflectance over the lake (log scale). Filled dots were classified as ice, hollow dots as open water. Open water is darker than 0.01–0.10, depending on the season; bare black ice is about 0.03 and snow or white ice 0.2–1. The stepped line is the threshold for calling a scene ice (0.02 Oct–Jan, 0.05 Feb–Mar, 0.10 Apr–May). Dashed lines mark the estimated ice-on and ice-off dates. Sentinel-2 agreed with all 24 NEON ice-visit measurements that had a clear image within 3 days.</p>
-    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
-    <div id="s2frac"></div>
-    <h2 style="margin-top:14px">Sentinel-1 radar backscatter over the lake (VV, dB)</h2>
-    <p class="note">This is an independent check that sees through cloud, but it isn't used to set the dates. Ice usually reads brighter than about −18 dB (dashed gray line), but new smooth black ice is as dark as calm water, and wind-roughened water can read bright. Radar agreed with Sentinel-2 in about 80% of paired dates. There are no Sentinel-1 images of these lakes in winters 2023–2024 and only 2 in 2025, because Sentinel-1B failed in 2021.</p>
-    <div id="s1vv"></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Air temperature at UNDE (daily mean, with daily min–max range)</h2>
-    <p class="note">UNDERC tower, top level (about 26 m, above the canopy), about 6 km northwest of Crampton and 29 km northeast of Little Rock.</p>
-    <div id="airLine"></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Snow depth on land near each lake (NOAA), with snow on the ice from NEON field visits</h2>
-    <p class="note">Lines: daily snow depth on the ground from NOAA GHCN-Daily stations. Crampton uses LAND O LAKES 11.7 W (CoCoRaHS volunteer, about 2 km away); Little Rock uses MINOCQUA (NOAA COOP, about 13 km away). Dots: snow measured on the lake ice at NEON field visits. Wind usually leaves less snow on ice than on land. One-day spikes (likely typos) were removed.</p>
-    <div class="legend"><span><i style="background:var(--s1)"></i>Crampton: land station</span><span><i style="background:var(--s2)"></i>Little Rock: land station</span><span><i class="dot" style="background:var(--s1)"></i><i class="dot" style="background:var(--s2);margin-left:-2px"></i>Snow on ice (NEON visit)</span></div>
-    <div id="snowLine"></div>
-  </div>
-
-  <div class="card" style="margin-bottom:16px">
-    <h2>Under-ice water temperature by depth (moored temperature chain, daily mean)</h2>
-    <p class="note">Temperature chain records start with winter 2022. Water at about 4 °C is at its maximum density and sinks to the bottom, so the bottom stays near 4 °C while water just under the ice is colder.</p>
-    <div class="legend"><span>0 °C <i class="ramp" id="rampKey"></i> 6 °C</span></div>
-    <div class="pair"><div id="hmCRAM"></div><div id="hmLIRO"></div></div>
-  </div>
-
-  <div class="grid2">
-    <div class="card">
-      <h2>Dissolved oxygen profiles at winter field visits</h2>
-      <p class="note">Oxygen (mg/L) against depth. Darker lines are later visits in the winter. Bottom water that drops toward 0 is going anoxic under the ice.</p>
-      <div id="doLegend" class="legend"></div>
-      <div class="pair"><div id="doCRAM"></div><div id="doLIRO"></div></div>
-    </div>
-    <div class="card">
-      <h2>Under-water light (PAR) at the littoral sensors, daily mean</h2>
-      <p class="note">µmol m⁻² s⁻¹, averaged over 24 h including night. NEON replaced the sensors in winter 2024 (older units 130/140, low-profile units 170/180), so don't compare levels across that change.</p>
-      <div class="legend"><span><i style="background:var(--s3)"></i>Littoral sensor 1</span><span><i style="background:var(--s7)"></i>Littoral sensor 2</span></div>
-      <div id="parCRAM"></div><div id="parLIRO"></div>
-    </div>
-  </div>
-
-  <div class="grid2">
-    <div class="card">
-      <h2>CO₂ in headspace equilibrated with lake water (all winters)</h2>
-      <p class="note">ppmv in the headspace gas, not converted to dissolved concentration. Mean of replicate samples per visit.</p>
-      <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
-      <div id="co2"></div>
-    </div>
-    <div class="card">
-      <h2>CH₄ in headspace equilibrated with lake water (all winters)</h2>
-      <p class="note">ppmv in the headspace gas. Surface samples. Methane builds up under ice and is released at ice-off.</p>
-      <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span></div>
-      <div id="ch4"></div>
-    </div>
-  </div>
-
+  <section id="references" class="sec">
+  <header class="sechead"><h2>References and data sources</h2></header>
+  <div class="panel refs"><ul>
+    <li id="r-culp">Culpepper et al. (2024). <a href="https://consensus.app/papers/details/w:087c3217-2d81-47ff-8480-92c3bc8edb6f/?utm_source=claude_desktop">Lake ice quality in a warming world</a>. <i>Nature Reviews Earth &amp; Environment</i>.</li>
+    <li>Donini et al. (2026). <a href="https://consensus.app/papers/details/w:58c76870-d966-4bc9-b6a3-31329a77f13a/?utm_source=claude_desktop">Bayesian estimates of ice optical properties for lake ice modeling</a>. <i>Geophysical Research Letters</i>.</li>
+    <li id="r-hampton">Hampton et al. (2017). <a href="https://consensus.app/papers/details/w:b2d6ef49-f1fc-48e8-a586-0cea1a7f37b5/?utm_source=claude_desktop">Ecology under lake ice</a>. <i>Ecology Letters</i>.</li>
+    <li id="r-kratz">Kratz et al. (1997). <a href="https://doi.org/10.1046/j.1365-2427.1997.00149.x">The influence of landscape position on lakes in northern Wisconsin</a>. <i>Freshwater Biology</i> 37, 209–217.</li>
+    <li>Leppäranta (1983). A growth model for black ice, snow ice and snow thickness in subarctic basins. <i>Nordic Hydrology</i>.</li>
+    <li id="r-powers">Powers et al. (2017). <a href="https://consensus.app/papers/details/w:f0a90289-38b5-4454-9dae-cac5914e17d6/?utm_source=claude_desktop">Ice duration drives winter nitrate accumulation in north temperate lakes</a>. <i>Limnology and Oceanography Letters</i>.</li>
+    <li id="r-sharma">Sharma et al. (2019). <a href="https://consensus.app/papers/details/w:c6f82adf-92bc-43cf-8df4-34327eac4e49/?utm_source=claude_desktop">Widespread loss of lake ice around the Northern Hemisphere in a warming world</a>. <i>Nature Climate Change</i>.</li>
+    <li id="r-socha">Socha et al. (2023). <a href="https://doi.org/10.1002/lno.12319">Under-ice plankton community response to snow removal experiment in bog lake</a>. <i>Limnology and Oceanography</i>.</li>
+    <li id="r-turner">Turner (1989). <a href="https://doi.org/10.1146/annurev.es.20.110189.001131">Landscape ecology: the effect of pattern on process</a>. <i>Annual Review of Ecology and Systematics</i> 20, 171–197.</li>
+    <li id="r-webster">Webster et al. (1996). <a href="https://doi.org/10.4319/lo.1996.41.5.0977">The influence of landscape position on lake chemical responses to drought in northern Wisconsin</a>. <i>Limnology and Oceanography</i> 41, 977–984.</li>
+    <li id="r-wey">Weyhenmeyer et al. (2022). <a href="https://consensus.app/papers/details/w:3ffdbfed-8d21-4a92-b955-2ace4e9ae4e4/?utm_source=claude_desktop">Towards critical white ice conditions in lakes under global warming</a>. <i>Nature Communications</i>.</li>
+  </ul><p class="note">Full methods and the complete reference list are in <code>lake_ice_research_ideas.md</code> in the <a href="https://github.com/rendodge/neon-lake-ice">project repository</a>.</p></div>
   <footer>Ice deaths: Minnesota, Wisconsin and Michigan DNR records, news reports and LakeIce.org, with PRISM weather from ACIS. Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature), DP1.20163.001 (algae chemistry), DP1.20093.001 (surface water chemistry), DP1.20002.001 (lakeshore camera images, via PhenoCam), DP1.20275.001 (riparian composition and structure), DP1.20276.001 and DP1.20206.001 (water isotopes, groundwater and lake), DP1.20278.001 (surface water microbe group abundances), DP1.20281.001 and DP1.20282.001 (surface water microbe metagenome and marker gene sequence metadata). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
+  </section>
 </div></div>
 <div id="tip" role="tooltip"></div>
 <script>
@@ -689,7 +962,7 @@ function thickCharts() {
 function whiteCharts() {
   const C = DATA.whiteCal; if (!C || !DATA.white.length) return;
   const N = C.ntl;
-  document.getElementById("whiteNote").innerHTML = `NEON measures only total ice, so the black/white split comes from a simple daily ice model (<code>ice_model.py</code>), driven by UNDE air temperature and the NOAA stations' snowfall and precipitation. <b>Black ice</b> grows from below with cold, slowed by snow insulation. <b>White ice from snow load:</b> heavy snow pushes the ice below water level, so water floods the snow and it freezes. <b>White ice from rain and meltwater:</b> rain and snowmelt soak the snow, or pool on bare ice, where part drains through cracks; when it turns cold again that water refreezes as slush ice or a superimposed layer. Snow on the ice is its own snowpack, built from the stations' daily snowfall. The model runs from each Sentinel-2 ice-on date and was calibrated jointly on the 41 NEON thickness measurements (RMSE ${C.rmse.toFixed(1)} cm, bias ${C.bias > 0 ? "+" : ""}${C.bias.toFixed(1)} cm, r = ${C.r.toFixed(2)}) and on half the winters of NTL-LTER ice cores, which record white and black ice separately on seven lakes 20–30 km away. ${N ? `<b>On the held-out NTL winters</b> (${N.white.n} cores, ${N.winters.n} winters) modelled white ice averages ${N.white.mod_mean.toFixed(1)} cm vs ${N.white.obs_mean.toFixed(1)} cm measured (RMSE ${N.white.rmse.toFixed(1)} cm, r = ${N.white.r.toFixed(2)}), black ice ${N.black.mod_mean.toFixed(1)} vs ${N.black.obs_mean.toFixed(1)} cm (r = ${N.black.r.toFixed(2)}), and the white share ${N.wf.mod_mean.toFixed(2)} vs ${N.wf.obs_mean.toFixed(2)}; across winters, modelled and measured late-winter white ice correlate at r = ${N.winters.white_r.toFixed(2)}. ` : ""}Columns show the split on the day of the season's thickest modelled ice; the % above each column is the white share, and the whisker shows its range across the ${C.n_ensemble} parameter sets that fit about equally well. <b>These white shares are about 2.5× the estimates before the Dec 2026 revision</b>, and run somewhat above what NTL-LTER measured nearby in the same winters (late-winter mean 0.40, model 0.46 on those cores). The 100% winters are an artifact of the high water heat flux melting all the black ice late in the season, so treat values above ~70% with caution.`;
+  document.getElementById("whiteNote").innerHTML = `NEON measures only total ice, so the black/white split comes from a simple daily ice model (<code>ice_model.py</code>), driven by UNDE air temperature and the NOAA stations' snowfall and precipitation. <b>Black ice</b> grows from below with cold, slowed by snow insulation. <b>White ice from snow load:</b> heavy snow pushes the ice below water level, so water floods the snow and it freezes. <b>White ice from rain and meltwater:</b> rain and snowmelt soak the snow, or pool on bare ice, where part drains through cracks; when it turns cold again that water refreezes as slush ice or a superimposed layer. Snow on the ice is its own snowpack, built from the stations' daily snowfall. The model runs from each Sentinel-2 ice-on date and was calibrated jointly on the 41 NEON thickness measurements (RMSE ${C.rmse.toFixed(1)} cm, bias ${C.bias > 0 ? "+" : ""}${C.bias.toFixed(1)} cm, r = ${C.r.toFixed(2)}) and on half the winters of NTL-LTER ice cores, which record white and black ice separately on seven lakes 20–30 km away. ${N ? `<b>On the held-out NTL winters</b> (${N.white.n} cores, ${N.winters.n} winters) modelled white ice averages ${N.white.mod_mean.toFixed(1)} cm vs ${N.white.obs_mean.toFixed(1)} cm measured (RMSE ${N.white.rmse.toFixed(1)} cm, r = ${N.white.r.toFixed(2)}), black ice ${N.black.mod_mean.toFixed(1)} vs ${N.black.obs_mean.toFixed(1)} cm (r = ${N.black.r.toFixed(2)}), and the white share ${N.wf.mod_mean.toFixed(2)} vs ${N.wf.obs_mean.toFixed(2)}; across winters, modelled and measured late-winter white ice correlate at r = ${N.winters.white_r.toFixed(2)}. ` : ""}Columns show the split on the day of the season's thickest modelled ice; the % above each column is the white share, and the whisker shows its range across the ${C.n_ensemble} parameter sets that fit about equally well. <b>These white shares are about 2.5× the estimates before the Dec 2026 revision</b>, and run somewhat above what NTL-LTER measured nearby in the same winters (late-winter mean 0.40, model 0.46 on those cores), but somewhat below what was measured at Little Rock itself in 1984–2000 (see the appendix). The 100% winters are an artifact of the high water heat flux melting all the black ice late in the season, so treat values above ~70% with caution.`;
   for (const site of SITES) {
     const rows = DATA.white.filter(r => r[0] === site).sort((a, b) => a[1] - b[1]);
     const f = frame(document.getElementById("wh" + site), 520, 270, {l: 44, r: 10, t: 30, b: 26});
@@ -827,7 +1100,7 @@ function warmCharts() {
 
   // trend comparison bars
   const B = W.bars, rowH = 19;
-  const h = frame(document.getElementById("warmBars"), 520, 40 + B.length * rowH + 26, {l: 196, r: 16, t: 40, b: 26});
+  const h = frame(document.getElementById("warmBars"), 520, 40 + B.length * rowH + 26, {l: 234, r: 16, t: 40, b: 26});
   el("text", {x: 8, y: 12, class: "title"}, h.svg).textContent = "Winter warming 1951–2026, °C per century";
   el("text", {x: 8, y: 26}, h.svg).textContent = "Bar = trend; whisker = 95% range";
   const hx = lin(-4, 6, h.x0, h.x1);
@@ -900,12 +1173,12 @@ function algaeCharts() {
 function chemCharts() {
   const C = DATA.chem; if (!C) return;
   const units = {DOC: "mg/L", SUVA254: "L/mg-C/m", DIC: "mg/L", NO3: "µg N/L", NH4: "µg N/L", DIN: "µg N/L", TN: "µg/L", TP: "µg/L", TDP: "µg/L", TN_TP: "molar", Fe: "mg/L", Si: "mg/L"};
-  const names = {DOC: "Dissolved organic C", SUVA254: "SUVA254 (DOC aromaticity)", DIC: "Dissolved inorganic C (CO₂ + carbonate)", NO3: "Nitrate + nitrite", NH4: "Ammonium", DIN: "Dissolved inorganic N", TN: "Total N", TP: "Total P", TDP: "Total dissolved P", TN_TP: "TN:TP ratio", Fe: "Iron", Si: "Silica"};
+  const names = {DOC: "Dissolved organic C", SUVA254: "SUVA254 (DOC aromaticity)", DIC: "Dissolved inorganic C (CO₂ + carbonate)", NO3: "Nitrate + nitrite", NH4: "Ammonium", DIN: "Dissolved inorganic N", TN: "Total N", TP: "Total P", TDP: "Total dissolved P", TN_TP: "TN:TP ratio", Fe: "Iron (2023 on)", Si: "Silica (2023 on)"};
   const sp = C.springTP;
-  document.getElementById("chemNote").innerHTML = `Surface samples (0.5 m): taken through the ice in December–March at the buoy station, and at the open-water station in May–October. Each bar is the under-ice median divided by the open-water median, on a log scale; a ratio above 1 means higher under ice. Bars with q < 0.10 after false-discovery-rate correction are solid; the rest are faded. <b>Inorganic nitrogen builds up strongly under the ice</b>: ammonium is about 6–10× higher and nitrate 4–13× higher. Dissolved inorganic carbon (CO₂) is 30–40% higher too, consistent with decomposition continuing while photosynthesis and gas exchange are limited. Late-winter chemistry did <b>not</b> track that winter's ice duration, white ice or snow (${C.lateWinter.n} tests, ${C.lateWinter.p05} with p < 0.05).` + (sp ? ` Spring total P was negatively related to spring phytoplankton C:N (ρ = ${sp.rho.toFixed(2)}, p = ${sp.p.toFixed(3)}). But in a model with both, white ice stays strong and P drops out, so the C:N pattern looks more like light than nutrients (see the card below).` : "") + ` Labs changed (DOC/UV/Fe in 2023–24, P in 2019–21), so long-term trends are discussed in the research doc, not shown here.`;
+  document.getElementById("chemNote").innerHTML = `Surface samples (0.5 m): taken through the ice in December–March at the buoy station, and at the open-water station in May–October. Each bar is the under-ice median divided by the open-water median, on a log scale; a ratio above 1 means higher under ice. Bars with q < 0.10 after false-discovery-rate correction are solid; the rest are faded. <b>Inorganic nitrogen builds up strongly under the ice</b>: ammonium is about 8–11× higher and nitrate 5–14× higher. Readings too low for the lab to detect now count as low values instead of being left out; the conclusion didn't change. Iron and silica use only the newer lab's samples (2023 on), because the older lab couldn't detect many of them. Dissolved inorganic carbon (CO₂) is 30–40% higher too, clearly so only at Little Rock, consistent with decomposition continuing while photosynthesis and gas exchange are limited. Late-winter chemistry did <b>not</b> track that winter's ice duration, white ice or snow (${C.lateWinter.n} tests, ${C.lateWinter.p05} with p < 0.05).` + (sp ? ` Spring total P was negatively related to spring phytoplankton C:N (ρ = ${sp.rho.toFixed(2)}, p = ${sp.p.toFixed(3)}). But in a model with both, white ice stays strong and P drops out, so the C:N pattern looks more like light than nutrients (see the card below).` : "") + ` Labs changed (DOC/UV/Fe in 2023–24, P in 2019–21), so long-term trends are discussed in the research doc, not shown here.`;
   const order = ["NH4", "NO3", "DIN", "DIC", "TN", "Fe", "TN_TP", "TP", "TDP", "DOC", "SUVA254", "Si"];
   const rows = order.flatMap(v => SITES.map(site => C.ratios.find(r => r[0] === site && r[1] === v)).filter(Boolean));
-  const rowH = 15, f = frame(document.getElementById("chemRatios"), 1040, 30 + rows.length * rowH + 30, {l: 230, r: 120, t: 14, b: 30});
+  const rowH = 17, f = frame(document.getElementById("chemRatios"), 1040, 30 + rows.length * rowH + 30, {l: 272, r: 150, t: 14, b: 30});
   const x = v => lin(Math.log10(0.25), Math.log10(16), f.x0, f.x1)(Math.log10(Math.max(0.25, Math.min(16, v))));
   for (const t of [0.25, 0.5, 1, 2, 4, 8, 16]) { el("line", {x1: x(t), x2: x(t), y1: f.y0, y2: f.y1, stroke: t === 1 ? "var(--axis)" : "var(--grid)", "stroke-width": t === 1 ? 1.5 : 1}, f.svg); el("text", {x: x(t), y: f.y1 + 14, "text-anchor": "middle"}, f.svg).textContent = t + "×"; }
   el("text", {x: f.x1, y: f.y1 + 27, "text-anchor": "end"}, f.svg).textContent = "under-ice median ÷ open-water median (log scale)";
@@ -1019,7 +1292,7 @@ function qpcrCharts() {
   for (const [gene, host, title] of [["16S", "qpcr16S", "Bacteria + archaea (16S copies per ng DNA, log scale)"], ["ITS", "qpcrITS", "Fungi (ITS copies per ng DNA, log scale)"]]) {
     const pts = X.qpcr.filter(d => d[3] === gene && d[4] > 0);
     const lv = pts.map(d => Math.log10(d[4])), lo = Math.floor(Math.min(...lv)), hi = Math.ceil(Math.max(...lv));
-    const f = frame(document.getElementById(host), 500, 330, {l: 52, r: 14, t: 62, b: 30});
+    const f = frame(document.getElementById(host), 500, 364, {l: 52, r: 14, t: 96, b: 30});
     el("text", {x: f.x0, y: 14, class: "title"}, f.svg).textContent = title;
     const x = lin(2015.5, 2026, f.x0, f.x1), y = lin(lo, hi, f.y1, f.y0);
     yAxis(f, Array.from({length: hi - lo + 1}, (_, i) => lo + i), y, "", v => v >= 3 ? `10${"⁰¹²³⁴⁵⁶⁷⁸⁹"[v]}` : String(10 ** v));
@@ -1045,10 +1318,10 @@ function qpcrCharts() {
       el("text", {x: x(T0) + 3, y: f.y1 - 20}, f.svg).textContent = k ? "" : "t0";
       const pct = (10 ** b - 1) * 100;
       const st = rf(s, gene), sg = v => `${v >= 0 ? "+" : "−"}${Math.abs(Math.round(v))}%/yr`, pv = p => p < 0.001 ? "p<0.001" : `p ${p.toFixed(p < 0.01 ? 3 : 2)}`;
-      const lx = f.x0 + k * 232;
-      el("text", {x: lx, y: 32, fill: SITE_VAR[s], "font-weight": 600}, f.svg).textContent =
+      const lx = f.x0, ly = 32 + k * 34;
+      el("text", {x: lx, y: ly, fill: SITE_VAR[s], "font-weight": 600}, f.svg).textContent =
         `${s} since t0 ${sg(pct)}, r² ${r2.toFixed(2)}${st ? ", " + pv(st.ols_p) : ""}`;
-      if (st) el("text", {x: lx, y: 47, fill: SITE_VAR[s]}, f.svg).textContent = `revision-adjusted ${sg(st.adj_pct_yr)}, ${pv(st.adj_p)}`;
+      if (st) el("text", {x: lx, y: ly + 16, fill: SITE_VAR[s]}, f.svg).textContent = `revision-adjusted ${sg(st.adj_pct_yr)}, ${pv(st.adj_p)}`;
     });
   }
 }
@@ -1100,6 +1373,171 @@ function phenCharts() {
     for (const k of SITES) for (const d of X.lakes[k] || []) if (d[j] != null) dotsTip(el("circle", {cx: x(d[0]), cy: y(d[j]), r: 4.5, fill: SITE_VAR[k], stroke: "var(--surface-1)", "stroke-width": 1}, f.svg), `<b>${SITE_NAME[k]}</b> · winter ${d[0] - 1}–${String(d[0]).slice(2)}<br>${title} ${day(d[j], d[0])} (Sentinel-2)`);
     el("text", {x: f.x1, y: 14, "text-anchor": "end"}, f.svg).textContent = `dashed: trend, ${per(s.slope, "later", "earlier")} per decade, ${pv(s.p)}`;
   });
+}
+
+// ---------- study area map ----------
+function studyMap() {
+  const M = DATA.studyMap; if (!M) return;
+  const pc = v => Math.round(100 * v) + "%", host = document.getElementById("studyMap"), svg = el("svg", {viewBox: `0 0 ${M.w} ${M.h}`, role: "img", "aria-label": "Map of the study area showing Crampton and Little Rock lakes"}, host);
+  document.getElementById("areaNote").textContent = `Crampton and Little Rock lie ${M.km_apart} km apart in the Northern Highland Lake District, on the Wisconsin–Michigan border. Both are small (${M.lakes.CRAM.ha} and ${M.lakes.LIRO.ha} hectares). The land between and around them is a mosaic of forest (${pc(M.land.forest)}) and wetland (${pc(M.land.wetland)}), dotted with hundreds of lakes, with little development.`;
+  el("image", {href: "assets/study_area_landcover.png", x: 0, y: 0, width: M.w, height: M.h, preserveAspectRatio: "none", opacity: 0.72}, svg);
+  const txt = (x, y, t, c = "mk", a = {}) => { el("text", {x, y, class: c, ...a}, svg).textContent = t; };
+  el("path", {d: M.border, fill: "none", stroke: "#191919", "stroke-width": 1.4, "stroke-dasharray": "7 4"}, svg);
+  for (const n of M.ntl) { el("path", {d: n.path, fill: "#3f7fbf", stroke: "#fff", "stroke-width": 0.8}, svg); }
+  const T = {Trout: [-30, -14, "end"], Sparkling: [11, 1, "start"], Crystal: [13, 9, "start"], "Big Muskellunge": [19, 2, "start"], Allequash: [16, -6, "start"]};
+  for (const n of M.ntl) { const t = T[n.name] || [10, 4, "start"]; txt(n.xy[0] + t[0], n.xy[1] + t[1], n.name, "mk", {"text-anchor": t[2], style: "font-size:13px"}); }
+  for (const p of M.sites) { const [x, y] = p.xy; if (p.kind === "tower") el("path", {d: `M${x},${y - 8}L${x + 7},${y + 6}H${x - 7}Z`, fill: "#191919", stroke: "#fff"}, svg); else el("circle", {cx: x, cy: y, r: 4.5, fill: p.kind === "bog" ? "#6a4ce2" : "#191919", stroke: "#fff"}, svg);
+    const left = p.kind !== "station"; p.kind === "bog" ? txt(x + 20, y + 26, p.name, "mk", {style: "font-size:13px"}) : txt(x + (left ? -11 : 10), y + 4, p.name, "mk", {"text-anchor": left ? "end" : "start"}); }
+  for (const [k, c, dx] of [["CRAM", "var(--s1)", 24], ["LIRO", "var(--s2)", -24]]) { const L = M.lakes[k], [x, y] = L.xy; el("path", {d: L.path, fill: c, stroke: "#fff", "stroke-width": 0.6}, svg); el("circle", {cx: x, cy: y, r: 16, fill: "none", stroke: "#fff", "stroke-width": 6}, svg); el("circle", {cx: x, cy: y, r: 16, fill: "none", stroke: c, "stroke-width": 3.5}, svg); txt(x + dx, y + 6, SITE_NAME[k], "mk big", {"text-anchor": dx < 0 ? "end" : "start"}); }
+  txt(M.w - 14, 20, "MICHIGAN", "mk", {"text-anchor": "end", style: "font-size:13px;letter-spacing:2px"}); txt(M.w - 14, 250, "WISCONSIN", "mk", {"text-anchor": "end", style: "font-size:13px;letter-spacing:2px"});
+  const b = 10 * M.px_per_km, bx = M.w - 20 - b, by = M.h - 18; el("rect", {x: bx - 10, y: by - 24, width: b + 20, height: 34, fill: "#fff", "fill-opacity": 0.85, rx: 4}, svg); el("path", {d: `M${bx},${by - 4}v4h${b}v-4`, fill: "none", stroke: "#191919", "stroke-width": 1.6}, svg); txt(bx + b / 2, by - 8, "10 km", "mk", {"text-anchor": "middle"});
+  const Q = M.loc, g = el("g", {transform: `translate(10,${M.h - Q.h - 10})`}, svg), cp = el("clipPath", {id: "locclip"}, g); el("rect", {x: 0, y: 0, width: Q.w, height: Q.h, rx: 5}, cp);
+  el("rect", {x: 0, y: 0, width: Q.w, height: Q.h, rx: 5, fill: "#dfe9f2"}, g); const h = el("g", {"clip-path": "url(#locclip)"}, g);
+  for (const d of Q.states) el("path", {d, fill: "#f4f3ee", stroke: "#9b9b95", "stroke-width": 0.7}, h); el("path", {d: Q.wi, fill: "#d9d7cb", stroke: "#6d6d68", "stroke-width": 0.9}, h); el("path", {d: Q.lakes, fill: "#a9c9e6", stroke: "#7ba5ca", "stroke-width": 0.5}, h);
+  el("rect", {x: Q.box[0] - 2, y: Q.box[1] - 2, width: Q.box[2] - Q.box[0] + 4, height: Q.box[3] - Q.box[1] + 4, fill: "none", stroke: "#c81e1e", "stroke-width": 2.2}, h); el("rect", {x: 0, y: 0, width: Q.w, height: Q.h, rx: 5, fill: "none", stroke: "#191919"}, g);
+}
+
+// ---------- nitrate vs algal C:N, and nitrifiers ----------
+function ncnCharts() {
+  const X = DATA.ncn; if (!X) return;
+  const T = X.tests.cn, r = v => (v < 0 ? "−" : "+") + Math.abs(v).toFixed(2), p = v => v < 0.001 ? "p < 0.001" : "p = " + v.toFixed(v < 0.01 ? 3 : 2), N = T["all: spring_no3"], L = T["all: late_winter_no3"], W = T["all: white_frac"], Z = T["all: snow_cm"];
+  document.getElementById("ncnNote").innerHTML = `Nitrate builds up under ice in lakes of this region (Powers et al. 2017), so a nitrogen-rich spring could also lower algal C:N. <b>The data don't support that here:</b> spring nitrate is unrelated to C:N (Spearman ${r(N.rho)}, ${p(N.p)}) and late-winter nitrate only weakly (${r(L.rho)}, ${p(L.p)}), while white ice (${r(W.rho)}, ${p(W.p)}) and snow (${r(Z.rho)}, ${p(Z.p)}) still line up after removing the trend over years (right). <b>Caveats:</b> the lakes share their winters, so these p-values are too small: counting each year once, the snow link is −0.71 with p = 0.07. Nitrate can fall within weeks, so one spring sample can miss the supply.`;
+  { const f = frame(document.getElementById("ncnScatter"), 500, 290, {l: 40, r: 14, t: 30, b: 42}), x = lin(-2, 80, f.x0, f.x1), y = lin(0, 30, f.y1, f.y0);
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = "Spring phytoplankton C:N vs spring nitrate";
+    yAxis(f, [0, 10, 20, 30], y, ""); xTicks(f, [0, 20, 40, 60, 80].map(v => [v, String(v)]), x, f.y1);
+    el("text", {x: (f.x0 + f.x1) / 2, y: f.y1 + 34, "text-anchor": "middle"}, f.svg).textContent = "surface nitrate near the algae sample (µg N/L)";
+    for (const [s, yr, no3, lab, cn] of X.rows) { const o = lab === "CSU"; dotsTip(el("circle", {cx: x(no3), cy: y(cn), r: 5, fill: o ? "var(--surface-1)" : SITE_VAR[s], stroke: o ? SITE_VAR[s] : "var(--surface-1)", "stroke-width": o ? 2 : 1}, f.svg), `<b>${SITE_NAME[s]}</b> · spring ${yr}<br>C:N ${cn.toFixed(1)} · nitrate ${no3.toFixed(1)} µg N/L`); el("text", {x: x(no3) + 8, y: y(cn) - 5}, f.svg).textContent = "’" + String(yr).slice(2); } }
+  { const R = [["Snow on land", Z], ["White-ice share", W], ["Ice duration", T["all: ice_duration"]], ["Late-winter nitrate", L], ["Spring nitrate", N]], f = frame(document.getElementById("ncnBars"), 500, 290, {l: 130, r: 14, t: 52, b: 42}), x = lin(-1, 0.5, f.x0, f.x1), h = (f.y1 - f.y0) / R.length;
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = "Correlation with spring C:N";
+    [["as measured", 1], ["after removing the trend over years", 0.4]].forEach(([t, o], i) => { el("rect", {x: 6 + i * 110, y: 26, width: 12, height: 9, fill: "var(--s7)", "fill-opacity": o}, f.svg); el("text", {x: 23 + i * 110, y: 34}, f.svg).textContent = t; });
+    for (const t of [-1, -0.5, 0, 0.5]) { el("line", {x1: x(t), x2: x(t), y1: f.y0, y2: f.y1, stroke: t ? "var(--grid)" : "var(--axis)"}, f.svg); el("text", {x: x(t), y: f.y1 + 15, "text-anchor": "middle"}, f.svg).textContent = t === 0 ? "0" : r(t); }
+    R.forEach(([n, q], i) => { const y = f.y0 + i * h; el("text", {x: f.x0 - 8, y: y + h / 2 + 4, "text-anchor": "end"}, f.svg).textContent = n; [[q, 1], [q.detrended, 0.4]].forEach(([d, o], k) => dotsTip(el("rect", {x: Math.min(x(0), x(d.rho)), y: y + 5 + k * (h - 10) / 2, width: Math.max(1.5, Math.abs(x(d.rho) - x(0))), height: (h - 10) / 2 - 1.5, fill: "var(--s7)", "fill-opacity": o}, f.svg), `<b>${n}</b>${k ? ", trend removed" : ""}<br>Spearman ${r(d.rho)}, ${p(d.p)}, n = ${d.n}`)); });
+    el("text", {x: (f.x0 + f.x1) / 2, y: f.y1 + 34, "text-anchor": "middle"}, f.svg).textContent = "Spearman correlation"; }
+}
+function nifCharts() {
+  const X = DATA.nif; if (!X) return;
+  const pc = v => v >= 0.1 ? v.toFixed(2) + "%" : v > 0 ? v.toFixed(3) + "%" : "0%", D = s => (Date.parse(s) / 864e5);
+  document.getElementById("nifNote").innerHTML = `<i>Nitrosospira</i> turns ammonium into nitrite, the first step in making nitrate. Values are its share of all bacterial and archaeal DNA reads (16S) in NEON's surface samples; the main sequence matches <i>Nitrosospira multiformis</i> at 99.7%. <b>At Little Rock it appears under the ice and nearly vanishes in open water</b> (p < 0.001), and it was higher there than at Crampton in all six mid-winters from 2020 (p = 0.03). Little Rock is also where nitrate rose during every winter from 2018 to 2026. <b>Limits:</b> one sample per winter; DNA shows presence, not activity; the link to nitrate across Little Rock's six winters isn't significant (Spearman +0.54, p = 0.27); and in 2025 nitrate was typical with almost none of it. The 2019 samples had few reads.`;
+  { const f = frame(document.getElementById("nifTime"), 1040, 250, {l: 46, r: 12, t: 30, b: 26}), x = lin(D("2018-09-15"), D("2025-12-31"), f.x0, f.x1), y = lin(0, 1.5, f.y1, f.y0);
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = "Nitrosospira in surface water (% of DNA reads)";
+    for (const [a, b] of X.ice) el("rect", {x: x(D(a)), width: x(Math.min(D(b), D("2025-12-31"))) - x(D(a)), y: f.y0, height: f.y1 - f.y0, fill: "#9dc8f7", "fill-opacity": 0.28}, f.svg);
+    yAxis(f, [0, 0.5, 1, 1.5], y, "", v => v + "%"); xTicks(f, [2019, 2020, 2021, 2022, 2023, 2024, 2025].map(v => [D(v + "-01-01"), String(v)]), x, f.y1);
+    for (const s of SITES) { const q = X.rows.filter(d => d[0] === s); el("polyline", {points: q.map(d => `${x(D(d[1]))},${y(d[2])}`).join(" "), fill: "none", stroke: SITE_VAR[s], "stroke-width": 1.4}, f.svg); for (const d of q) dotsTip(el("circle", {cx: x(D(d[1])), cy: y(d[2]), r: 4.5, fill: SITE_VAR[s], stroke: "var(--surface-1)"}, f.svg), `<b>${SITE_NAME[s]}</b> · ${d[1]}<br>${d[3] ? "under ice" : "open water"}: ${pc(d[2])} of reads${d[4] != null ? `<br>nitrate ${d[4].toFixed(0)} µg N/L` : ""}`); } }
+  const W = X.rows.filter(d => d[3]);
+  { const f = frame(document.getElementById("nifNo3"), 500, 280, {l: 40, r: 14, t: 30, b: 42}), x = lin(-0.04, 1.5, f.x0, f.x1), y = lin(0, 75, f.y1, f.y0);
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = "Same samples under the ice: nitrate (µg N/L)";
+    yAxis(f, [0, 25, 50, 75], y, ""); xTicks(f, [0, 0.5, 1, 1.5].map(v => [v, v + "%"]), x, f.y1); el("text", {x: (f.x0 + f.x1) / 2, y: f.y1 + 34, "text-anchor": "middle"}, f.svg).textContent = "Nitrosospira, % of DNA reads";
+    for (const d of W) if (d[4] != null) dotsTip(el("circle", {cx: x(d[2]), cy: y(d[4]), r: 5, fill: SITE_VAR[d[0]], stroke: "var(--surface-1)"}, f.svg), `<b>${SITE_NAME[d[0]]}</b> · ${d[1]}<br>${pc(d[2])} of reads · nitrate ${d[4].toFixed(0)} µg N/L`); }
+  { const f = frame(document.getElementById("nifSeason"), 500, 280, {l: 46, r: 10, t: 30, b: 42}), V = X.mid, y = lin(0, 1.5, f.y1, f.y0), bw = (f.x1 - f.x0) / V.length;
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = "Mid-winter sample each year: Crampton vs Little Rock";
+    yAxis(f, [0, 0.5, 1, 1.5], y, "", v => v + "%");
+    V.forEach(([w, a, b], i) => { [["CRAM", a], ["LIRO", b]].forEach(([s, v], k) => dotsTip(el("rect", {x: f.x0 + i * bw + 8 + k * (bw - 16) / 2, width: (bw - 16) / 2 - 2, y: Math.min(y(v), f.y1 - 1.5), height: Math.max(1.5, f.y1 - y(v)), fill: SITE_VAR[s]}, f.svg), `<b>${SITE_NAME[s]}</b> · winter ${w}<br>${pc(v)} of reads`)); el("text", {x: f.x0 + (i + 0.5) * bw, y: f.y1 + 16, "text-anchor": "middle"}, f.svg).textContent = w; });
+    el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg); }
+}
+
+// ---------- phytoplankton and invertebrates ----------
+const COMP = ["#2f8f9d", "#6aa84f", "#e0a93b", "#9a6b42", "#b5538f", "#c2572b", "#7a68b8", "#a3a7ad"];
+const compLegend = (id, names, extra = "") => { document.getElementById(id).innerHTML = names.map((n, i) => `<span><i style="background:${COMP[i]};height:9px;width:12px"></i>${n}</span>`).join("") + extra; };
+function stackBar(f, x, w, y, vals, names, head, op = 1) {
+  let b = 0; const body = vals.map((v, i) => [v, i]).filter(d => d[0] >= 0.005).sort((p, q) => q[0] - p[0]).map(([v, i]) => `${names[i]} ${Math.round(100 * v)}%`).join("<br>");
+  vals.forEach((v, i) => { if (v > 0) dotsTip(el("rect", {x, width: w, y: y(100 * (b + v)), height: Math.max(0, y(100 * b) - y(100 * (b + v))), fill: COMP[i], "fill-opacity": op, stroke: "var(--surface-1)", "stroke-width": 0.7}, f.svg), head + "<br>" + body); b += v; });
+}
+function labLine(f, x, text, yTop) { el("line", {x1: x, x2: x, y1: f.y0 - 4, y2: f.y1, stroke: "var(--text-primary)", "stroke-dasharray": "4 3"}, f.svg); if (text) el("text", {x, y: yTop, "text-anchor": "middle"}, f.svg).textContent = text; }
+
+function phyCharts() {
+  const X = DATA.phy; if (!X) return;
+  const S = X.stats, G = X.groups, m = S.mean_share_measured, se = S.by_season_measured, p = v => Math.round(v) + "%", T = S.genus_turnover;
+  compLegend("phyLegend", G, `<span><i style="background:var(--text-secondary);opacity:.4;height:9px;width:12px"></i>Paler bars: volume estimated, not measured</span>`);
+  document.getElementById("phyNote").innerHTML = `Share of algal volume on each sampling date. <b>Crampton</b> is led by golden algae (${p(m.CRAM["Golden algae"])}) and dinoflagellates (${p(m.CRAM.Dinoflagellates)}), with golden algae leading in spring and dinoflagellates in July. <b>Little Rock</b> has more green algae (${p(m.LIRO["Green algae"])}) and cyanobacteria (${p(m.LIRO.Cyanobacteria)}), and cyanobacteria reach ${p(se["LIRO July"].Cyanobacteria)} in July. These averages use only dates when volume was measured (${X.rows.CRAM.filter(d => d[2] === "measured").length} at Crampton, ${X.rows.LIRO.filter(d => d[2] === "measured").length} at Little Rock).`;
+  document.getElementById("phyCaveat").innerHTML = `<b>How far to trust it.</b> Three labs counted the algae in three different units, and only the first measured volume. Later bars are estimated from cell or unit counts and typical cell sizes. Samples from the same lake on the same day differ by ${S.group_bray.replicates_same_day.toFixed(2)} on a 0–1 scale, against ${S.group_bray.different_dates_same_lake.toFixed(2)} between dates, so <b>much of the change is sampling noise</b>. Even within one lab, ${p(100 * T.same_lab)} of genera differ from one year to the next. NEON identified no algae in 2021–2023 while it looked into data quality, and suspended the collection in 2026. There are too few springs here to test links with ice.`;
+  const W = 1040, yrs = [2015, 2016, 2017, 2018, 2019, 2020];
+  for (const k of SITES) { const f = frame(document.getElementById("phy" + k), W, 230, {l: 44, r: 10, t: 38, b: 34}), y = lin(0, 100, f.y1, f.y0), gw = (f.x1 - f.x0) / yrs.length, bw = (gw - 22) / 3, at = {};
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = SITE_NAME[k] + ": % of algal volume";
+    yAxis(f, [0, 25, 50, 75, 100], y, "", v => v + "%");
+    for (const d of X.rows[k]) { const Y = +d[0].slice(0, 4), mo = +d[0].slice(5, 7), s = mo < 7 ? 0 : mo < 8 ? 1 : 2, x = f.x0 + (Y - 2015) * gw + 11 + s * bw;
+      stackBar(f, x + 1.5, bw - 3, y, d.slice(4), G, `<b>${SITE_NAME[k]}, ${d[0]}</b><br>${d[1]} lab, volume ${d[2]}`, d[2] === "measured" ? 1 : 0.5); }
+    yrs.forEach((Y, i) => { ["spring", "July", "Sept"].forEach((t, s) => el("text", {x: f.x0 + i * gw + 11 + (s + 0.5) * bw, y: f.y1 + 14, "text-anchor": "middle"}, f.svg).textContent = t); el("text", {x: f.x0 + (i + 0.5) * gw, y: f.y1 + 29, "text-anchor": "middle", style: "font-weight:600"}, f.svg).textContent = Y; });
+    if (k === "LIRO") el("text", {x: f.x0 + gw, y: (f.y0 + f.y1) / 2, "text-anchor": "middle"}, f.svg).textContent = "not sampled until 2017";
+    labLine(f, f.x0 + 4 * gw, "lab change", 28); labLine(f, f.x0 + 5 * gw + 11 + 2 * bw, "lab change", 28); }
+}
+
+function invCharts() {
+  const X = DATA.inv; if (!X) return;
+  const G = ["Midges", "Other flies", "Mayflies", "Caddisflies", "Segmented worms", "Mites", "Roundworms", "Other"], L = X.share_by_level, pc = v => Math.round(100 * v) + "%";
+  const t = X.turnover_jaccard, D = X.dna, o = X.ostracod_share_of_samples, pub = t["as published (species-level names)"];
+  compLegend("invLegend", G);
+  document.getElementById("invNote").innerHTML = `${X.samples} net-sweep and grab samples with ${X.individuals_identified.toLocaleString("en-US")} identified animals in ${X.families} families. Bars show the average share of animals per sample each year. <b>Midge larvae make up more than half</b> at both lakes. ${pc(L["genus or finer"])} of individuals are identified to genus or finer.`;
+  document.getElementById("invCaveat").innerHTML = `<b>Watch the lab changes (dashed lines).</b> The last one, in September 2021, changed what was counted as well as the names. Ostracods went from ${pc(o.EcoAnalysts)} to ${pc(o.Rhithron)} of samples, so they are left out of these bars. At Crampton, mites jump and roundworms drop right after it, which may be the lab and not the lake. Compare years <b>at genus level or coarser</b>: species names changed more than usual across the switch, genera didn't (below, left). DNA from 30 of the same sweeps (July 2018–2022) found about half the families seen under the microscope, so a missing DNA result says little (below, right). 2026 has only two of the three sampling rounds.`;
+  for (const k of SITES) { const f = frame(document.getElementById("inv" + k), 500, 270, {l: 44, r: 8, t: 42, b: 24}), y = lin(0, 100, f.y1, f.y0), bw = (f.x1 - f.x0) / 12, x = v => f.x0 + (v - 2015) * bw;
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = SITE_NAME[k] + ": % of animals";
+    yAxis(f, [0, 25, 50, 75, 100], y, "", v => v + "%");
+    for (const d of X.composition[k]) stackBar(f, x(d.year) + 1.5, bw - 3, y, G.map(g => d[g]), G, `<b>${SITE_NAME[k]}, ${d.year}</b><br>${d.samples} samples`);
+    for (let v = 2015; v <= 2026; v++) el("text", {x: x(v) + bw / 2, y: f.y1 + 15, "text-anchor": "middle"}, f.svg).textContent = "’" + String(v).slice(2);
+    if (k === "CRAM") labLine(f, x(2016) + bw * 0.42, "lab change", 32);
+    else el("text", {x: x(2016), y: (f.y0 + f.y1) / 2, "text-anchor": "middle"}, f.svg).textContent = "from 2017";
+    labLine(f, x(2021) + bw * 0.67, "lab change", 32); }
+  const pair = (id, title, groups, cols, labs, lo) => { const f = frame(document.getElementById(id), 500, 250, {l: 44, r: 8, t: 46, b: 26}), y = lin(0, 80, f.y1, f.y0), gw = (f.x1 - f.x0) / groups.length, bw = Math.min(62, gw / 2 - 10);
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = title; yAxis(f, [0, 20, 40, 60, 80], y, "", v => v + "%");
+    labs.forEach((l, i) => { el("rect", {x: f.x0 + i * 215, y: 25, width: 12, height: 9, fill: cols[i][0], "fill-opacity": cols[i][1]}, f.svg); el("text", {x: f.x0 + i * 215 + 17, y: 33}, f.svg).textContent = l; });
+    groups.forEach(([n, a, b, extra], i) => { const m = f.x0 + (i + 0.5) * gw; [[a, m - bw - 1], [b, m + 1]].forEach(([v, x], j) => { dotsTip(el("rect", {x, width: bw, y: y(v), height: y(0) - y(v), fill: cols[j][0], "fill-opacity": cols[j][1]}, f.svg), `<b>${n}</b><br>${labs[j]}: ${Math.round(v)}%${extra ? "<br>" + extra : ""}`); el("text", {x: x + bw / 2, y: y(v) - 5, "text-anchor": "middle"}, f.svg).textContent = Math.round(v) + "%"; });
+      el("text", {x: m, y: f.y1 + 16, "text-anchor": "middle"}, f.svg).textContent = n; });
+    el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg); };
+  const P = v => v < 0.001 ? "p < 0.001" : "p = " + v.toFixed(2);
+  pair("invTurn", "Taxa not shared from one year to the next", [["names as published", pub], ["genus", t.genus], ["family", t.family]].map(([n, q]) => [n, 100 * q.within_lab, 100 * q.across_switch, P(q.p)]), [["var(--text-secondary)", 0.55], ["var(--s2)", 1]], ["same lab", "across the 2021 lab change"]);
+  pair("invDna", "Agreement with DNA from the same sweeps, per sample", ["family", "genus"].map(k => [k, 100 * D[k].microscope_taxa_found_by_dna, 100 * D[k].dna_taxa_seen_by_microscope]), [["var(--s7)", 1], ["var(--s7)", 0.45]], ["microscope taxa found by DNA", "DNA taxa seen by microscope"]);
+  const NM = {Nematoda: "Roundworms", Ephemeroptera: "Mayflies", Arachnida: "Mites", Oligochaeta: "Segmented worms", Ostracoda: "Ostracods", Trichoptera: "Caddisflies", Diptera: "Other flies", Bivalvia: "Clams", Odonata: "Dragonflies and damselflies", Gastropoda: "Snails", "Midges (Chironomidae)": "Midges"};
+  const R = Object.entries(X.level_by_group), f = frame(document.getElementById("invLevel"), 1040, 56 + 20 * R.length, {l: 210, r: 10, t: 40, b: 10}), x = lin(0, 100, f.x0, f.x1);
+  el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = "How finely each group is identified (% of individuals; share of all animals in brackets)";
+  const lv = [["genus or finer", 1], ["family, subfamily or tribe", 0.5], ["coarser", 0.18]];
+  lv.forEach(([n, op], i) => { el("rect", {x: f.x0 + i * 190, y: 23, width: 12, height: 9, fill: "var(--s3)", "fill-opacity": op}, f.svg); el("text", {x: f.x0 + i * 190 + 17, y: 31}, f.svg).textContent = n; });
+  R.forEach(([g, r], i) => { const y = f.y0 + 20 * i; let b = 0; const sh = 100 * r.share_of_all;
+    el("text", {x: f.x0 - 8, y: y + 13, "text-anchor": "end"}, f.svg).textContent = `${NM[g] || g} (${sh < 1 ? "<1" : Math.round(sh)}%)`;
+    for (const [n, op] of lv) { const v = 100 * r[n]; if (v > 0) dotsTip(el("rect", {x: x(b), width: x(b + v) - x(b), y: y + 2, height: 15, fill: "var(--s3)", "fill-opacity": op, stroke: "var(--surface-1)"}, f.svg), `<b>${NM[g] || g}</b><br>${lv.map(q => `${q[0]}: ${Math.round(100 * r[q[0]])}%`).join("<br>")}`); b += v; } });
+}
+
+// ---------- ice model vs Little Rock cores ----------
+function lrlCharts() {
+  const X = DATA.lrl; if (!X) return;
+  const S = X.stats, T = S.total.all, W = S.white.all, V = S.same_visits_white, M = S.winter_means_feb_mar, sg = v => (v < 0 ? "−" : "+") + Math.abs(v).toFixed(1);
+  document.getElementById("lrlNote").innerHTML = `NTL-LTER measured white and black ice on Little Rock on ${T.n} visits in ${T.winters} usable winters. These cores were never used to tune the model, and no setting was changed for this test. <b>Total ice:</b> average error ${sg(T.bias)} cm, typical miss ${T.rmse.toFixed(1)} cm, r = ${T.r.toFixed(2)}. <b>White ice:</b> average error ${sg(W.bias)} cm, typical miss ${W.rmse.toFixed(1)} cm, r = ${W.r.toFixed(2)}. The model separates whiter winters from clearer ones (r = ${M.white_r.toFixed(2)} for February–March averages) but <b>runs too low in some of the whitest winters</b>. For white ice it does about as well as cores from neighbouring lakes (typical miss ${V.model.rmse.toFixed(1)} vs ${V.neighbour_lakes.rmse.toFixed(1)} cm on the same visits) and better than assuming an average winter (${V.other_winters.rmse.toFixed(1)} cm). Freeze-up dates weren't recorded here, so they are estimated from three nearby lakes, usually to within about ${Math.round(S.ice_date_rule_error_days.ice_on)} days. A week's error changes average white ice by about 2–3 cm. Winter 1994 is missing because of gaps in the temperature record.`;
+  { const f = frame(document.getElementById("lrlDots"), 500, 300, {l: 44, r: 12, t: 30, b: 40}), x = lin(0, 60, f.x0, f.x1), y = lin(0, 60, f.y1, f.y0), t = [0, 10, 20, 30, 40, 50, 60];
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = "White ice on each visit: model vs measured (cm)";
+    yAxis(f, t, y, ""); xTicks(f, t.map(v => [v, String(v)]), x, f.y1);
+    el("line", {x1: x(0), y1: y(0), x2: x(60), y2: y(60), stroke: "var(--text-secondary)", "stroke-dasharray": "5 4"}, f.svg);
+    el("text", {x: (f.x0 + f.x1) / 2, y: f.y1 + 34, "text-anchor": "middle"}, f.svg).textContent = "measured (dashed line: perfect match)";
+    for (const [d, ot, mt, ow, mw] of X.rows) dotsTip(el("circle", {cx: x(ow), cy: y(mw), r: 4.5, fill: "var(--s2)", "fill-opacity": 0.8, stroke: "var(--surface-1)"}, f.svg), `<b>${d}</b><br>white ice: measured ${ow.toFixed(0)}, model ${mw.toFixed(0)} cm<br>total ice: measured ${ot.toFixed(0)}, model ${mt.toFixed(0)} cm`); }
+  { const f = frame(document.getElementById("lrlBars"), 500, 300, {l: 44, r: 12, t: 30, b: 40}), y = lin(0, 50, f.y1, f.y0), bw = (f.x1 - f.x0) / X.late.length;
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = "White ice by winter, February–March average (cm)";
+    yAxis(f, [0, 10, 20, 30, 40, 50], y, "");
+    X.late.forEach(([w, o, m], i) => { const a = f.x0 + i * bw, tip = `<b>Winter ${w - 1}–${String(w).slice(2)}</b><br>measured ${o.toFixed(0)} cm · model ${m.toFixed(0)} cm`;
+      for (const [k, v, c, op] of [[0, o, "var(--text-secondary)", 0.55], [1, m, "var(--s2)", 1]]) dotsTip(el("rect", {x: a + 3 + k * (bw - 6) / 2, width: (bw - 6) / 2 - 1, y: y(v), height: y(0) - y(v), fill: c, "fill-opacity": op}, f.svg), tip);
+      el("text", {x: a + bw / 2, y: f.y1 + 15, "text-anchor": "middle"}, f.svg).textContent = "’" + String(w).slice(2); });
+    el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg); }
+}
+
+// ---------- algae under the ice ----------
+function uiaCharts() {
+  const X = DATA.uia; if (!X) return;
+  const s = X.stats.log_bv_whiteice, r = v => (v < 0 ? "−" : "+") + Math.abs(v).toFixed(2), yrs = [2019, 2020, 2021];
+  const avg = (w, j) => { const q = X.rows.filter(d => d[1] === w); return q.reduce((a, d) => a + d[j], 0) / q.length; };
+  document.getElementById("uiaNote").innerHTML = `South Sparkling Bog is about 700 m from Little Rock. Snow was left alone in winter 2019 and cleared in 2020 and 2021 (Socha et al. 2023). Average white ice was ${yrs.map(w => avg(w, 2).toFixed(0)).join(", ")} cm and average algal volume ${yrs.map(w => avg(w, 10).toFixed(1)).join(", ")} mm³ per litre in the three winters. Across all ${X.rows.length} dates, more white ice went with less algae (Spearman ${r(s.rho)}, p = ${s.p.toFixed(2)}). <b>Within each winter the link mostly disappears</b> (${r(s.rho_within)}, p = ${s.p_within.toFixed(2)}), so it rests on differences between three winters, which could also come from weather or from the snow clearing itself. It fits the idea that white ice and snow limit algae by blocking light, but doesn't prove it.`;
+  { const f = frame(document.getElementById("uiaBars"), 500, 320, {l: 40, r: 10, t: 62, b: 40}), y = lin(0, 12, f.y1, f.y0), bw = (f.x1 - f.x0) / (X.rows.length + 1.4);
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = "Algal volume on each date (mm³ per litre; numbers: white ice, cm)";
+    yAxis(f, [0, 3, 6, 9, 12], y, ""); const at = {};
+    X.rows.forEach((d, i) => { const a = f.x0 + (i + 0.7 * (d[1] - 2019)) * bw + 3, t = new Date(d[0].slice(0, 10) + "T00:00Z"); let b = 0; (at[d[1]] = at[d[1]] || []).push(a + bw / 2 - 3);
+      const tip = `<b>${t.getUTCDate()} ${MONTHS[t.getUTCMonth()]} ${d[1]}</b><br>algae ${d[10].toFixed(1)} mm³/L (green ${d[6].toFixed(1)}, cyanobacteria ${d[7].toFixed(1)})<br>white ice ${d[2]} cm · black ice ${d[4]} cm · snow ${d[3]} cm<br>light through ice about ${d[5] < 1 ? d[5].toFixed(1) : d[5].toFixed(0)}% (calculated)`;
+      [["var(--s3)", 1], ["var(--s1)", 1], ["var(--s2)", 1], ["var(--text-secondary)", 0.55]].forEach(([c, op], k) => { const v = d[6 + k]; dotsTip(el("rect", {x: a, width: bw - 6, y: y(b + v), height: y(b) - y(b + v), fill: c, "fill-opacity": op}, f.svg), tip); b += v; });
+      el("text", {x: a + bw / 2 - 3, y: y(b) - 4, "text-anchor": "middle"}, f.svg).textContent = Math.round(d[2]);
+      el("text", {x: a + bw / 2 - 3, y: f.y1 + 14, "text-anchor": "middle"}, f.svg).textContent = t.getUTCDate(); el("text", {x: a + bw / 2 - 3, y: f.y1 + 27, "text-anchor": "middle"}, f.svg).textContent = MONTHS[t.getUTCMonth()]; });
+    for (const w of yrs) { const m = at[w].reduce((a, b) => a + b, 0) / at[w].length; el("text", {x: m, y: 34, "text-anchor": "middle", style: "fill:var(--text-primary);font-weight:600"}, f.svg).textContent = w; el("text", {x: m, y: 47, "text-anchor": "middle"}, f.svg).textContent = w === 2019 ? "snow left" : "snow cleared"; }
+    el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg); }
+  { const f = frame(document.getElementById("uiaDots"), 500, 320, {l: 40, r: 12, t: 62, b: 40}), x = lin(-1, 50, f.x0, f.x1), L = Math.log10, y0 = lin(L(0.2), L(15), f.y1, f.y0), y = v => y0(L(v));
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = "Algal volume vs white ice (mm³ per litre, log scale)";
+    yAxis(f, [0.3, 1, 3, 10], y, "", String); xTicks(f, [0, 10, 20, 30, 40, 50].map(v => [v, String(v)]), x, f.y1);
+    el("text", {x: (f.x0 + f.x1) / 2, y: f.y1 + 34, "text-anchor": "middle"}, f.svg).textContent = "white ice (cm)";
+    const C = {2019: "var(--axis)", 2020: "var(--s7)", 2021: "var(--text-primary)"};
+    yrs.forEach((w, i) => { el("circle", {cx: f.x0 + 12 + i * 70, cy: 40, r: 5, fill: C[w]}, f.svg); el("text", {x: f.x0 + 22 + i * 70, y: 44}, f.svg).textContent = w; });
+    for (const d of X.rows) dotsTip(el("circle", {cx: x(d[2]), cy: y(d[10]), r: 5.5, fill: C[d[1]], stroke: "var(--surface-1)"}, f.svg), `<b>${d[0].slice(0, 10)}</b><br>white ice ${d[2]} cm<br>algae ${d[10].toFixed(1)} mm³/L`); }
 }
 
 // ---------- deaths through the ice ----------
@@ -1171,21 +1609,22 @@ function modelParams() {
     ["a<sub>s</sub>, a<sub>r</sub>", `${C.ddf_snow * 1000}, ${C.refreeze * 1000} mm °C⁻¹ d⁻¹`, "snow melt and refreeze rates", "calibrated"],
     ["a<sub>i</sub>", "1.5 mm °C⁻¹ d⁻¹", "ice melt rate", "fixed"],
     ["h₀", "2 cm", "ice thickness on the ice-on date", "fixed"]];
-  document.getElementById("modelParams").innerHTML = `<b style="font-size:13px">Parameters</b> <span class="eqnote" style="display:inline">(calibrated by grid search, jointly against the 41 NEON thickness measurements, RMSE ${C.rmse.toFixed(1)} cm, bias ${C.bias > 0 ? "+" : ""}${C.bias.toFixed(1)} cm, r = ${C.r.toFixed(2)}, and NTL-LTER total and white ice in even winters, RMSE ${C.ntl_total_rmse ? C.ntl_total_rmse.toFixed(1) : "–"} and ${C.ntl_white_rmse ? C.ntl_white_rmse.toFixed(1) : "–"} cm)</span><table class="params"><tr><th>Symbol</th><th>Value</th><th>Meaning</th><th>Source</th></tr>` + rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join("") + `</table>`;
+  document.getElementById("modelParams").innerHTML = `<b style="font-size:15px">Parameters</b> <span class="eqnote" style="display:inline">(calibrated by grid search, jointly against the 41 NEON thickness measurements, RMSE ${C.rmse.toFixed(1)} cm, bias ${C.bias > 0 ? "+" : ""}${C.bias.toFixed(1)} cm, r = ${C.r.toFixed(2)}, and NTL-LTER total and white ice in even winters, RMSE ${C.ntl_total_rmse ? C.ntl_total_rmse.toFixed(1) : "–"} and ${C.ntl_white_rmse ? C.ntl_white_rmse.toFixed(1) : "–"} cm)</span><table class="params"><tr><th>Symbol</th><th>Value</th><th>Meaning</th><th>Source</th></tr>` + rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join("") + `</table>`;
 }
 
 // ---------- land-water coupling ----------
 const DIV = ["#1757ac", "#338ced", "#84b9f3", "#efefef", "#f5a3a3", "#ec4647", "#b52a2b"];
 function lwCharts() {
   const LS = DATA.landscape; if (!LS) return;
-  document.getElementById("lwNote").innerHTML = `<b>1. Water colour vs clarity at the NEON lakes:</b> both are clear, low-colour lakes (DOC about 4.6 mg/L at Crampton, 3.7 at Little Rock). Across 207 paired dates, DOC and UV absorbance explain only 2–8% of the variation in light attenuation (Kd about 0.4–0.55 m⁻¹ from Secchi depth), and nothing within either lake. Colour effects need the browner lakes of the wider district. <b>2. Under-ice light budget (left):</b> the share of incoming light passing through the modelled snow, white ice and black ice in late February–March, using Donini et al. (2026) albedo and attenuation (snow 8.96, white ice 4.35, black ice 0.79 m⁻¹). It ranges from under 1% (Little Rock 2023, Crampton 2020) to about 25% (2024). Day to day it tracks NEON's newer under-ice light sensors (ρ = 0.52–0.83) but not the older ones (ρ ≤ 0.21); the ice model before its Dec 2026 revision matched both better. It predicts spring algal C:N <b>as well as</b> the white-ice share does (ρ = +0.71 vs −0.71, lake means removed), but for 2019–2023 alone both are weak, so the light explanation rests on the two low-snow winters 2024–25. <b>3. District map (right):</b> ${LS.lakes.length} lakes of 5 ha or more (USGS NHD). Each lake gets a <i>hypothesised</i> winter light-limitation index: the unweighted mean of z-scores for water colour (Sentinel-2 summer blue:green ratio; browner = higher), shoreline shelter (NLCD tree cover within 100 m; more shelter keeps snow on the ice) and small fetch (less wind to scour snow). The colour index ranks the known lakes sensibly (Crystal and Sparkling clearest, Crampton browner than Little Rock, matching NEON DOC). It's only weakly tied to wetland cover within 500 m (ρ = −0.09), and the weights are untested. <b>Treat the map as a sampling plan, not a result.</b> Testing it needs under-ice light or ice-quality measurements across contrasting lakes.`;
+  document.getElementById("lwNote").innerHTML = `<b>1. Water colour vs clarity at the NEON lakes:</b> both are clear, low-colour lakes (DOC about 4.6 mg/L at Crampton, 3.7 at Little Rock). Across 207 paired dates, DOC and UV absorbance explain only 2–8% of the variation in light attenuation (Kd about 0.4–0.55 m⁻¹ from Secchi depth), and nothing within either lake. Colour effects need the browner lakes of the wider district. <b>2. Under-ice light budget (left):</b> the share of incoming light passing through the modelled snow, white ice and black ice in late February–March, using Donini et al. (2026) albedo and attenuation (snow 8.96, white ice 4.35, black ice 0.79 m⁻¹). It ranges from under 1% (Little Rock 2023, Crampton 2020) to 20–22% (2024, when the ice was thin and mostly snow-free). <b>The starred 2024 bars leave out about 13–22 March, when both lakes were mostly open water</b>: the model runs from one ice-on to one ice-off date per winter, so it kept ice there, and its ice after the refreeze is also approximate. Clear satellite images showed no such opening in the other winters, though 2022 and 2026 have few images and Crampton has none for 2023. Day to day it tracks NEON's newer under-ice light sensors (ρ = 0.45–0.81) but not the older ones (ρ ≤ 0.21); the ice model before its Dec 2026 revision matched both better. It predicts spring algal C:N <b>as well as</b> the white-ice share does (ρ = +0.71 vs −0.71, lake means removed), but for 2019–2023 alone both are weak, so the light explanation rests on the two low-snow winters 2024–25. <b>3. District map (right):</b> ${LS.lakes.length} lakes of 5 ha or more (USGS NHD). Each lake gets a <i>hypothesised</i> winter light-limitation index: the unweighted mean of z-scores for water colour (Sentinel-2 summer blue:green ratio; browner = higher), shoreline shelter (NLCD tree cover within 100 m; more shelter keeps snow on the ice) and small fetch (less wind to scour snow). The colour index ranks the known lakes sensibly (Crystal and Sparkling clearest, Crampton browner than Little Rock, matching NEON DOC). It's only weakly tied to wetland cover within 500 m (ρ = −0.09), and the weights are untested. <b>Treat the map as a sampling plan, not a result.</b> Testing it needs under-ice light or ice-quality measurements across contrasting lakes.`;
   // left: late-winter light through ice
   const R = LS.light || [], ws = [...new Set(R.map(r => r[1]))].sort();
-  const f = frame(document.getElementById("lightBars"), 520, 300, {l: 46, r: 10, t: 40, b: 30});
+  const f = frame(document.getElementById("lightBars"), 520, 314, {l: 46, r: 10, t: 56, b: 30});
+  el("text", {x: 6, y: 42}, f.svg).textContent = "(log scale; * open-water days left out)";
   el("text", {x: 6, y: 12, class: "title"}, f.svg).textContent = "Light passing through snow + ice, late Feb–Mar (model)";
-  el("text", {x: 6, y: 26}, f.svg).textContent = "% of incoming light reaching the water under the ice (log scale)";
+  el("text", {x: 6, y: 26}, f.svg).textContent = "% of incoming light reaching the water under the ice";
   const yl = lin(Math.log10(0.2), Math.log10(50), f.y1, f.y0), y = v => yl(Math.log10(Math.max(0.2, v)));
-  yAxis(f, [0.2, 0.5, 1, 2, 5, 10, 20, 50], y, "%", v => v + "%");
+  yAxis(f, [0.2, 0.5, 1, 2, 5, 10, 20, 50], y, "", v => v + "%");
   el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
   const band = (f.x1 - f.x0) / ws.length, bw = Math.min(14, band * 0.32);
   ws.forEach((w, k) => {
@@ -1195,8 +1634,9 @@ function lwCharts() {
       const r = R.find(q => q[0] === site && q[1] === w); if (!r) return;
       const x0 = cx + (j ? 1 : -1 - bw), top = y(r[2]), h = f.y1 - top, rr = Math.min(3, h);
       el("path", {d: `M${x0},${f.y1}V${top + rr}Q${x0},${top} ${x0 + rr},${top}H${x0 + bw - rr}Q${x0 + bw},${top} ${x0 + bw},${top + rr}V${f.y1}Z`, fill: SITE_VAR[site]}, f.svg);
+      if (r[3]) el("text", {x: x0 + bw / 2, y: top + 2, "text-anchor": "middle", style: "font-size:19px;font-weight:700;fill:var(--text-primary)"}, f.svg).textContent = "*";
       const hit = el("rect", {x: x0, y: f.y0, width: bw, height: f.y1 - f.y0, fill: "transparent"}, f.svg);
-      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b> · winter ${w - 1}–${String(w).slice(2)}<br>Light through snow + ice, late Feb–Mar: <b>${fmt(r[2], 1)}%</b>`));
+      hit.addEventListener("mousemove", ev => showTip(ev, `<b>${SITE_NAME[site]}</b> · winter ${w - 1}–${String(w).slice(2)}<br>Light through snow + ice, late Feb–Mar: <b>${fmt(r[2], 1)}%</b>${r[3] ? `<br>${r[3]} days left out: lake mostly open, about 13–22 March` : ""}`));
       hit.addEventListener("mouseleave", hideTip);
     });
   });
@@ -1401,6 +1841,13 @@ ripCharts();
 isoCharts();
 qpcrCharts();
 seqChart();
+studyMap();
+ncnCharts();
+nifCharts();
+phyCharts();
+invCharts();
+lrlCharts();
+uiaCharts();
 deathCharts();
 phenCharts();
 ftColumns();
@@ -1410,6 +1857,34 @@ iceTable();
 gasDots("co2", 4, "CO₂ (ppmv)");
 gasDots("ch4", 3, "CH₄ (ppmv)");
 renderWinter();
+
+// ---------- fold long card explanations at a sentence break (text is moved, never changed) ----------
+(function foldNotes() {
+  const KEEP = new Set(["dthCaveat"]), MIN_LEAD = 110, MIN_REST = 140, all = [];   // the ice-safety warning always stays visible
+  const set = (f, open) => { f.rest.hidden = !open; f.btn.textContent = open ? "Show less" : "Read more"; f.btn.setAttribute("aria-expanded", open); };
+  document.querySelectorAll(".card .note").forEach((p, k) => {
+    if (KEEP.has(p.id) || p.closest("details") || p.textContent.length < MIN_LEAD + MIN_REST) return;
+    let seen = 0, cut = null;
+    for (const n of [...p.childNodes]) {
+      const t = n.textContent;
+      if (n.nodeType === 3) {
+        const re = /[.!?:]?[.!?][)”"]?\s+(?=[A-Zδ])/g; let m;
+        while ((m = re.exec(t))) { const at = m.index + m[0].length; if (seen + at >= MIN_LEAD && !/(et al|vs|approx|e\.g|i\.e)\.\s+$/.test(t.slice(0, at))) { cut = [n, at]; break; } }
+        if (!cut && seen >= MIN_LEAD && /^\s+[A-Z]/.test(t) && /[.!?]$/.test((n.previousSibling || {}).textContent || "")) cut = [n, t.match(/^\s+/)[0].length];
+      } else if (seen >= MIN_LEAD && /[.!?]\s+$/.test((n.previousSibling || {}).textContent || "")) cut = [n, -1];
+      if (cut) break;
+      seen += t.length;
+    }
+    if (!cut || p.textContent.length - seen < MIN_REST) return;
+    const first = cut[1] < 0 ? cut[0] : cut[0].splitText(cut[1]), rest = document.createElement("span"), btn = document.createElement("button");
+    rest.className = "rest"; rest.id = "rest" + k; while (first.nextSibling) rest.appendChild(first.nextSibling); rest.prepend(first);
+    btn.className = "morebtn"; btn.type = "button"; btn.setAttribute("aria-controls", rest.id);
+    const h = p.closest(".card").querySelector("h2"); if (h) btn.setAttribute("aria-label", "Read more or less about: " + h.textContent);
+    p.append(rest, btn); const f = {rest, btn}; btn.onclick = () => set(f, rest.hidden); set(f, false); all.push(f);
+  });
+  const b = document.getElementById("openAll"); b.hidden = !all.length;
+  b.onclick = () => { const open = b.getAttribute("aria-pressed") !== "true"; all.forEach(f => set(f, open)); b.setAttribute("aria-pressed", open); b.textContent = open ? "Close all explanations" : "Open all explanations"; };
+})();
 </script>
 </body>
 </html>

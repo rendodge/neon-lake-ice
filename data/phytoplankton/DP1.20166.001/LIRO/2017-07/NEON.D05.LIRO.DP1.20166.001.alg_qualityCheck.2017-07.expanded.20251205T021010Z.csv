@@ -1,0 +1,2 @@
+uid,laboratoryName,domainID,siteID,namedLocation,collectDate,identifiedDate,sampleID,sampleCode,identifiedBy,qcIdentifiedBy,individualCount,qcIndividualCount,enumerationDifference,qcPercentSimilarity,algalAnalysisMethod,dataQF,identificationHistoryID,remarks
+"d8645bca-3bc8-43f7-bdc7-cfeb5ee1050f","Academy of Natural Sciences of Drexel University","D05","LIRO","LIRO.AOS.riparian.point.01","2017-07-19T16:04Z","2017-07-19T16:04Z","LIRO.20170719.EPIXYLON.1",,"DWinter","KManoylov",,,,,,,,"PS species reconciliation = +44%"

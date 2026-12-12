@@ -1,0 +1,143 @@
+{
+ "samples_by_lab": {
+  "Drexel": 54,
+  "EcoAnalysts": 29,
+  "Kociolek": 6
+ },
+ "dates": {
+  "CRAM": 18,
+  "LIRO": 12
+ },
+ "estimate_vs_measured_bray": 0.35,
+ "mean_share_measured": {
+  "CRAM": {
+   "Cyanobacteria": 8.1,
+   "Green algae": 18.2,
+   "Golden algae": 28.6,
+   "Diatoms": 7.8,
+   "Cryptophytes": 7.5,
+   "Dinoflagellates": 27.8,
+   "Raphidophytes": 0.4,
+   "Euglenoids and other": 1.7
+  },
+  "LIRO": {
+   "Cyanobacteria": 29.1,
+   "Green algae": 30.6,
+   "Golden algae": 10.9,
+   "Diatoms": 7.5,
+   "Cryptophytes": 9.0,
+   "Dinoflagellates": 6.4,
+   "Raphidophytes": 0.0,
+   "Euglenoids and other": 6.7
+  }
+ },
+ "by_season_measured": {
+  "CRAM spring": {
+   "Cyanobacteria": 1.0,
+   "Green algae": 27.0,
+   "Golden algae": 39.0,
+   "Diatoms": 17.0,
+   "Cryptophytes": 12.0,
+   "Dinoflagellates": 3.0,
+   "Raphidophytes": 1.0,
+   "Euglenoids and other": 0.0
+  },
+  "CRAM July": {
+   "Cyanobacteria": 14.0,
+   "Green algae": 12.0,
+   "Golden algae": 17.0,
+   "Diatoms": 4.0,
+   "Cryptophytes": 3.0,
+   "Dinoflagellates": 47.0,
+   "Raphidophytes": 0.0,
+   "Euglenoids and other": 3.0
+  },
+  "CRAM September": {
+   "Cyanobacteria": 10.0,
+   "Green algae": 15.0,
+   "Golden algae": 30.0,
+   "Diatoms": 1.0,
+   "Cryptophytes": 7.0,
+   "Dinoflagellates": 35.0,
+   "Raphidophytes": 0.0,
+   "Euglenoids and other": 3.0
+  },
+  "LIRO spring": {
+   "Cyanobacteria": 14.0,
+   "Green algae": 17.0,
+   "Golden algae": 11.0,
+   "Diatoms": 21.0,
+   "Cryptophytes": 7.0,
+   "Dinoflagellates": 17.0,
+   "Raphidophytes": 0.0,
+   "Euglenoids and other": 12.0
+  },
+  "LIRO July": {
+   "Cyanobacteria": 67.0,
+   "Green algae": 7.0,
+   "Golden algae": 14.0,
+   "Diatoms": 1.0,
+   "Cryptophytes": 8.0,
+   "Dinoflagellates": 2.0,
+   "Raphidophytes": 0.0,
+   "Euglenoids and other": 2.0
+  },
+  "LIRO September": {
+   "Cyanobacteria": 7.0,
+   "Green algae": 67.0,
+   "Golden algae": 7.0,
+   "Diatoms": 1.0,
+   "Cryptophytes": 12.0,
+   "Dinoflagellates": 0.0,
+   "Raphidophytes": 0.0,
+   "Euglenoids and other": 6.0
+  }
+ },
+ "top_taxa_measured": {
+  "CRAM": {
+   "Peridinium wisconsinense Eddy": 15.0,
+   "Dinobryon sertularia Ehrenberg": 9.4,
+   "Synura sp.": 8.3,
+   "Dinobryon bavaricum Imhof": 6.9,
+   "Cryptomonas sp.": 6.0,
+   "Peridinium inconspicuum Lemmermann": 5.8,
+   "Peridinium sp.": 4.9,
+   "Merismopedia tenuissima Lemmermann": 4.5,
+   "Chlorophyta sp.": 3.4,
+   "Mougeotia sp.": 3.4
+  },
+  "LIRO": {
+   "Merismopedia tenuissima Lemmermann": 23.6,
+   "Oocystis elliptica W. West": 14.9,
+   "Cryptomonas sp.": 9.0,
+   "Peridinium sp.": 6.0,
+   "Chroococcales sp.": 4.4,
+   "Unknown Algae": 4.4,
+   "Oocystis sp.": 4.0,
+   "Chlorophyta sp.": 3.8,
+   "Asterionella formosa Hassall": 3.4,
+   "Dinobryon divergens Imhof": 2.9
+  }
+ },
+ "soft_genera_per_sample": {
+  "Drexel": 10.5,
+  "EcoAnalysts": 11.0,
+  "Kociolek": 16.5
+ },
+ "unnamed_share_of_cells": {
+  "Drexel": 0.121,
+  "EcoAnalysts": 0.009,
+  "Kociolek": 0.0
+ },
+ "genus_turnover": {
+  "same_lab": 0.71,
+  "n_same": 16,
+  "across_labs": 0.77,
+  "n_across": 8,
+  "p": 0.168
+ },
+ "group_bray": {
+  "replicates_same_day": 0.4,
+  "different_dates_same_lake": 0.58
+ }
+}

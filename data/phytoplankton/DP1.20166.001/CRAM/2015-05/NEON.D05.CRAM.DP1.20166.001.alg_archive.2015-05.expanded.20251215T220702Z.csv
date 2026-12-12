@@ -1,0 +1,5 @@
+uid,laboratoryName,locationID,startDate,endDate,sampleID,sampleCode,preservedID,preservedCode,freezeDriedID,freezeDriedCode,slideID,slideCode,dataQF
+"3bbb64b2-38e1-4a94-ad02-735ca7558243","Academy of Natural Sciences of Drexel University","CRAM.AOS.buoy.c0","2015-05-13","2015-05-13","CRAM.20150513.PHYTOPLANKTON.3",,"CRAM.20150513.PHYTOPLANKTON.3-FRACTION-A",,,,,,
+"3710ec6f-8e1f-4dce-8401-e12b1349614f","Academy of Natural Sciences of Drexel University","CRAM.AOS.buoy.c0","2015-05-13","2015-05-13","CRAM.20150513.PHYTOPLANKTON.3",,,,,,"CRAM.20150513.PHYTOPLANKTON.3 - SLIDE - A",,
+"d88e3505-10ed-4817-af1f-96c52df3a984","Academy of Natural Sciences of Drexel University","CRAM.AOS.littoral2","2015-05-13","2015-05-13","CRAM.20150513.PHYTOPLANKTON.1",,"CRAM.20150513.PHYTOPLANKTON.1-FRACTION-A",,,,"CRAM.20150513.PHYTOPLANKTON.1-SLIDE-A",,
+"28337a9a-6f2e-4050-9f3c-31aa0b989375","Academy of Natural Sciences of Drexel University","CRAM.AOS.littoral1","2015-05-13","2015-05-13","CRAM.20150513.PHYTOPLANKTON.2",,"CRAM.20150513.PHYTOPLANKTON.2-FRACTION-A",,,,"CRAM.20150513.PHYTOPLANKTON.2-SLIDE-A",,

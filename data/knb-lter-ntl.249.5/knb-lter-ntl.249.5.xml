@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml packageId="knb-lter-ntl.249.5"
+  system="https://pasta.edirepository.org"
+  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.1"
+  xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0"
+  xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2"
+  xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd">
+  <access
+    authSystem="https://pasta.edirepository.org/authentication"
+    order="allowFirst" scope="document"
+      system="https://pasta.edirepository.org">
+    <allow>
+      <principal>uid=NTL,o=EDI,dc=edirepository,dc=org</principal>
+      <permission>all</permission>
+    </allow>
+    <allow>
+      <principal>public</principal>
+      <permission>read</permission>
+    </allow>
+  </access>
+  <dataset>
+    <alternateIdentifier
+        system="https://doi.org">doi:10.6073/pasta/a9a588125decfd592a180d674844a3a2</alternateIdentifier><title>Little Rock Lake Experiment at North Temperate Lakes LTER: Snow and Ice Depth 1984 - 2000</title>
+    <creator>
+      <individualName>
+        <givenName>Timothy</givenName>
+        <surName>Kratz</surName>
+      </individualName>
+      <organizationName>University of Wisconsin</organizationName>
+      <address>
+        <deliveryPoint>10810 County Highway N</deliveryPoint>
+        <city>Boulder Junction</city>
+        <administrativeArea>WI</administrativeArea>
+        <postalCode>54512</postalCode>
+        <country>United States</country>
+      </address>
+      <phone
+        phonetype="voice">(715) 356-9494</phone>
+      <phone
+      phonetype="fax">(715) 356-6866</phone>
+      <electronicMailAddress>tkkratz@wisc.edu</electronicMailAddress>
+    </creator>
+    <metadataProvider>
+      <organizationName>North Temperate Lakes LTER</organizationName>
+      <address>
+        <deliveryPoint>Center for Limnology, UW Madison</deliveryPoint>
+        <city>Madison</city>
+        <administrativeArea>WI</administrativeArea>
+        <postalCode>53706</postalCode>
+        <country>United States</country>
+      </address>
+      <electronicMailAddress>infomgr@lter.limnology.wisc.edu</electronicMailAddress>
+    </metadataProvider>
+    <pubDate>2022-12-05</pubDate>
+    <language>english</language>
+    <abstract>
+      <para>The Little Rock Acidification Experiment was a joint project involving the USEPA (Duluth
+				Lab), University of Minnesota-Twin Cities, University of Wisconsin-Superior, University of
+				Wisconsin-Madison, and the Wisconsin Department of Natural Resources. Little Rock Lake is a
+				bi-lobed lake in Vilas County, Wisconsin, USA. In 1983 the lake was divided in half by an
+				impermeable curtain and from 1984-1989 the northern basin of the lake was acidified with
+				sulfuric acid in three two-year stages. The target pHs for 1984-5, 1986-7, and 1988-9 were
+				5.7, 5.2, and 4.7, respectively. Starting in 1990 the lake was allowed to recover naturally
+				with the curtain still in place. Data were collected through 2000. The main objective was to
+				understand the population, community, and ecosystem responses to whole-lake acidification.
+				Funding for this project was provided by the USEPA and NSF. Snow and ice depth are measured
+				during the winter months on the reference and treatment basins of Little Rock Lake. Sampling
+				Frequency: varies - Number of sites: 4 </para>
+    </abstract>
+    <keywordSet>
+      <keyword>ice</keyword>
+      <keyword>snow depth</keyword>
+      <keywordThesaurus>LTER Keywords</keywordThesaurus>
+    </keywordSet>
+    <keywordSet>
+      <keyword>NTL LTER</keyword>
+      <keyword>North Temperate Lakes - LTER</keyword>
+      <keyword>blue ice</keyword>
+      <keyword>ice thickness</keyword>
+      <keyword>lake ice</keyword>
+      <keyword>white ice</keyword>
+      <keywordThesaurus>NTL Keywords</keywordThesaurus>
+    </keywordSet>
+    <intellectualRights>This information is released under the Creative Commons license - Attribution -
+    CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User"
+    herein) is required to cite it appropriately in any publication that results from its use. The
+    Data User should realize that these data may be actively used by others for ongoing research and
+    that coordination may be necessary to prevent duplicate publication. The Data User is urged to
+    contact the authors of these data if any questions about methodology or results occur. Where
+    appropriate, the Data User is encouraged to consider collaboration or co-authorship with the
+    authors. The Data User should realize that misinterpretation of data may occur if used out of
+    context of the original study. While substantial efforts are made to ensure the accuracy of data
+    and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are
+    made available "as is." The Data User should be aware, however, that data are updated
+    periodically and it is the responsibility of the Data User to check for new versions of the
+    data. The data authors and the repository where these data were obtained shall not be liable for
+    damages resulting from any use or misinterpretation of the data. Thank you.</intellectualRights>
+    <licensed>
+      <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+      <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+      <identifier>CC-BY-4.0</identifier>
+    </licensed>
+    <distribution
+      id="10.6073/pasta/a9a588125decfd592a180d674844a3a2" scope="system"
+          system="https://pasta.edirepository.org"><online><url
+        function="information">https://doi.org/10.6073/pasta/a9a588125decfd592a180d674844a3a2</url></online></distribution><coverage>
+      <geographicCoverage>
+        <geographicDescription>Little Rock Lake,Vilas County, WI, USA
+</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-89.707</westBoundingCoordinate>
+          <eastBoundingCoordinate>-89.696</eastBoundingCoordinate>
+          <northBoundingCoordinate>46.001</northBoundingCoordinate>
+          <southBoundingCoordinate>45.994</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>1984-01-04</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2000-03-02</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+    </coverage>
+    <maintenance>
+      <description>
+        <para>completed </para>
+      </description>
+    </maintenance>
+    <contact>
+      <organizationName>NTL LTER</organizationName>
+      <address>
+        <deliveryPoint>680 North Park Street</deliveryPoint>
+        <city>Madison</city>
+        <administrativeArea>WI</administrativeArea>
+        <postalCode>53706</postalCode>
+        <country>United States</country>
+      </address>
+      <electronicMailAddress>ntl.infomgr@gmail.com</electronicMailAddress>
+      <userId
+        directory="https://ror.org">04gq8q482</userId>
+    </contact>
+    
+    <publisher><organizationName>Environmental Data Initiative</organizationName><electronicMailAddress>info@edirepository.org</electronicMailAddress><onlineUrl>https://edirepository.org</onlineUrl><userId
+      directory="https://ror.org">0330j0z60</userId></publisher><pubPlace>Environmental Data Initiative</pubPlace>
+    <methods>
+      <methodStep>
+        <description>
+          <para>Snow and ice depth are measured during the winter months on the reference and
+							treatment basins of Little Rock Lake. </para>
+        </description>
+      </methodStep>
+    </methods>
+    <project>
+      <title>LTREB: Ecological Recovery Following Six Years of Experimental Acidification of Little Rock Lake, Wisconsin</title>
+      <personnel>
+        <individualName>
+          <givenName>Thomas</givenName>
+          <surName>Frost</surName>
+        </individualName>
+        <role>PI</role>
+      </personnel>
+      <award>
+        <funderName>National Science Foundation LTREB </funderName>
+        <awardNumber>9020195</awardNumber>
+        <title>LTREB: Ecological Recovery Following Six Years of Experimental Acidification of Little Rock Lake, Wisconsin</title>
+      </award>
+      <relatedProject>
+        <title>LTREB: Continuing Assessment of Ecological Recovery Following Experimental Acidification of Little Rock Lake, Wisconsin</title>
+        <personnel>
+          <individualName>
+            <givenName>Timothy</givenName>
+            <surName>Kratz</surName>
+          </individualName>
+          <role>PI</role>
+        </personnel>
+        <award>
+          <funderName>National Scienct Foundation LTREB </funderName>
+          <awardNumber>9527669</awardNumber>
+          <title>LTREB: Continuing Assessment of Ecological Recovery Following Experimental Acidification of Little Rock Lake, Wisconsin</title>
+        </award>
+      </relatedProject>
+      <relatedProject>
+        <title>LTREB: Continuing Assessment of Ecological Recovery Following Experimental Acidification of Little Rock Lake, Wisconsin</title>
+        <personnel>
+          <individualName>
+            <givenName>Timothy</givenName>
+            <surName>Kratz</surName>
+          </individualName>
+          <role>PI</role>
+        </personnel>
+        <award>
+          <funderName>National Science Foundation LTREB </funderName>
+          <awardNumber>9815519</awardNumber>
+          <title>LTREB: Continuing Assessment of Ecological Recovery Following Experimental Acidification of Little Rock Lake, Wisconsin</title>
+        </award>
+      </relatedProject>
+    </project>
+    <dataTable
+      id="080141dce972211b3f09e1c2bb322094" scope="document"
+          system="https://pasta.edirepository.org">
+      <entityName>lr_winter</entityName>
+      <entityDescription>Little Rock Lake Experiment: Snow and Ice Depth</entityDescription>
+      <physical>
+        <objectName>lrwinter.csv</objectName>
+        <size
+          unit="bytes">8041</size>
+        <authentication
+              method="MD5">b46c941d0140d1437d3f4daf70270a5f</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>\r\n</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+              <quoteCharacter>"</quoteCharacter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url
+                    function="download">https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/249/5/080141dce972211b3f09e1c2bb322094</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>lakeid</attributeName>
+          <attributeLabel>lake name abbreviation</attributeLabel>
+          <attributeDefinition>lake name abbreviation</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>LR</code>
+                    <definition>Little Rock Lake</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>year4</attributeName>
+          <attributeLabel>year</attributeLabel>
+          <attributeDefinition>year</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalYear</standardUnit>
+              </unit>
+              <precision>1</precision>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>daynum</attributeName>
+          <attributeLabel>day of year</attributeLabel>
+          <attributeDefinition>day of year</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalDay</standardUnit>
+              </unit>
+              <precision>1</precision>
+              <numericDomain>
+                <numberType>real</numberType>
+                <bounds>
+                  <minimum
+                    exclusive="false">1</minimum>
+                  <maximum
+                    exclusive="false">366</maximum>
+                </bounds>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>sampledate</attributeName>
+          <attributeLabel>sample date</attributeLabel>
+          <attributeDefinition>sample date</attributeDefinition>
+          <storageType>date</storageType>
+          <measurementScale>
+            <dateTime>
+              <formatString>YYYY-MM-DD</formatString>
+            </dateTime>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>sta</attributeName>
+          <attributeLabel>station abbreviation</attributeLabel>
+          <attributeDefinition>station abbreviation</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Treatment</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2</code>
+                    <definition>Reference</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>3</code>
+                    <definition>Treatment - Littoral </definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>4</code>
+                    <definition>Reference - Littoral</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>nsnow</attributeName>
+          <attributeLabel>number of snow measurements</attributeLabel>
+          <attributeDefinition>number of snow measurements</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>number</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>avsnow</attributeName>
+          <attributeLabel>average snow depth</attributeLabel>
+          <attributeDefinition>average snow depth</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>sdsnow</attributeName>
+          <attributeLabel>stdev of snow depth</attributeLabel>
+          <attributeDefinition>std deviation of snow depth</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+                <bounds>
+                  <minimum
+                    exclusive="false">0</minimum>
+                  <maximum exclusive="false">250</maximum>
+                </bounds>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>wlevel</attributeName>
+          <attributeLabel>water level below ice</attributeLabel>
+          <attributeDefinition>water level, distance below ice</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>totice</attributeName>
+          <attributeLabel>total ice thickness</attributeLabel>
+          <attributeDefinition>total ice thickness</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>nice</attributeName>
+          <attributeLabel>number of ice measurements</attributeLabel>
+          <attributeDefinition>number of ice measurements</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>number</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>whiteice</attributeName>
+          <attributeLabel>white ice thickness</attributeLabel>
+          <attributeDefinition>white ice thickness</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>blueice</attributeName>
+          <attributeLabel>blue ice thickness</attributeLabel>
+          <attributeDefinition>blue ice thickness</attributeDefinition>
+          <storageType>float</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+      <numberOfRecords>122</numberOfRecords>
+    </dataTable>
+  </dataset>
+</eml:eml>

@@ -1,0 +1,2 @@
+uid,laboratoryName,domainID,siteID,namedLocation,collectDate,identifiedDate,sampleID,sampleCode,identifiedBy,qcIdentifiedBy,individualCount,qcIndividualCount,enumerationDifference,qcPercentSimilarity,algalAnalysisMethod,dataQF,identificationHistoryID,remarks
+"fce5a5ad-c746-4df0-a410-8333ce25c953","Academy of Natural Sciences of Drexel University","D05","CRAM","CRAM.AOS.riparian.point.02","2017-09-14T14:35Z","2017-09-14T14:35Z","CRAM.20170914.EPIXYLON.2",,"DWinter","KManoylov",,,,,,,,"PS species reconciliation = +53%"

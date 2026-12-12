@@ -30,3 +30,10 @@ data/ice_fatalities/private/
 
 # Per-site weather downloads (re-created by fatality_ice.py)
 data/ice_fatalities/raw/weather/
+
+# Full-size camera photos (re-created by make_camera_timelapse.py)
+data/camera/frames/
+
+# Full-size camera videos (over or near the GitHub file limit; small copies are committed)
+assets/camera_timelapse_CRAM.mp4
+assets/camera_timelapse_LIRO.mp4

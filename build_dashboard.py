@@ -413,7 +413,7 @@ _lt = os.path.join("data", "model", "underice_light_index.csv")
 if os.path.exists(_lt):
     _T = pd.read_csv(_lt)
     landscape = landscape or {}
-    landscape["light"] = [[r.site, int(r.winter), round(r.T_ice * 100, 1)] for r in _T.itertuples()]
+    landscape["light"] = [[r.site, int(r.winter), round(r.T_ice * 100, 1), int(r.open_days)] for r in _T.itertuples()]
 # NTL-LTER independent test of the Sentinel-2 method
 ntl = None
 _nv = os.path.join("data", "ntl", "ntl_validation.csv")
@@ -494,7 +494,47 @@ if os.path.exists(os.path.join("data", "ntl32_v10.csv")):
         phen["stats"][k] = {"slope": t[0], "a0": t[1], "lo": t[2], "hi": t[3], "p": _st9.kendalltau(_m.index, _m[c]).pvalue}
         phen["mean"][k] = [[int(y), round(float(v), 1)] for y, v in _m[c].items()]
 
-data = {"phen": phen, "deaths": deaths, "extra": extra, "ntl": ntl, "landscape": landscape, "cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
+# ---- ice model vs Little Rock Lake cores (validate_ice_lrl.py) and under-ice algae (underice_algae.py) ----
+lrl = uia = None
+if os.path.exists(os.path.join("data", "model", "lrl_ice_validation.csv")):
+    _l = pd.read_csv(os.path.join("data", "model", "lrl_ice_validation.csv"))
+    _l = _l[(_l["shift"] == 0)].dropna(subset=["mod_total"])
+    _late = _l[_l["sampledate"].str[5:7].isin(["02", "03"])].groupby("winter")[["obs_white", "mod_white"]].mean()
+    lrl = {"rows": _l[["sampledate", "obs_total", "mod_total", "obs_white", "mod_white"]].round(1).values.tolist(),
+           "late": [[int(w), round(float(r.obs_white), 1), round(float(r.mod_white), 1)] for w, r in _late.iterrows()],
+           "stats": json.load(open(os.path.join("data", "model", "lrl_ice_validation_stats.json")))}
+if os.path.exists(os.path.join("data", "model", "underice_algae_pairs.csv")):
+    _u = pd.read_csv(os.path.join("data", "model", "underice_algae_pairs.csv"))
+    uia = {"rows": _u[["sample_date" if "sample_date" in _u else _u.columns[0], "winter", "whiteice", "avsnow", "blackice", "light_pct", "Green algae", "Cyanobacteria", "Golden algae", "Other", "biovolume"]].values.tolist(),
+           "stats": json.load(open(os.path.join("data", "model", "underice_algae_stats.json")))}
+
+# ---- macroinvertebrates (invert_taxonomy.py) and phytoplankton composition (phytoplankton_composition.py) ----
+inv = phy = None
+if os.path.exists(os.path.join("data", "inverts_tidy", "taxonomy_evaluation.json")):
+    inv = json.load(open(os.path.join("data", "inverts_tidy", "taxonomy_evaluation.json")))
+if os.path.exists(os.path.join("data", "phytoplankton_tidy", "composition.csv")):
+    _c = pd.read_csv(os.path.join("data", "phytoplankton_tidy", "composition.csv"))
+    phy = {"groups": list(_c.columns[5:]), "rows": {s: g.drop(columns="siteID").values.tolist() for s, g in _c.groupby("siteID")},
+           "stats": json.load(open(os.path.join("data", "phytoplankton_tidy", "evaluation.json")))}
+
+# ---- study-area map (study_map.py), nitrate vs C:N (nitrate_vs_algae.py), nitrifiers (nitrifiers.py) ----
+study_map = ncn = nif = None
+if os.path.exists(os.path.join("data", "landscape", "study_map.json")):
+    study_map = json.load(open(os.path.join("data", "landscape", "study_map.json")))
+if os.path.exists(os.path.join("data", "chemistry", "nitrate_vs_algae.csv")):
+    _n = pd.read_csv(os.path.join("data", "chemistry", "nitrate_vs_algae.csv")).dropna(subset=["spring_no3", "CN"])
+    ncn = {"rows": _n[["siteID", "year", "spring_no3", "spring_lab", "CN"]].round(2).values.tolist(), "tests": json.load(open(os.path.join("data", "chemistry", "nitrate_tests.json")))}
+if os.path.exists(os.path.join("data", "microbes_tidy", "nitrifiers.csv")):
+    _m = pd.read_csv(os.path.join("data", "microbes_tidy", "nitrifiers.csv"))
+    _m = _m[_m["depth"] != "c2"]
+    _g = _m.groupby(["siteID", "date"]).agg(v=("nitrosospira", "mean"), ice=("under_ice", "max"), no3=("no3", "mean")).reset_index()
+    _w = _g[_g["ice"] & _g["date"].str[5:7].isin(["01", "02"]) & (_g["date"] >= "2020")].assign(y=lambda d: d["date"].str[:4].astype(int)).pivot_table(index="y", columns="siteID", values="v")
+    _i = pd.read_csv(os.path.join("data", "sentinel2", "ice_dates.csv")).dropna(subset=["ice_on", "ice_off"])
+    nif = {"rows": [[r.siteID, r.date, round(float(r.v), 4), bool(r.ice), None if pd.isna(r.no3) else round(float(r.no3), 1)] for r in _g.itertuples()],
+           "mid": [[int(y), round(float(r.CRAM), 4), round(float(r.LIRO), 4)] for y, r in _w.iterrows()],
+           "ice": _i[(_i["site"] == "LIRO") & (_i["winter"] >= 2019)][["ice_on", "ice_off"]].values.tolist()}
+
+data = {"studyMap": study_map, "ncn": ncn, "nif": nif, "inv": inv, "phy": phy, "lrl": lrl, "uia": uia, "phen": phen, "deaths": deaths, "extra": extra, "ntl": ntl, "landscape": landscape, "cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
 html = open("dashboard_template.html").read().replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":")))
 open("winter_under_ice_dashboard.html", "w").write(html)
 print("wrote winter_under_ice_dashboard.html", round(len(html) / 1024), "KB")

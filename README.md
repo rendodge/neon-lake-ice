@@ -50,18 +50,30 @@ Correlations rest on only 9–10 winters, and the black/white split is modelled,
 | `s1_ice.py` | Sentinel-1 radar backscatter over the lakes → `data/sentinel1/` |
 | `ice_model.py` | Daily black/white ice model, calibrated jointly against NEON total ice and NTL-LTER white/total ice (even winters) → `data/model/` |
 | `validate_ice_ntl.py` | Tests the ice model's black/white split on NTL-LTER ice cores, held-out odd winters (needs the EDI knb-lter-ntl.34 folder in `data/`; downloads the Minocqua GHCN-Daily record if missing) |
+| `validate_ice_lrl.py` | Tests the ice model on Little Rock Lake ice cores, 1984–2000 (needs the EDI knb-lter-ntl.249 and .419 folders in `data/`) |
+| `underice_algae.py` | Under-ice phytoplankton vs white ice, snow and light in South Sparkling Bog, 2019–2021 (needs the EDI knb-lter-ntl.418 and .419 folders in `data/`) |
 | `algae_vs_ice.py` | Screens NEON algae chemistry (C:N, δ¹³C, δ¹⁵N, active chlorophyll) against the preceding winter's ice and climate → `data/algae/` |
+| `nitrate_vs_algae.py` | Tests nitrate against spring algal C:N, and what drives nitrate under the ice → `data/chemistry/` |
+| `download_microbes.py`, `nitrifiers.py` | Bacteria and archaea identified by DNA (NEON DP1.20141.002), and the nitrate-making groups under the ice → `data/microbes_tidy/` |
 | `camera_ice.py` | Daily ice/open-water classification from NEON's lakeshore cameras (PhenoCam), checked against the Sentinel-2 dates → `data/camera/` |
 | `chem_vs_ice.py` | NEON surface water chemistry: under-ice vs open water, links to ice and algal C:N, single-lab trends → `data/chemistry/` |
 | `underice_light.py` | Water clarity vs colour at the NEON lakes; under-ice light budget per winter, checked against NEON PAR |
 | `ntl_test.py` | Independent test of the Sentinel-2 ice method on 5 NTL-LTER lakes (needs the EDI knb-lter-ntl.32 CSV in `data/ntl/`) |
 | `landscape_lakes.py` | District inventory of 1,170 lakes (NHD, NLCD, Sentinel-2 colour) and the winter light-limitation hypothesis index |
 | `download_extra.py` | Riparian structure, groundwater and lake water isotopes, surface-water microbe qPCR and sequencing metadata (NEON) |
+| `download_inverts.py` | Macroinvertebrate microscope counts and DNA metabarcoding (NEON DP1.20120, DP1.20126) → `data/inverts/` |
+| `invert_taxonomy.py` | Checks how detailed and consistent the invertebrate identifications are across labs and against DNA; writes a harmonized genus table → `data/inverts_tidy/` |
+| `backbone_match.py` | Checks every invertebrate name against the GBIF Backbone Taxonomy and the Catalogue of Life → `data/inverts_tidy/backbone_names.csv` |
+| `download_phytoplankton.py` | Algae cell counts and biovolume (NEON DP1.20166) → `data/phytoplankton/` |
+| `phytoplankton_composition.py` | Phytoplankton composition by biovolume, 2015–2020, with lab-change checks → `data/phytoplankton_tidy/` |
+| `phytoplankton_backbone.py` | Checks phytoplankton names against the GBIF backbone and the Catalogue of Life → `data/phytoplankton_tidy/` |
 | `extra_products.py` | Tidies those products; lake vs groundwater isotopes, protocol-aware under-ice qPCR tests, sequencing inventory |
 | `build_ice_fatalities.py` | Lake-ice deaths in MN, WI, MI and ND since 2015 (official DNR tables + news) → `data/ice_fatalities/` |
 | `fatality_sites.py`, `point_weather.py`, `fatality_ice.py` | Location and depth of each ice-death site, gridded weather and estimated freeze-up, and modelled white/black ice on the day → `data/ice_fatalities/` |
 | `fatality_normals.py`, `fatality_warmth.py`, `plot_fatality_ice.py` | Ice and weather before each ice death vs the same lake and date in other winters, with charts → `data/ice_fatalities/` |
 | `make_timelapse.py` | True-colour Sentinel-2 time-lapse videos of each lake → `assets/timelapse_<SITE>.mp4` |
+| `make_camera_timelapse.py` | Daily time-lapse videos from NEON's lakeshore cameras → `assets/camera_timelapse_<SITE>.mp4` |
+| `study_map.py` | Study-area map for the dashboard: land cover, lake outlines, state line and locator → `assets/study_area_landcover.png`, `data/landscape/study_map.json` |
 | `build_dashboard.py` + `dashboard_template.html` | Builds `winter_under_ice_dashboard.html` from all of the above |
 | `lake_ice_research_ideas.md` | Literature review, research ideas, findings and next steps |
 | `neon_data_products_inventory.csv` | All 204 NEON data products, with sites and date ranges |
@@ -103,15 +115,28 @@ The scripts read `~/.neon_token` or `NEON_TOKEN`. **Never commit the token.**
 .venv/bin/python s1_ice.py               # Sentinel-1 backscatter
 .venv/bin/python ice_model.py            # black/white ice model + calibration (needs data/knb-lter-ntl.34.35/)
 .venv/bin/python validate_ice_ntl.py     # held-out test against NTL-LTER white/black ice cores
+.venv/bin/python validate_ice_lrl.py     # test on Little Rock Lake ice cores
+.venv/bin/python underice_algae.py       # under-ice algae vs white ice and light
 .venv/bin/python algae_vs_ice.py         # algae chemistry vs winter conditions
+.venv/bin/python nitrate_vs_algae.py     # nitrate vs algal C:N
+.venv/bin/python download_microbes.py    # bacteria and archaea by DNA
+.venv/bin/python nitrifiers.py           # nitrate-making microbes
+.venv/bin/python make_camera_timelapse.py   # lakeshore camera videos
 .venv/bin/python chem_vs_ice.py          # water chemistry under ice vs open water
 .venv/bin/python camera_ice.py           # lakeshore camera ice dates (downloads ~9,000 PhenoCam images; slow first run)
 .venv/bin/python underice_light.py       # clarity vs colour; under-ice light budget
 .venv/bin/python ntl_test.py             # independent test on NTL-LTER lakes (after adding the EDI CSV)
 .venv/bin/python landscape_lakes.py      # district lake inventory + hypothesis map
 .venv/bin/python download_extra.py       # riparian, isotopes, microbes
+.venv/bin/python download_inverts.py     # macroinvertebrate counts and DNA
+.venv/bin/python invert_taxonomy.py      # taxonomy evaluation and harmonized table
+.venv/bin/python backbone_match.py       # names vs GBIF backbone and Catalogue of Life
+.venv/bin/python download_phytoplankton.py        # algae counts
+.venv/bin/python phytoplankton_composition.py     # composition by date
+.venv/bin/python phytoplankton_backbone.py        # names vs GBIF backbone and Catalogue of Life
 .venv/bin/python extra_products.py       # tidy + stats -> data/extra_tidy/
 .venv/bin/python make_timelapse.py       # Sentinel-2 time-lapse videos
+.venv/bin/python study_map.py            # study-area map
 .venv/bin/python build_dashboard.py      # → winter_under_ice_dashboard.html
 ```
 

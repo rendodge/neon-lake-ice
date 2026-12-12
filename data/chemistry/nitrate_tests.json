@@ -1,0 +1,236 @@
+{
+ "cn": {
+  "all: spring_no3": {
+   "n": 13,
+   "rho": 0.22,
+   "p": 0.471,
+   "detrended": {
+    "n": 13,
+    "rho": -0.01,
+    "p": 0.972
+   }
+  },
+  "all: late_winter_no3": {
+   "n": 14,
+   "rho": -0.3,
+   "p": 0.302,
+   "detrended": {
+    "n": 14,
+    "rho": -0.4,
+    "p": 0.159
+   }
+  },
+  "all: white_frac": {
+   "n": 14,
+   "rho": -0.71,
+   "p": 0.005,
+   "detrended": {
+    "n": 14,
+    "rho": -0.58,
+    "p": 0.029
+   }
+  },
+  "all: ice_duration": {
+   "n": 14,
+   "rho": -0.6,
+   "p": 0.022,
+   "detrended": {
+    "n": 14,
+    "rho": -0.4,
+    "p": 0.159
+   }
+  },
+  "all: snow_cm": {
+   "n": 14,
+   "rho": -0.83,
+   "p": 0.0,
+   "detrended": {
+    "n": 14,
+    "rho": -0.57,
+    "p": 0.032
+   }
+  },
+  "FIU only: spring_no3": {
+   "n": 10,
+   "rho": 0.14,
+   "p": 0.701,
+   "detrended": {
+    "n": 10,
+    "rho": -0.3,
+    "p": 0.405
+   }
+  },
+  "FIU only: late_winter_no3": {
+   "n": 10,
+   "rho": 0.03,
+   "p": 0.934,
+   "detrended": {
+    "n": 10,
+    "rho": -0.37,
+    "p": 0.293
+   }
+  },
+  "FIU only: white_frac": {
+   "n": 10,
+   "rho": -0.72,
+   "p": 0.019,
+   "detrended": {
+    "n": 10,
+    "rho": -0.79,
+    "p": 0.006
+   }
+  },
+  "FIU only: ice_duration": {
+   "n": 10,
+   "rho": -0.62,
+   "p": 0.054,
+   "detrended": {
+    "n": 10,
+    "rho": -0.84,
+    "p": 0.002
+   }
+  },
+  "FIU only: snow_cm": {
+   "n": 10,
+   "rho": -0.66,
+   "p": 0.038,
+   "detrended": {
+    "n": 10,
+    "rho": -0.67,
+    "p": 0.033
+   }
+  }
+ },
+ "drivers": {
+  "all: late_winter_no3 vs ice_duration": {
+   "n": 18,
+   "rho": 0.05,
+   "p": 0.836
+  },
+  "all: spring_no3 vs ice_duration": {
+   "n": 17,
+   "rho": 0.41,
+   "p": 0.103
+  },
+  "all: late_winter_no3 vs days_since_ice_on": {
+   "n": 18,
+   "rho": 0.2,
+   "p": 0.42
+  },
+  "all: late_winter_no3 vs white_frac": {
+   "n": 18,
+   "rho": 0.29,
+   "p": 0.251
+  },
+  "all: spring_no3 vs white_frac": {
+   "n": 17,
+   "rho": 0.14,
+   "p": 0.583
+  },
+  "all: late_winter_no3 vs snow_cm": {
+   "n": 18,
+   "rho": 0.32,
+   "p": 0.202
+  },
+  "all: spring_no3 vs snow_cm": {
+   "n": 17,
+   "rho": 0.15,
+   "p": 0.576
+  },
+  "all: spring_no3 vs days after ice-off": {
+   "n": 17,
+   "rho": -0.29,
+   "p": 0.257
+  },
+  "all: spring_no3 vs late_winter_no3": {
+   "n": 17,
+   "rho": -0.18,
+   "p": 0.485
+  },
+  "FIU only: late_winter_no3 vs ice_duration": {
+   "n": 12,
+   "rho": -0.05,
+   "p": 0.88
+  },
+  "FIU only: spring_no3 vs ice_duration": {
+   "n": 12,
+   "rho": 0.22,
+   "p": 0.499
+  },
+  "FIU only: late_winter_no3 vs days_since_ice_on": {
+   "n": 12,
+   "rho": 0.13,
+   "p": 0.688
+  },
+  "FIU only: late_winter_no3 vs white_frac": {
+   "n": 12,
+   "rho": 0.21,
+   "p": 0.513
+  },
+  "FIU only: spring_no3 vs white_frac": {
+   "n": 12,
+   "rho": 0.18,
+   "p": 0.572
+  },
+  "FIU only: late_winter_no3 vs snow_cm": {
+   "n": 12,
+   "rho": 0.15,
+   "p": 0.649
+  },
+  "FIU only: spring_no3 vs snow_cm": {
+   "n": 12,
+   "rho": 0.24,
+   "p": 0.443
+  },
+  "FIU only: spring_no3 vs days after ice-off": {
+   "n": 12,
+   "rho": 0.25,
+   "p": 0.43
+  },
+  "FIU only: spring_no3 vs late_winter_no3": {
+   "n": 12,
+   "rho": -0.05,
+   "p": 0.88
+  }
+ },
+ "buildup": {
+  "CRAM": {
+   "winters": 9,
+   "rising": 6,
+   "median_ug_per_L_per_day": 0.01
+  },
+  "LIRO": {
+   "winters": 9,
+   "rising": 9,
+   "median_ug_per_L_per_day": 0.52
+  }
+ },
+ "monthly_median_FIU": {
+  "CRAM": {
+   "1": 29.7,
+   "2": 9.8,
+   "3": 11.9,
+   "4": 7.9,
+   "5": 9.6,
+   "6": 4.4,
+   "7": 0.6,
+   "8": 1.5,
+   "9": 0.6,
+   "10": 1.1,
+   "11": 3.8
+  },
+  "LIRO": {
+   "1": 15.8,
+   "2": 30.0,
+   "3": 52.2,
+   "4": 20.0,
+   "5": 7.5,
+   "6": 1.5,
+   "7": 0.8,
+   "8": 1.1,
+   "9": 0.5,
+   "10": 2.5,
+   "11": 10.6
+  }
+ }
+}
