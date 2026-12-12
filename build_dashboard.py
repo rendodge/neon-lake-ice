@@ -233,7 +233,14 @@ if os.path.exists(os.path.join(MD, "ice_model_summary.csv")):
             rr = _st.linregress(g[xc].astype(float), 100 * g["white_frac_at_max"].astype(float))
             ice_fits[f"{key}|{site}"] = {"b": rr.slope, "a0": rr.intercept, "r": rr.rvalue, "p": rr.pvalue, "n": len(g)}
     white_cal = _json.load(open(os.path.join(MD, "ice_model_calibration.json")))
-    white_cal = {k: white_cal[k] for k in ("rho_s", "h_air", "f_w", "drain", "rmse", "bias", "r", "n_ensemble", "snow_ratio")}
+    white_cal = {k: white_cal.get(k) for k in ("rho_s", "h_air", "f_w", "drain", "f_keep", "refreeze", "ddf_snow", "rmse", "bias", "r",
+                                              "n_ensemble", "snow_ratio", "ntl_total_rmse", "ntl_white_rmse")}
+    _nv = os.path.join(MD, "ntl_ice_validation_stats.json")
+    if os.path.exists(_nv):   # held-out NTL-LTER winters (validate_ice_ntl.py)
+        _h = _json.load(open(_nv))["runs"].get("minocqua+offset [held-out]")
+        if _h:
+            white_cal["ntl"] = {k: {kk: round(_h[k][kk], 3) for kk in ("n", "bias", "rmse", "r", "obs_mean", "mod_mean")}
+                                for k in ("total", "white", "black", "snow", "wf")} | {"winters": _h["winters"]}
 
 # ---- long-term freeze-thaw days at Minocqua (NOAA COOP, since 1903) ----
 ft_long, ft_long_stats = [], None

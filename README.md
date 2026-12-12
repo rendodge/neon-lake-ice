@@ -48,7 +48,8 @@ Correlations rest on only 9–10 winters, and the black/white split is modelled,
 | `fetch_nclimgrid.py` | Downloads NOAA nClimGrid-Daily county averages (homogenized daily temperature) from AWS |
 | `s2_ice.py` | Sentinel-2 lake outlines, per-scene ice classification and ice-on/off dates → `data/sentinel2/` |
 | `s1_ice.py` | Sentinel-1 radar backscatter over the lakes → `data/sentinel1/` |
-| `ice_model.py` | Daily black/white ice model, calibrated against NEON thickness → `data/model/` |
+| `ice_model.py` | Daily black/white ice model, calibrated jointly against NEON total ice and NTL-LTER white/total ice (even winters) → `data/model/` |
+| `validate_ice_ntl.py` | Tests the ice model's black/white split on NTL-LTER ice cores, held-out odd winters (needs the EDI knb-lter-ntl.34 folder in `data/`; downloads the Minocqua GHCN-Daily record if missing) |
 | `algae_vs_ice.py` | Screens NEON algae chemistry (C:N, δ¹³C, δ¹⁵N, active chlorophyll) against the preceding winter's ice and climate → `data/algae/` |
 | `camera_ice.py` | Daily ice/open-water classification from NEON's lakeshore cameras (PhenoCam), checked against the Sentinel-2 dates → `data/camera/` |
 | `chem_vs_ice.py` | NEON surface water chemistry: under-ice vs open water, links to ice and algal C:N, single-lab trends → `data/chemistry/` |
@@ -97,7 +98,8 @@ The scripts read `~/.neon_token` or `NEON_TOKEN`. **Never commit the token.**
 .venv/bin/python tidy_winter.py          # tidy tables
 .venv/bin/python s2_ice.py               # Sentinel-2 ice dates (slow on first run; cached afterwards)
 .venv/bin/python s1_ice.py               # Sentinel-1 backscatter
-.venv/bin/python ice_model.py            # black/white ice model + calibration
+.venv/bin/python ice_model.py            # black/white ice model + calibration (needs data/knb-lter-ntl.34.35/)
+.venv/bin/python validate_ice_ntl.py     # held-out test against NTL-LTER white/black ice cores
 .venv/bin/python algae_vs_ice.py         # algae chemistry vs winter conditions
 .venv/bin/python chem_vs_ice.py          # water chemistry under ice vs open water
 .venv/bin/python camera_ice.py           # lakeshore camera ice dates (downloads ~9,000 PhenoCam images; slow first run)

@@ -1,0 +1,781 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml packageId="knb-lter-ntl.34.35"
+  system="https://pasta.edirepository.org"
+  xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0"
+  xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd">
+   <access
+    authSystem="https://pasta.edirepository.org/authentication"
+    order="allowFirst" scope="document"
+      system="https://pasta.edirepository.org">
+      <allow>
+         <principal>uid=NTL,o=EDI,dc=edirepository,dc=org</principal>
+         <permission>all</permission>
+      </allow>
+      <allow>
+         <principal>public</principal>
+         <permission>read</permission>
+      </allow>
+   </access>
+   <dataset>
+      <alternateIdentifier
+        system="https://doi.org">doi:10.6073/pasta/dfce790f1e3d0f0a250be7542e43c3d7</alternateIdentifier><title>North Temperate Lakes LTER: Snow and Ice Depth 1982 - current</title>
+      <creator>
+         <individualName>
+            <givenName>John</givenName>
+            <givenName>J</givenName>
+            <surName>Magnuson</surName>
+         </individualName>
+         <organizationName>University of Wisconsin-Madison</organizationName>
+         <electronicMailAddress>john.magnuson@wisc.edu</electronicMailAddress>
+         <userId
+        directory="https://orcid.org">0000-0001-5612-8765</userId>
+      </creator>
+      <creator>
+         <individualName>
+            <givenName>Stephen</givenName>
+            <givenName>R</givenName>
+            <surName>Carpenter</surName>
+         </individualName>
+         <organizationName>University of Wisconsin-Madison</organizationName>
+         <electronicMailAddress>steve.carpenter@wisc.edu</electronicMailAddress>
+         <userId
+        directory="https://orcid.org">0000-0001-8097-8700</userId>
+      </creator>
+      <creator>
+         <individualName>
+            <givenName>Emily</givenName>
+            <givenName>H</givenName>
+            <surName>Stanley</surName>
+         </individualName>
+         <organizationName>University of Wisconsin-Madison</organizationName>
+         <electronicMailAddress>ehstanley@wisc.edu</electronicMailAddress>
+         <userId
+      directory="https://orcid.org">0000-0003-4922-8121</userId>
+      </creator>
+      <metadataProvider>
+         <individualName>
+            <givenName>NTL</givenName>
+            <surName>Information Manager</surName>
+         </individualName>
+         <organizationName>University of Wisconsin-Madison</organizationName>
+         <address>
+            <deliveryPoint>680 North Park Street</deliveryPoint>
+            <city>Madison</city>
+            <administrativeArea>WI</administrativeArea>
+            <postalCode>53706</postalCode>
+            <country>United States</country>
+         </address>
+         <electronicMailAddress>ntl.infomgr@gmail.com</electronicMailAddress>
+      </metadataProvider>
+      <pubDate>2026-05-04</pubDate>
+      <abstract>
+         <para>Snow and ice depth are measured during the winter months on the eleven primary lakes (Allequash, Big Muskellunge, Crystal, Sparkling, Trout lakes, unnamed lakes 27-02 [Crystal Bog] and 12-15 [Trout Bog], Fish, Mendota, Monona and Wingra). 10 snow depth measurements are taken in a circle around the sampling location and averaged to single measurement. Sampling Frequency: every 6 weeks during ice-covered season in the north and typically once during the winter in the south. Number of sites: 11.</para>
+      </abstract>
+      <keywordSet>
+         <keyword>physical limnology</keyword>
+         <keyword>NTL Core Datasets</keyword>
+      </keywordSet>
+      <keywordSet>
+         <keyword>ice</keyword>
+         <keyword>snow</keyword>
+         <keyword>snow depth</keyword>
+         <keywordThesaurus>LTER Controlled Vocabulary</keywordThesaurus>
+      </keywordSet>
+      <intellectualRights>This information is released under the Creative Commons license - Attribution - CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User" herein) is required to cite it appropriately in any publication that results from its use. The Data User should realize that these data may be actively used by others for ongoing research and that coordination may be necessary to prevent duplicate publication. The Data User is urged to contact the authors of these data if any questions about methodology or results occur. Where appropriate, the Data User is encouraged to consider collaboration or co-authorship with the authors. The Data User should realize that misinterpretation of data may occur if used out of context of the original study. While substantial efforts are made to ensure the accuracy of data and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are made available "as is." The Data User should be aware, however, that data are updated periodically and it is the responsibility of the Data User to check for new versions of the data. The data authors and the repository where these data were obtained shall not be liable for damages resulting from any use or misinterpretation of the data. Thank you.</intellectualRights>
+      <distribution
+      id="10.6073/pasta/dfce790f1e3d0f0a250be7542e43c3d7" scope="system"
+          system="https://pasta.edirepository.org"><online><url
+        function="information">https://doi.org/10.6073/pasta/dfce790f1e3d0f0a250be7542e43c3d7</url></online></distribution><coverage>
+         <geographicCoverage>
+            <geographicDescription>Allequash Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6458</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6124</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.0481</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0252</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Big Muskellunge Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6335</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.5935</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.0273</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0051</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Crystal Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6191</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6082</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.0047</northBoundingCoordinate>
+               <southBoundingCoordinate>45.9989</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Sparkling Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.7045</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6945</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.0158</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0024</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Trout Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.7038</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6464</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.079</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0131</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Crystal Bog</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6068</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6057</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.008</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0071</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Trout Bog</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6869</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6854</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.0417</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0407</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Fish Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6622</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6439</eastBoundingCoordinate>
+               <northBoundingCoordinate>43.2922</northBoundingCoordinate>
+               <southBoundingCoordinate>43.2821</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Lake Mendota</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.4837</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.3673</eastBoundingCoordinate>
+               <northBoundingCoordinate>43.146</northBoundingCoordinate>
+               <southBoundingCoordinate>43.0766</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Lake Monona</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.4001</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.3251</eastBoundingCoordinate>
+               <northBoundingCoordinate>43.0905</northBoundingCoordinate>
+               <southBoundingCoordinate>43.0451</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Lake Wingra</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.4317</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.4046</eastBoundingCoordinate>
+               <northBoundingCoordinate>43.0581</northBoundingCoordinate>
+               <southBoundingCoordinate>43.0487</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <temporalCoverage>
+            <rangeOfDates>
+               <beginDate>
+                  <calendarDate>1982-01-01</calendarDate>
+               </beginDate>
+               <endDate>
+                  <calendarDate>2026-03-01</calendarDate>
+               </endDate>
+            </rangeOfDates>
+         </temporalCoverage>
+      </coverage>
+      <maintenance>
+         <description>
+            <para>ongoing</para>
+         </description>
+      </maintenance>
+      <contact>
+         <organizationName>NTL LTER</organizationName>
+         <address>
+            <deliveryPoint>680 North Park Street</deliveryPoint>
+            <city>Madison</city>
+            <administrativeArea>WI</administrativeArea>
+            <postalCode>53706</postalCode>
+            <country>United States</country>
+         </address>
+         <electronicMailAddress>ntl.infomgr@gmail.com</electronicMailAddress>
+         <userId
+        directory="https://ror.org/">04gq8q482</userId>
+      </contact>
+      <publisher>
+         <organizationName>Environmental Data Initiative</organizationName>
+         <electronicMailAddress>info@edirepository.org</electronicMailAddress>
+         <onlineUrl>https://edirepository.org</onlineUrl>
+         <userId
+      directory="https://ror.org">0330j0z60</userId>
+      </publisher>
+      <pubPlace>Environmental Data Initiative</pubPlace>
+      <methods>
+         <methodStep>
+            <description>
+               <para>see abstract</para>
+            </description>
+         </methodStep>
+      </methods>
+      <project>
+         <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1980</title>
+         <personnel>
+            <individualName>
+               <givenName>John</givenName>
+               <givenName>J</givenName>
+               <surName>Magnuson</surName>
+            </individualName>
+            <organizationName>University of Wisconsin-Madison</organizationName>
+            <role>PI</role>
+         </personnel>
+         <award>
+            <funderName>National Science Foundation LTER</funderName>
+            <awardNumber>LTER 8012313</awardNumber>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+         </award>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1986</title>
+            <personnel>
+               <individualName>
+                  <givenName>John</givenName>
+                  <givenName>J</givenName>
+                  <surName>Magnuson</surName>
+               </individualName>
+               <organizationName>University of Wisconsin-Madison</organizationName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 8514330</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1991</title>
+            <personnel>
+               <individualName>
+                  <givenName>John</givenName>
+                  <givenName>J</givenName>
+                  <surName>Magnuson</surName>
+               </individualName>
+               <organizationName>University of Wisconsin-Madison</organizationName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 9011660</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1996</title>
+            <personnel>
+               <individualName>
+                  <givenName>Stephen</givenName>
+                  <givenName>R</givenName>
+                  <surName>Carpenter</surName>
+               </individualName>
+               <organizationName>University of Wisconsin-Madison</organizationName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 9632853</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2002</title>
+            <personnel>
+               <individualName>
+                  <givenName>Stephen</givenName>
+                  <givenName>R</givenName>
+                  <surName>Carpenter</surName>
+               </individualName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 0217533</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2008</title>
+            <personnel>
+               <individualName>
+                  <givenName>Emily</givenName>
+                  <givenName>H</givenName>
+                  <surName>Stanley</surName>
+               </individualName>
+               <organizationName>University of Wisconsin-Madison</organizationName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 0822700</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2014</title>
+            <personnel>
+               <individualName>
+                  <givenName>Emily</givenName>
+                  <givenName>H</givenName>
+                  <surName>Stanley</surName>
+               </individualName>
+               <organizationName>University of Wisconsin-Madison</organizationName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 1440297</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2021</title>
+            <personnel>
+               <individualName>
+                  <givenName>Emily</givenName>
+                  <givenName>H</givenName>
+                  <surName>Stanley</surName>
+               </individualName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 2025928</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+      </project>
+      <dataTable
+      id="9be297624fc843fbd41f29b161150946" scope="document"
+          system="https://pasta.edirepository.org">
+         <entityName>North Temperate Lakes LTER: Snow and Ice Depth</entityName>
+         <entityDescription>Snow and ice depth for primary study lakes</entityDescription>
+         <physical>
+            <objectName>ntl34_v10.csv</objectName>
+            <size
+          unit="byte">49749</size>
+            <authentication
+              method="MD5">8b4d8dd7207a04104e7877d7d81cc592</authentication>
+            <dataFormat>
+               <textFormat>
+                  <numHeaderLines>1</numHeaderLines>
+                  <recordDelimiter>\r\n</recordDelimiter>
+                  <attributeOrientation>column</attributeOrientation>
+                  <simpleDelimited>
+                     <fieldDelimiter>,</fieldDelimiter>
+                     <quoteCharacter>"</quoteCharacter>
+                  </simpleDelimited>
+               </textFormat>
+            </dataFormat>
+            <distribution>
+               <online>
+                  <url
+          function="download">https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/34/35/9be297624fc843fbd41f29b161150946</url>
+               </online>
+            </distribution>
+         </physical>
+         <attributeList>
+            <attribute
+          id="47361db3-4263-4e36-b29a-fad0a20b6bce">
+               <attributeName>lakeid</attributeName>
+               <attributeDefinition>lake name abbreviation</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain>
+                           <codeDefinition>
+                              <code>AL</code>
+                              <definition>Allequash Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>BM</code>
+                              <definition>Big Muskellunge Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>CB</code>
+                              <definition>Bog 27-2 (Crystal Bog)</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>CR</code>
+                              <definition>Crystal Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>FI</code>
+                              <definition>Fish Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>KE</code>
+                              <definition>Kegonsa</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>ME</code>
+                              <definition>Lake Mendota</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>MO</code>
+                              <definition>Lake Monona</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>SP</code>
+                              <definition>Sparkling Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>TB</code>
+                              <definition>Bog 12-15 (Trout Bog)</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>TR</code>
+                              <definition>Trout Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>WA</code>
+                              <definition>Waubesa</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>WI</code>
+                              <definition>Lake Wingra</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                    id="53c48e92-a221-4912-9289-1d970bc6c54f">
+               <attributeName>year4</attributeName>
+               <attributeDefinition>year</attributeDefinition>
+               <storageType>float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>nominalYear</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>natural</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">1982</minimum>
+                           <maximum
+              exclusive="false">2020</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Year">http://qudt.org/vocab/unit/YR</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+                    id="d8facd84-582c-487a-b9fd-02a11b4ea97a">
+               <attributeName>daynum</attributeName>
+               <attributeDefinition>day of year</attributeDefinition>
+               <storageType>float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>nominalDay</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>natural</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">3</minimum>
+                           <maximum
+              exclusive="false">335</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Day">http://qudt.org/vocab/unit/DAY</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+          id="a8dba262-baba-47f5-86ed-81ba255bd1c2">
+               <attributeName>sampledate</attributeName>
+               <attributeDefinition>sample date</attributeDefinition>
+               <storageType>date</storageType>
+               <measurementScale>
+                  <dateTime>
+                     <formatString>YYYY-MM-DD</formatString>
+                  </dateTime>
+               </measurementScale>
+            </attribute>
+            <attribute
+          id="65bc6494-23e4-4a96-9e9f-c92e75ac53fa">
+               <attributeName>sta</attributeName>
+               <attributeDefinition>station number</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <textDomain>
+                           <definition>text</definition>
+                        </textDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                    id="126b2c0c-de8d-4312-85b6-b8317dc985c8">
+               <attributeName>nsnow</attributeName>
+               <attributeDefinition>number of snow measurements</attributeDefinition>
+               <storageType>float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>number</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>whole</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">0</minimum>
+                           <maximum
+              exclusive="false">10</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Number">http://qudt.org/vocab/unit/NUM</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+                    id="72739c2a-8fde-49d3-aa76-f7de18f794c0">
+               <attributeName>avsnow</attributeName>
+               <attributeDefinition>average snow depth</attributeDefinition>
+               <storageType>float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>centimeter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">0</minimum>
+                           <maximum
+              exclusive="false">58.8</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Centimetre">http://qudt.org/vocab/unit/CentiM</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+                    id="06bfb340-9c71-432a-8408-59d65fd09959">
+               <attributeName>sdsnow</attributeName>
+               <attributeDefinition>std deviation of snow depth</attributeDefinition>
+               <storageType>float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>centimeter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">0</minimum>
+                           <maximum
+              exclusive="false">6.7</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Centimetre">http://qudt.org/vocab/unit/CentiM</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+                    id="a1de069b-dba1-4f98-ae5c-42f4f1f6b1e8">
+               <attributeName>wlevel</attributeName>
+               <attributeDefinition>water level distance below ice</attributeDefinition>
+               <storageType>float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>centimeter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">-15</minimum>
+                           <maximum
+              exclusive="false">10</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Centimetre">http://qudt.org/vocab/unit/CentiM</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+                    id="9a17fb81-ec96-45c5-a00d-2d5c4743af8a">
+               <attributeName>totice</attributeName>
+               <attributeDefinition>total ice thickness</attributeDefinition>
+               <storageType>float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>centimeter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">0</minimum>
+                           <maximum
+              exclusive="false">78</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Centimetre">http://qudt.org/vocab/unit/CentiM</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+                    id="db158ee3-d476-4568-8f92-09ff53be2209">
+               <attributeName>nice</attributeName>
+               <attributeDefinition>number of ice measurements</attributeDefinition>
+               <storageType>float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>number</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>natural</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">1</minimum>
+                           <maximum
+              exclusive="false">4</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Number">http://qudt.org/vocab/unit/NUM</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+                    id="b28a94e5-ab99-45d2-9009-eeebe9c8e1d3">
+               <attributeName>whiteice</attributeName>
+               <attributeDefinition>white ice thickness</attributeDefinition>
+               <storageType>float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>centimeter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">0</minimum>
+                           <maximum
+              exclusive="false">60</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Centimetre">http://qudt.org/vocab/unit/CentiM</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+                    id="2ea8d169-e016-4035-bab0-f3ca20aef8b8">
+               <attributeName>blueice</attributeName>
+               <attributeDefinition>blue ice thickness</attributeDefinition>
+               <storageType>float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>centimeter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">0</minimum>
+                           <maximum
+              exclusive="false">70</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+        label="Centimetre">http://qudt.org/vocab/unit/CentiM</valueURI>
+               </annotation>
+            </attribute>
+         </attributeList>
+         <caseSensitive>no</caseSensitive>
+         <numberOfRecords>1015</numberOfRecords>
+      </dataTable>
+   </dataset>
+   <additionalMetadata>
+      <metadata>
+         <emlEditor
+        app="ezEML" release="2026.04.08"/>
+      </metadata>
+   </additionalMetadata>
+</eml:eml>

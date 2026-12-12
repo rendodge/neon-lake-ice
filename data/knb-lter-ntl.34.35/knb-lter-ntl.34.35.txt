@@ -1,0 +1,646 @@
+
+   
+      
+         uid=NTL,o=EDI,dc=edirepository,dc=org
+         all
+      
+      
+         public
+         read
+      
+   
+   
+      doi:10.6073/pasta/dfce790f1e3d0f0a250be7542e43c3d7North Temperate Lakes LTER: Snow and Ice Depth 1982 - current
+      
+         John Magnuson
+         University of Wisconsin-Madison
+         john.magnuson@wisc.edu
+         0000-0001-5612-8765
+      
+      
+         Stephen Carpenter
+         University of Wisconsin-Madison
+         steve.carpenter@wisc.edu
+         0000-0001-8097-8700
+      
+      
+         Emily Stanley
+         University of Wisconsin-Madison
+         ehstanley@wisc.edu
+         0000-0003-4922-8121
+      
+      
+         NTL Information Manager
+         University of Wisconsin-Madison
+         			680 North Park Street
+			Madison, WI 53706  United States
+         ntl.infomgr@gmail.com
+      
+      2026-05-04
+      
+         Snow and ice depth are measured during the winter months on the eleven primary lakes (Allequash, Big Muskellunge, Crystal, Sparkling, Trout lakes, unnamed lakes 27-02 [Crystal Bog] and 12-15 [Trout Bog], Fish, Mendota, Monona and Wingra). 10 snow depth measurements are taken in a circle around the sampling location and averaged to single measurement. Sampling Frequency: every 6 weeks during ice-covered season in the north and typically once during the winter in the south. Number of sites: 11.
+      
+      
+         physical limnology
+         NTL Core Datasets
+      
+      
+         ice
+         snow
+         snow depth
+         LTER Controlled Vocabulary
+      
+      This information is released under the Creative Commons license - Attribution - CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User" herein) is required to cite it appropriately in any publication that results from its use. The Data User should realize that these data may be actively used by others for ongoing research and that coordination may be necessary to prevent duplicate publication. The Data User is urged to contact the authors of these data if any questions about methodology or results occur. Where appropriate, the Data User is encouraged to consider collaboration or co-authorship with the authors. The Data User should realize that misinterpretation of data may occur if used out of context of the original study. While substantial efforts are made to ensure the accuracy of data and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are made available "as is." The Data User should be aware, however, that data are updated periodically and it is the responsibility of the Data User to check for new versions of the data. The data authors and the repository where these data were obtained shall not be liable for damages resulting from any use or misinterpretation of the data. Thank you.
+      https://doi.org/10.6073/pasta/dfce790f1e3d0f0a250be7542e43c3d7
+         
+            Allequash Lake
+            
+               -89.6458
+               -89.6124
+               46.0481
+               46.0252
+            
+         
+         
+            Big Muskellunge Lake
+            
+               -89.6335
+               -89.5935
+               46.0273
+               46.0051
+            
+         
+         
+            Crystal Lake
+            
+               -89.6191
+               -89.6082
+               46.0047
+               45.9989
+            
+         
+         
+            Sparkling Lake
+            
+               -89.7045
+               -89.6945
+               46.0158
+               46.0024
+            
+         
+         
+            Trout Lake
+            
+               -89.7038
+               -89.6464
+               46.079
+               46.0131
+            
+         
+         
+            Crystal Bog
+            
+               -89.6068
+               -89.6057
+               46.008
+               46.0071
+            
+         
+         
+            Trout Bog
+            
+               -89.6869
+               -89.6854
+               46.0417
+               46.0407
+            
+         
+         
+            Fish Lake
+            
+               -89.6622
+               -89.6439
+               43.2922
+               43.2821
+            
+         
+         
+            Lake Mendota
+            
+               -89.4837
+               -89.3673
+               43.146
+               43.0766
+            
+         
+         
+            Lake Monona
+            
+               -89.4001
+               -89.3251
+               43.0905
+               43.0451
+            
+         
+         
+            Lake Wingra
+            
+               -89.4317
+               -89.4046
+               43.0581
+               43.0487
+            
+         
+         
+            
+               
+                  1982-01-01
+               
+               
+                  2026-03-01
+               
+            
+         
+      
+      
+         
+            ongoing
+         
+      
+      
+         NTL LTER
+         			680 North Park Street
+			Madison, WI 53706  United States
+         ntl.infomgr@gmail.com
+         04gq8q482
+      
+      
+         Environmental Data Initiative
+         info@edirepository.org
+         https://edirepository.org
+         0330j0z60
+      
+      Environmental Data Initiative
+      
+         
+            
+               see abstract
+            
+         
+      
+      
+         LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1980
+         
+            John Magnuson
+            University of Wisconsin-Madison
+            PI
+         
+         
+            National Science Foundation LTER
+            LTER 8012313
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1986
+            
+               John Magnuson
+               University of Wisconsin-Madison
+               PI
+            
+            
+               National Science Foundation
+               LTER 8514330
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1991
+            
+               John Magnuson
+               University of Wisconsin-Madison
+               PI
+            
+            
+               National Science Foundation
+               LTER 9011660
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1996
+            
+               Stephen Carpenter
+               University of Wisconsin-Madison
+               PI
+            
+            
+               National Science Foundation
+               LTER 9632853
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2002
+            
+               Stephen Carpenter
+               PI
+            
+            
+               National Science Foundation
+               LTER 0217533
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2008
+            
+               Emily Stanley
+               University of Wisconsin-Madison
+               PI
+            
+            
+               National Science Foundation
+               LTER 0822700
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2014
+            
+               Emily Stanley
+               University of Wisconsin-Madison
+               PI
+            
+            
+               National Science Foundation
+               LTER 1440297
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2021
+            
+               Emily Stanley
+               PI
+            
+            
+               National Science Foundation
+               LTER 2025928
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+      
+      
+         North Temperate Lakes LTER: Snow and Ice Depth
+         Snow and ice depth for primary study lakes
+         
+            ntl34_v10.csv
+            49749
+            8b4d8dd7207a04104e7877d7d81cc592
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/34/35/9be297624fc843fbd41f29b161150946
+               
+            
+         
+         
+            
+               lakeid
+               lake name abbreviation
+               string
+               
+                  
+                     
+                        
+                           
+                              AL
+                              Allequash Lake
+                           
+                           
+                              BM
+                              Big Muskellunge Lake
+                           
+                           
+                              CB
+                              Bog 27-2 (Crystal Bog)
+                           
+                           
+                              CR
+                              Crystal Lake
+                           
+                           
+                              FI
+                              Fish Lake
+                           
+                           
+                              KE
+                              Kegonsa
+                           
+                           
+                              ME
+                              Lake Mendota
+                           
+                           
+                              MO
+                              Lake Monona
+                           
+                           
+                              SP
+                              Sparkling Lake
+                           
+                           
+                              TB
+                              Bog 12-15 (Trout Bog)
+                           
+                           
+                              TR
+                              Trout Lake
+                           
+                           
+                              WA
+                              Waubesa
+                           
+                           
+                              WI
+                              Lake Wingra
+                           
+                        
+                     
+                  
+               
+            
+            
+               year4
+               year
+               float
+               
+                  
+                     
+                        nominalYear
+                     
+                     
+                        natural
+                        
+                           1982
+                           2020
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/YR
+               
+            
+            
+               daynum
+               day of year
+               float
+               
+                  
+                     
+                        nominalDay
+                     
+                     
+                        natural
+                        
+                           3
+                           335
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DAY
+               
+            
+            
+               sampledate
+               sample date
+               date
+               
+                  
+                     YYYY-MM-DD
+                  
+               
+            
+            
+               sta
+               station number
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               nsnow
+               number of snow measurements
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        whole
+                        
+                           0
+                           10
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               avsnow
+               average snow depth
+               float
+               
+                  
+                     
+                        centimeter
+                     
+                     
+                        real
+                        
+                           0
+                           58.8
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/CentiM
+               
+            
+            
+               sdsnow
+               std deviation of snow depth
+               float
+               
+                  
+                     
+                        centimeter
+                     
+                     
+                        real
+                        
+                           0
+                           6.7
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/CentiM
+               
+            
+            
+               wlevel
+               water level distance below ice
+               float
+               
+                  
+                     
+                        centimeter
+                     
+                     
+                        real
+                        
+                           -15
+                           10
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/CentiM
+               
+            
+            
+               totice
+               total ice thickness
+               float
+               
+                  
+                     
+                        centimeter
+                     
+                     
+                        real
+                        
+                           0
+                           78
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/CentiM
+               
+            
+            
+               nice
+               number of ice measurements
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        natural
+                        
+                           1
+                           4
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               whiteice
+               white ice thickness
+               float
+               
+                  
+                     
+                        centimeter
+                     
+                     
+                        real
+                        
+                           0
+                           60
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/CentiM
+               
+            
+            
+               blueice
+               blue ice thickness
+               float
+               
+                  
+                     
+                        centimeter
+                     
+                     
+                        real
+                        
+                           0
+                           70
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/CentiM
+               
+            
+         
+         no
+         1015
+      
+   
+   
+      
+         
+      
+   
