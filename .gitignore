@@ -24,3 +24,9 @@ data/sentinel2/chips/
 # Camera thumbnails (re-created by camera_ice.py) and logs
 data/camera/thumbs/
 data/camera/run.log
+
+# Ice-death victims' names: kept locally, never published
+data/ice_fatalities/private/
+
+# Per-site weather downloads (re-created by fatality_ice.py)
+data/ice_fatalities/raw/weather/

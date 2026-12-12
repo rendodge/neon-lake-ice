@@ -1,0 +1,29 @@
+{
+ "total": {
+  "n": 456,
+  "bias": -0.37,
+  "rmse": 8.47,
+  "r": 0.69
+ },
+ "white": {
+  "n": 456,
+  "bias": -0.19,
+  "rmse": 9.47,
+  "r": 0.61
+ },
+ "black": {
+  "n": 456,
+  "bias": -0.19,
+  "rmse": 12.6,
+  "r": 0.48
+ },
+ "range_white_contains": 0.82,
+ "range_total_contains": 0.87,
+ "cores_mod_total_under_25cm": {
+  "n": 54,
+  "bias": -4.1,
+  "rmse": 6.9,
+  "r": 0.72
+ },
+ "cores_mod_total_under_15cm_n": 10
+}

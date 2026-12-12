@@ -58,6 +58,9 @@ Correlations rest on only 9–10 winters, and the black/white split is modelled,
 | `landscape_lakes.py` | District inventory of 1,170 lakes (NHD, NLCD, Sentinel-2 colour) and the winter light-limitation hypothesis index |
 | `download_extra.py` | Riparian structure, groundwater and lake water isotopes, surface-water microbe qPCR and sequencing metadata (NEON) |
 | `extra_products.py` | Tidies those products; lake vs groundwater isotopes, protocol-aware under-ice qPCR tests, sequencing inventory |
+| `build_ice_fatalities.py` | Lake-ice deaths in MN, WI, MI and ND since 2015 (official DNR tables + news) → `data/ice_fatalities/` |
+| `fatality_sites.py`, `point_weather.py`, `fatality_ice.py` | Location and depth of each ice-death site, gridded weather and estimated freeze-up, and modelled white/black ice on the day → `data/ice_fatalities/` |
+| `fatality_normals.py`, `fatality_warmth.py`, `plot_fatality_ice.py` | Ice and weather before each ice death vs the same lake and date in other winters, with charts → `data/ice_fatalities/` |
 | `make_timelapse.py` | True-colour Sentinel-2 time-lapse videos of each lake → `assets/timelapse_<SITE>.mp4` |
 | `build_dashboard.py` + `dashboard_template.html` | Builds `winter_under_ice_dashboard.html` from all of the above |
 | `lake_ice_research_ideas.md` | Literature review, research ideas, findings and next steps |

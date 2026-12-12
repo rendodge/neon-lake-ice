@@ -1,0 +1,103 @@
+{
+ "all": {
+  "white_share": {
+   "incidents": 99,
+   "mean_percentile": 0.448,
+   "ci95": [
+    0.367,
+    0.545
+   ],
+   "p": 0.2808,
+   "median_on_day": 0.152,
+   "median_normal": 0.232,
+   "below_normal": 52
+  },
+  "white": {
+   "incidents": 99,
+   "mean_percentile": 0.429,
+   "ci95": [
+    0.345,
+    0.532
+   ],
+   "p": 0.1798,
+   "median_on_day": 3.33,
+   "median_normal": 5.1,
+   "below_normal": 58
+  },
+  "total": {
+   "incidents": 99,
+   "mean_percentile": 0.418,
+   "ci95": [
+    0.287,
+    0.535
+   ],
+   "p": 0.1946,
+   "median_on_day": 22.85,
+   "median_normal": 25.215,
+   "below_normal": 59
+  },
+  "days_since_ice_on": {
+   "incidents": 99,
+   "mean_percentile": 0.469,
+   "ci95": [
+    0.349,
+    0.61
+   ],
+   "p": 0.651,
+   "median_on_day": 44.0,
+   "median_normal": 46.0,
+   "below_normal": 57
+  }
+ },
+ "usable_only": {
+  "white_share": {
+   "incidents": 52,
+   "mean_percentile": 0.478,
+   "ci95": [
+    0.381,
+    0.6
+   ],
+   "p": 0.7298,
+   "median_on_day": 0.163,
+   "median_normal": 0.196,
+   "below_normal": 26
+  },
+  "white": {
+   "incidents": 52,
+   "mean_percentile": 0.485,
+   "ci95": [
+    0.394,
+    0.6
+   ],
+   "p": 0.8002,
+   "median_on_day": 3.945,
+   "median_normal": 5.69,
+   "below_normal": 27
+  },
+  "total": {
+   "incidents": 52,
+   "mean_percentile": 0.491,
+   "ci95": [
+    0.378,
+    0.571
+   ],
+   "p": 0.8312,
+   "median_on_day": 26.425,
+   "median_normal": 27.285,
+   "below_normal": 25
+  },
+  "days_since_ice_on": {
+   "incidents": 52,
+   "mean_percentile": 0.579,
+   "ci95": [
+    0.431,
+    0.736
+   ],
+   "p": 0.3022,
+   "median_on_day": 56.5,
+   "median_normal": 55.0,
+   "below_normal": 24
+  }
+ },
+ "other_winters_not_frozen_by_date": 0.064
+}
