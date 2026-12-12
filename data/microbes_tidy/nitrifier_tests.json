@@ -10,23 +10,23 @@
   }
  },
  "ammonia_oxidizers CRAM under ice vs open": {
-  "ice_median": 0.0107,
-  "open_median": 0.0015,
-  "p": 0.35078
+  "ice_median": 0.0106,
+  "open_median": 0.0008,
+  "p": 0.32945
  },
  "ammonia_oxidizers LIRO under ice vs open": {
-  "ice_median": 0.2411,
+  "ice_median": 0.2385,
   "open_median": 0.0,
-  "p": 0.006
+  "p": 0.00169
  },
  "ammonia_oxidizers under ice, LIRO vs CRAM": {
-  "LIRO": 0.2411,
-  "CRAM": 0.0107,
+  "LIRO": 0.2385,
+  "CRAM": 0.0106,
   "n": [
    8,
    8
   ],
-  "p": 0.15012
+  "p": 0.11792
  },
  "ammonia_oxidizers under ice LIRO vs no3": {
   "n": 8,
@@ -40,32 +40,32 @@
  },
  "ammonia_oxidizers under ice CRAM vs no3": {
   "n": 8,
-  "rho": 0.34,
-  "p": 0.408
+  "rho": 0.18,
+  "p": 0.674
  },
  "ammonia_oxidizers under ice CRAM vs days_since_ice_on": {
   "n": 8,
-  "rho": 0.28,
-  "p": 0.498
+  "rho": 0.44,
+  "p": 0.275
  },
  "nitrosospira CRAM under ice vs open": {
-  "ice_median": 0.0107,
+  "ice_median": 0.0106,
   "open_median": 0.0,
-  "p": 0.03407
+  "p": 0.00333
  },
  "nitrosospira LIRO under ice vs open": {
-  "ice_median": 0.2411,
+  "ice_median": 0.2385,
   "open_median": 0.0,
-  "p": 0.00045
+  "p": 1e-05
  },
  "nitrosospira under ice, LIRO vs CRAM": {
-  "LIRO": 0.2411,
-  "CRAM": 0.0107,
+  "LIRO": 0.2385,
+  "CRAM": 0.0106,
   "n": [
    8,
    8
   ],
-  "p": 0.15012
+  "p": 0.11792
  },
  "nitrosospira under ice LIRO vs no3": {
   "n": 8,
@@ -79,13 +79,13 @@
  },
  "nitrosospira under ice CRAM vs no3": {
   "n": 8,
-  "rho": 0.34,
-  "p": 0.408
+  "rho": 0.18,
+  "p": 0.674
  },
  "nitrosospira under ice CRAM vs days_since_ice_on": {
   "n": 8,
-  "rho": 0.28,
-  "p": 0.498
+  "rho": 0.44,
+  "p": 0.275
  },
  "nitrosotalea CRAM under ice vs open": {
   "ice_median": 0.0,

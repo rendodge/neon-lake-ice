@@ -55,6 +55,7 @@ Correlations rest on only 9–10 winters, and the black/white split is modelled,
 | `algae_vs_ice.py` | Screens NEON algae chemistry (C:N, δ¹³C, δ¹⁵N, active chlorophyll) against the preceding winter's ice and climate → `data/algae/` |
 | `nitrate_vs_algae.py` | Tests nitrate against spring algal C:N, and what drives nitrate under the ice → `data/chemistry/` |
 | `download_microbes.py`, `nitrifiers.py` | Bacteria and archaea identified by DNA (NEON DP1.20141.002), and the nitrate-making groups under the ice → `data/microbes_tidy/` |
+| `bog_nitrifiers.py` | Looks for *Nitrosospira* in NTL-LTER's bog lake bacteria series, 2005–2009 → `data/ntl_microbes/` |
 | `camera_ice.py` | Daily ice/open-water classification from NEON's lakeshore cameras (PhenoCam), checked against the Sentinel-2 dates → `data/camera/` |
 | `chem_vs_ice.py` | NEON surface water chemistry: under-ice vs open water, links to ice and algal C:N, single-lab trends → `data/chemistry/` |
 | `underice_light.py` | Water clarity vs colour at the NEON lakes; under-ice light budget per winter, checked against NEON PAR |

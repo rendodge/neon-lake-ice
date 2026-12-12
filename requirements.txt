@@ -11,3 +11,4 @@ scikit-learn==1.7.2
 imageio==2.38.0
 imageio-ffmpeg==0.8.2
 shapely==2.1.2
+pyreadr==0.5.9

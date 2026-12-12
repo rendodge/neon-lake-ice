@@ -1,0 +1,27 @@
+{
+ "samples": 1387,
+ "reads_total": 3467500,
+ "reads_found": 47,
+ "samples_found": 29,
+ "deep_water_HK_MA_vs_other_bogs": {
+  "table": [
+   [
+    21,
+    75
+   ],
+   [
+    3,
+    363
+   ]
+  ],
+  "p_fisher": 8.310848550737383e-13
+ },
+ "under_ice": {
+  "lake_layer_days": 24,
+  "samples": 37,
+  "found": 0
+ },
+ "max_share_pct": 0.12,
+ "reads_expected_per_bog_sample_at_little_rock_median": 8.7,
+ "little_rock_winter_median_pct": 0.349
+}

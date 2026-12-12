@@ -3,11 +3,12 @@
 
 NEON's genus labels are not used on their own: each abundant candidate was aligned to NCBI type-strain 16S sequences
 (BioProjects 33175 and 33317; about 373 bases). Kept:
-  ammonia oxidizers   otu.5433 Nitrosospira multiformis 99.7%; otu.427531 Nitrosospira 96.5%;
+  ammonia oxidizers   otu.5433 Nitrosospira multiformis 99.7%;
                       otu.1301 Nitrosotalea devaniterrae 99.7% (archaeon; NEON calls it Nitrosarchaeum, confidence 0.44)
   nitrite oxidizers   otu.511 Nitrospira 95.4%
 Uncertain, shown separately: otu.398 and otu.1514 (NEON: Nitrosospira, only ~94% to any ammonia oxidizer).
-Dropped: otu.25403 and otu.673986 (NEON: Nitrosospira, but closer to Sulfuricella/Gallionella).
+Dropped: otu.427531 (NEON: Nitrosospira; its first 150 bases are identical to the abundant methylotroph otu.101, so it is probably
+a PCR hybrid), and otu.25403 and otu.673986 (NEON: Nitrosospira, but closer to Sulfuricella/Gallionella).
 OTU names differ between releases (the provisional 2025 tables use release27_16s_OTU_...), so samples are matched by DNA sequence. Shares are % of 16S reads: they compare samples, not
 cell numbers, and presence of a gene sequence is not proof of activity.
 Out: data/microbes_tidy/nitrifiers.csv, nitrifier_tests.json, nitrifiers.png
@@ -27,7 +28,7 @@ from scipy.stats import mannwhitneyu, spearmanr
 from nitrate_vs_algae import nitrogen
 
 OUT = os.path.join("data", "microbes_tidy")
-G = {"nitrosospira": ["5433", "427531"], "nitrosotalea": ["1301"], "nitrospira": ["511"], "uncertain": ["398", "1514"]}
+G = {"nitrosospira": ["5433"], "nitrosotalea": ["1301"], "nitrospira": ["511"], "uncertain": ["398", "1514"]}
 
 
 def load():
