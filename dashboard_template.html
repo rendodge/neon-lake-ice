@@ -222,6 +222,15 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
   </div>
 
   <div class="card" style="margin-bottom:16px">
+    <h2>Ice safety: the ice and weather when people died through lake ice, 2015–2026</h2>
+    <p class="note" id="dthNote"></p>
+    <div class="legend"><span><i style="background:var(--s7);height:9px;width:12px"></i>Deaths or incidents, usable ice estimate</span><span><i style="background:var(--s7);opacity:.4;height:9px;width:12px"></i>Approximate ice estimate</span><span><i style="background:var(--text-secondary);opacity:.55;height:9px;width:12px"></i>Normal for the same lake and date</span></div>
+    <div class="pair"><div id="dthThick"></div><div id="dthShare"></div></div>
+    <div class="pair" style="margin-top:12px"><div id="dthAnom"></div><div id="dthThaw"></div></div>
+    <p class="note" id="dthCaveat" style="margin-top:10px"></p>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
     <h2>Water chemistry under the ice vs open water (NEON surface water chemistry)</h2>
     <p class="note" id="chemNote"></p>
     <div class="legend"><span><i style="background:var(--s1);height:9px;width:12px"></i>Crampton (CRAM)</span><span><i style="background:var(--s2);height:9px;width:12px"></i>Little Rock (LIRO)</span></div>
@@ -369,7 +378,7 @@ footer{font-size:12px;color:var(--text-secondary);line-height:1.5;margin-top:8px
     </div>
   </div>
 
-  <footer>Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature), DP1.20163.001 (algae chemistry), DP1.20093.001 (surface water chemistry), DP1.20002.001 (lakeshore camera images, via PhenoCam), DP1.20275.001 (riparian composition and structure), DP1.20276.001 and DP1.20206.001 (water isotopes, groundwater and lake), DP1.20278.001 (surface water microbe group abundances), DP1.20281.001 and DP1.20282.001 (surface water microbe metagenome and marker gene sequence metadata). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
+  <footer>Ice deaths: Minnesota, Wisconsin and Michigan DNR records, news reports and LakeIce.org, with PRISM weather from ACIS. Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature), DP1.20163.001 (algae chemistry), DP1.20093.001 (surface water chemistry), DP1.20002.001 (lakeshore camera images, via PhenoCam), DP1.20275.001 (riparian composition and structure), DP1.20276.001 and DP1.20206.001 (water isotopes, groundwater and lake), DP1.20278.001 (surface water microbe group abundances), DP1.20281.001 and DP1.20282.001 (surface water microbe metagenome and marker gene sequence metadata). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
 </div></div>
 <div id="tip" role="tooltip"></div>
 <script>
@@ -1060,6 +1069,58 @@ function seqChart() {
   });
 }
 
+// ---------- deaths through the ice ----------
+function deathCharts() {
+  const X = DATA.deaths; if (!X) return;
+  const P = v => v < 0.001 ? "p < 0.001" : "p = " + v.toFixed(v < 0.01 ? 3 : 2), pc = v => Math.round(100 * v) + "%";
+  const W = X.warm.ice_15plus_days, W15 = X.warm.ice_15plus_days_baseline_2015on, t7 = X.warm.by_window.t7, N = X.normal.all, S = X.byState;
+  document.getElementById("dthNote").innerHTML = `${X.incidents} incidents and ${X.deaths} deaths found in state records and news reports (Minnesota ${S.MN}, Michigan ${S.MI}, Wisconsin ${S.WI}, North Dakota ${S.ND}); ${X.vehicleDeaths} deaths involved a vehicle, snowmobile or ATV/UTV, ${X.footDeaths} were on foot, and the mode is unknown for ${X.deaths - X.vehicleDeaths - X.footDeaths}. The ice model was run at ${X.modelled} of the sites with local gridded weather, and each result was compared with the same lake and date in the other winters since 2005–06. <b>Deaths tend to follow a thaw:</b> on ice at least 15 days old, ${pc(W["any thaw"].share_deaths)} of incidents had a day averaging above freezing in the two weeks before, against ${pc(W["any thaw"].share_normal)} normally (${P(W["any thaw"].p)}). <b>The lake's typical ice was not clearly unusual:</b> neither white-ice share (${P(N.white_share.p)}) nor total thickness (${P(N.total.p)}) differed clearly from normal.`;
+  document.getElementById("dthCaveat").innerHTML = `<b>How to read this.</b> Thickness is the lake's typical modelled ice, <b>not the ice that broke</b>: people go through at inlets, ridges, cracks and refrozen open water, and where rescuers reported a thickness it was often much thinner. <b>Never use these numbers to judge whether ice is safe.</b> The charts show when deaths happened, not the risk per person; more people may go out in mild weather. The test chosen in advance, temperature over the 7 days before, leaned warm but was not conclusive (+${t7.mean_difference.toFixed(1)} °C on average, ${P(t7.p)} by rank). The thaw and rain measures were picked after seeing the first results, so they need confirming, though they also hold against winters since 2014–15 only (${P(W15["any thaw"].p)}, ${P(W15["5+ C-days of thaw"].p)}, ${P(W15.rain.p)}). On held-out ice cores the method's white ice is off by ${X.test.white.rmse.toFixed(1)} cm (RMSE) with almost no bias. Coverage is complete only for Minnesota's official list and some Wisconsin vehicle years; Michigan and North Dakota are partial. Names are not published. Data and methods: <code>data/ice_fatalities/README.md</code>.`;
+  const col = "var(--s7)", gr = "var(--text-secondary)";
+  const bar = (f, x0, x1, y0, y1, fill, op, tip) => { const r = el("rect", {x: x0, y: Math.min(y0, y1), width: Math.max(0, x1 - x0), height: Math.abs(y0 - y1), fill, "fill-opacity": op}, f.svg); dotsTip(r, tip); return r; };
+  const axisX = (f, lab) => { el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg); el("text", {x: (f.x0 + f.x1) / 2, y: f.y1 + 32, "text-anchor": "middle"}, f.svg).textContent = lab; };
+  const mk = (id, title) => { const f = frame(document.getElementById(id), 500, 270, {l: 40, r: 12, t: 40, b: 40}); el("text", {x: f.x0 - 34, y: 14, class: "title"}, f.svg).textContent = title; return f; };
+  const num = (f, x, y, t, a = {}) => el("text", {x, y, "text-anchor": "middle", ...a}, f.svg).textContent = t;
+  { // total thickness
+    const f = mk("dthThick", "Deaths by the lake's total ice that day (5 cm bins)"), u = X.thick.usable, a = X.thick.approx, x = lin(0, 65, f.x0, f.x1), y = lin(0, 20, f.y1, f.y0);
+    yAxis(f, [0, 5, 10, 15, 20], y, "");
+    u.forEach((v, k) => { const l = x(5 * k) + 1, r = x(5 * k + 5) - 1, tip = `<b>${5 * k}–${5 * k + 5} cm</b><br>${v + a[k]} deaths (${v} usable, ${a[k]} approximate estimates)`;
+      if (v) bar(f, l, r, y(0), y(v), col, 1, tip); if (a[k]) bar(f, l, r, y(v), y(v + a[k]), col, 0.4, tip); if (v + a[k]) num(f, (l + r) / 2, y(v + a[k]) - 4, v + a[k]); });
+    for (const t of [0, 10, 20, 30, 40, 50, 60]) num(f, x(t), f.y1 + 15, t);
+    axisX(f, "modelled total ice (cm)");
+  }
+  { // white share vs normal
+    const f = mk("dthShare", "Deaths by white-ice share, vs normal"), x = lin(0, 100, f.x0, f.x1), y = lin(0, 50, f.y1, f.y0);
+    yAxis(f, [0, 10, 20, 30, 40, 50], y, "");
+    for (const [a, b, n, e, lo, hi] of X.share) { const l = x(a) + 1, r = x(b) - 1, m = (l + r) / 2, tip = `<b>${a}–${b}% white ice</b><br>${n} deaths<br>normal ${e.toFixed(1)} (95% chance range ${lo}–${hi})`;
+      bar(f, l, r, y(0), y(n), col, 0.85, tip);
+      for (const at of [{x1: m, x2: m, y1: y(lo), y2: y(hi)}, {x1: m - 5, x2: m + 5, y1: y(lo), y2: y(lo)}, {x1: m - 5, x2: m + 5, y1: y(hi), y2: y(hi)}]) el("line", {...at, stroke: "var(--text-primary)", "stroke-width": 1.3}, f.svg);
+      dotsTip(el("circle", {cx: m, cy: y(e), r: 4.5, fill: "var(--surface-1)", stroke: "var(--text-primary)", "stroke-width": 1.6}, f.svg), tip); }
+    for (const t of [0, 20, 40, 60, 80, 100]) num(f, x(t), f.y1 + 15, t);
+    axisX(f, "white ice as % of total ice (circle = expected in normal winters, 95% range)");
+  }
+  { // 7-day anomaly
+    const f = mk("dthAnom", "Temperature in the 7 days before, vs normal"), x = lin(-14, 14, f.x0, f.x1), y = lin(0, 22, f.y1, f.y0), tot = X.anom.reduce((a, b) => a + b, 0);
+    yAxis(f, [0, 5, 10, 15, 20], y, "");
+    X.anom.forEach((v, k) => { const a = -14 + 2 * k; if (v) bar(f, x(a) + 1, x(a + 2) - 1, y(0), y(v), col, 1, `<b>${a} to ${a + 2} °C vs normal</b><br>${v} incidents`); });
+    el("line", {x1: x(0), x2: x(0), y1: f.y0 - 6, y2: f.y1, stroke: "var(--text-primary)"}, f.svg);
+    num(f, x(0) - 6, f.y0 - 1, `${tot - X.warmer} colder`, {"text-anchor": "end"}); num(f, x(0) + 6, f.y0 - 1, `${X.warmer} warmer`, {"text-anchor": "start"});
+    for (const t of [-12, -8, -4, 0, 4, 8, 12]) num(f, x(t), f.y1 + 15, t > 0 ? "+" + t : t);
+    axisX(f, "°C warmer or colder than the same lake and date in other winters (incidents)");
+  }
+  { // thaw and rain
+    const f = mk("dthThaw", "Thaw and rain in the 14 days before (% of incidents)"), y = lin(0, 100, f.y1, f.y0), bw = (f.x1 - f.x0) / 3;
+    yAxis(f, [0, 25, 50, 75, 100], y, "", v => v + "%");
+    [["any thaw", "a day above 0 °C"], ["5+ C-days of thaw", "5+ °C-days of thaw"], ["rain", "over 1 mm of rain"]].forEach(([k, lab], i) => {
+      const r = W[k], m = f.x0 + bw * (i + 0.5), tip = `<b>${lab}</b><br>before a death ${pc(r.share_deaths)} (95% range ${pc(r.ci95[0])}–${pc(r.ci95[1])})<br>normal ${pc(r.share_normal)} · ${P(r.p)}<br>${r.incidents} incidents on ice ≥ 15 days old`;
+      bar(f, m - 46, m - 2, y(0), y(100 * r.share_deaths), col, 1, tip); bar(f, m + 2, m + 46, y(0), y(100 * r.share_normal), gr, 0.55, tip);
+      for (const at of [{y1: y(100 * r.ci95[0]), y2: y(100 * r.ci95[1])}]) el("line", {x1: m - 24, x2: m - 24, ...at, stroke: "var(--text-primary)", "stroke-width": 1.3}, f.svg);
+      num(f, m - 35, y(0) - 6, pc(r.share_deaths), {style: "fill:#fff;font-weight:600"}); num(f, m + 24, y(100 * r.share_normal) - 5, pc(r.share_normal));
+      num(f, m, f.y1 + 15, lab); });
+    el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+  }
+}
+
 // ---------- ice model explainer: calibrated parameters ----------
 function modelParams() {
   const C = DATA.whiteCal; if (!C) return;
@@ -1307,6 +1368,7 @@ ripCharts();
 isoCharts();
 qpcrCharts();
 seqChart();
+deathCharts();
 ftColumns();
 visitDots("ice", 3, "ice (m)");
 visitDots("snow", 4, "snow (m)");

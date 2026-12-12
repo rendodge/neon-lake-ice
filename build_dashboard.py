@@ -3,6 +3,7 @@
 import json
 import os
 
+import numpy as np
 import pandas as pd
 
 D = os.path.join("data", "winter_tidy")
@@ -452,7 +453,26 @@ if os.path.exists(os.path.join(_X, "riparian_summary.json")):
     extra["seq"] = [[r.siteID, str(r.date)[:10], r.kind, 1 if r.ice == "under-ice" else 0, int(r.n),
                      int(r.reads) if r.reads == r.reads else None, int(r.ok)] for r in _S.itertuples()]
 
-data = {"extra": extra, "ntl": ntl, "landscape": landscape, "cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
+# ---- deaths through the ice: modelled ice and weather on the day (fatality_ice.py, fatality_normals.py, fatality_warmth.py) ----
+deaths = None
+_F = os.path.join("data", "ice_fatalities")
+if os.path.exists(os.path.join(_F, "warmth_tests.json")):
+    _d = pd.read_csv(os.path.join(_F, "ice_fatalities_2015_2026.csv"))
+    _u = _d[_d["white_ice_flag"] != "not possible"]
+    _hist = lambda q: np.histogram(q["total_ice_cm"], np.arange(0, 66, 5), weights=q["deaths"])[0].astype(int).tolist()
+    _an = pd.read_csv(os.path.join(_F, "warmth_before_deaths.csv"))["t7_anomaly_C"]
+    deaths = {"incidents": len(_d), "deaths": int(_d["deaths"].sum()), "byState": _d.groupby("state")["deaths"].sum().astype(int).to_dict(),
+              "modelled": len(_u), "modelledDeaths": int(_u["deaths"].sum()), "flags": _d["white_ice_flag"].value_counts().to_dict(),
+              "vehicleDeaths": int(_d.loc[_d["vehicle"] == "yes", "deaths"].sum()), "footDeaths": int(_d.loc[_d["vehicle"] == "no", "deaths"].sum()),
+              "hazard": int(_d["local_hazard"].notna().sum()),
+              "medianTotal": float(_u["total_ice_cm"].repeat(_u["deaths"]).median()),
+              "thick": {"usable": _hist(_u[_u["white_ice_flag"] == "usable"]), "approx": _hist(_u[_u["white_ice_flag"] == "approximate"])},
+              "share": pd.read_csv(os.path.join(_F, "deaths_by_white_ice_fraction_vs_normal.csv")).values.tolist(),
+              "anom": np.histogram(_an, np.arange(-14, 15, 2))[0].astype(int).tolist(), "warmer": int((_an >= 0).sum()),
+              "warm": json.load(open(os.path.join(_F, "warmth_tests.json"))), "normal": json.load(open(os.path.join(_F, "ice_vs_normal.json"))),
+              "test": json.load(open(os.path.join(_F, "white_ice_method_test.json")))}
+
+data = {"deaths": deaths, "extra": extra, "ntl": ntl, "landscape": landscape, "cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
 html = open("dashboard_template.html").read().replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":")))
 open("winter_under_ice_dashboard.html", "w").write(html)
 print("wrote winter_under_ice_dashboard.html", round(len(html) / 1024), "KB")

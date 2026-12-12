@@ -236,6 +236,21 @@ Ice timing follows the temperature of the months when it happens, not the whole-
 - **Winter-to-winter:** revised model vs measured Feb–Mar white ice across the held-out winters, r = 0.81 (p < 0.001); white share r = 0.66.
 - **Still wrong:** snow on the ice is about half of what's measured (NTL and NEON), and the bog lakes, which are small and sheltered, are the hardest. The calibration puts the share of gauge snowfall kept on the ice at its maximum (1), and the water heat flux and surface transfer coefficient at the edges of their ranges, so the model is compensating for missing processes. It also tracks NEON's older under-ice PAR sensors worse than before (§7.12).
 
+### 7.14 Ice safety: ice and weather when people died through lake ice (`build_ice_fatalities.py`, `fatality_ice.py`, `fatality_normals.py`, `fatality_warmth.py`)
+- **Data:** 106 incidents, 120 deaths in Minnesota (39), Michigan (47), Wisconsin (31) and North Dakota (3), January 2015 to spring 2026, from state DNR records, news and LakeIce.org. Victims' names are not published. Complete only for Minnesota's official list and some Wisconsin vehicle years; Michigan and North Dakota are partial, and no Michigan deaths were found for 2021–22.
+- **Ice on the day:** the ice model (§7.13) was run at 99 sites (52 usable, 47 approximate estimates). Median total ice was 23 cm per death; 63% of deaths were on lakes with under 5 cm of white ice. This is the lake's typical ice, **not the ice that broke**. Where rescuers reported a thickness (10 incidents), five were clearly thinner than the modelled lake ice.
+- **Typical ice was not clearly unusual.** Against the same lake and date in other winters since 2005–06, the day of the death sat at the 45th percentile for white-ice share (95% CI 37–55, p = 0.28) and the 42nd for total ice (29–54, p = 0.19). Few deaths on white ice mostly reflects what is normal for those lakes and dates.
+- **Deaths tend to follow a thaw.** On ice at least 15 days old (79 incidents):
+
+| In the 14 days before | Before a death | Normal for the lake and date | p |
+|---|---|---|---|
+| A day averaging above 0 °C | 84% | 60% | 0.002 |
+| 5+ °C-days of thaw | 56% | 31% | < 0.001 |
+| Rain over 1 mm | 52% | 32% | 0.002 |
+
+- **How firm that is:** the test chosen in advance (mean temperature over the 7 days before) leaned warm, +1.7 °C on average, but was not conclusive by rank (p = 0.14). The thaw and rain measures were picked after seeing the secondary results, so they are a lead to confirm. They hold against winters since 2014–15 only (all p < 0.02). There was no warm signal in the first 30 days of ice.
+- **Interpretation:** deaths look tied to recent weather more than to the lake's overall ice thickness or type, which fits thaws opening or weakening local weak spots. The lake-scale model can't show that directly. More people may go out in mild weather, so this is timing, not risk per person.
+
 ## 8. Revised next steps (priority order)
 1. **Measure black vs white ice directly.** Take ice cores or auger holes at CRAM and LIRO on NEON visit dates and log black, white and slush layers plus snow depth. NTL-LTER cores on nearby lakes now test the model (§7.13), but not at these two lakes. This is the single most valuable addition: it tests the white-ice model, the snow → thicker-ice result (§7.4), and the freeze–thaw hypothesis (§7.6), and it provides training data for optical ice-quality mapping. Check whether NTL-LTER already logs ice layers on its lakes.
 2. **Optical ice quality (Idea 2, revised):** on snow-free, cloud-free dates, use Sentinel-2 green/NIR/SWIR reflectance to separate bare black ice (green ≈ 0.03) from white ice (≈ 0.2+). Calibrate against the cores. Skip Sentinel-1 for black ice.
@@ -245,6 +260,7 @@ Ice timing follows the temperature of the months when it happens, not the whole-
 6. **CH₄:** ask NEON about inter-lab comparisons at the 2024 and 2026 lab changes and the March 2023 55.0 ppmv values; convert to dissolved concentrations (`neonUtilities::def.calc.sdg`).
 8. **Landscape test of winter light limitation (§7.12):** choose about 10–15 lakes spanning the hypothesis map (colour × shelter × fetch). At each, measure ice and snow layers and under-ice PAR on one or two late-winter dates, and take a DOC/colour sample. This tests whether landscape features predict ice quality and under-ice light, and then refines the index weights. Improve the colour index with true watersheds (NHDPlus catchments) and calibrate it against DOC from Wisconsin DNR or NTL lakes.
 9. **Sentinel-2 method v2 (§7.11):** add a whole-lake-coverage ice-on rule and a refreeze-aware ice-off rule. Design them on the NEON lakes and camera data, then re-test on the NTL lakes without further tuning.
+10. **Ice deaths and thaws (§7.14):** confirm the thaw result on data not used here, such as deaths before 2015 (Minnesota's DNR list goes back to 1976) or other states, with the thaw measure fixed in advance. Add a measure of how many people are on the ice (for example fishing-pressure surveys) to separate risk from exposure, and fill the Michigan gaps.
 7. **Algal C:N and under-ice light (§7.8):** test the white-ice → lower spring C:N hypothesis.
    - **More years:** add 2026 and later springs as NEON releases them.
    - **Protocol change:** ask NEON whether the 2024 composite protocol shifts C:N.
@@ -373,6 +389,15 @@ Secchi and euphotic depth (DP1.20252.001; excluding "clear to bottom") were conv
 - **Colour:** the 4 clearest (< 3% cloud) July – mid-September 2022–2024 Sentinel-2 scenes per MGRS tile. Lake polygons are eroded by 20 m, and only SCL-water pixels are used, with lake-median B02/B03/B04 across scenes. The blue:green ratio B02/B03 is the colour index.
 - **Hypothesis index:** the mean of z-scores of −(blue:green), tree cover within 100 m, and −ln(fetch). The weights are not calibrated.
 
+### 9.17 Ice deaths (`build_ice_fatalities.py`, `fatality_sites.py`, `point_weather.py`, `fatality_ice.py`, `fatality_normals.py`, `fatality_warmth.py`)
+- **Inclusion:** deaths from breaking through ice, or entering open water while travelling on ice, on any water body; collisions on the ice are excluded. One row per incident, with sources and a confidence rating. Seven incidents are not modelled (rivers, shelf ice, a power-plant outflow, a manure pit, an unlocated pond).
+- **Sites:** outlines from OpenStreetMap; maximum depth from the Minnesota and Wisconsin DNR and Michigan's inland lake contours, sampled over 3–18 m where unknown and assumed for Great Lakes bays.
+- **Weather:** PRISM 4 km daily temperature and precipitation through ACIS, using the nearest cell with data for sites over the Great Lakes. Precipitation is snow when nearby stations report snowfall or the daily mean is below 0 °C.
+- **Freeze-up:** the Minnesota DNR ice-in record where one exists (9 sites); otherwise the first day after 1 October when exponentially smoothed air temperature reaches −0.5 °C, with lag τ = 4 + 4 ln(maximum depth in m) + ln(area in acres / 300) days. Fitted to 2,460 lake-winters on 334 Minnesota lakes (2012–2025); mean absolute error 5.8 days on lakes left out.
+- **Ice:** `ice_model.py` with the calibration of §9.7, unchanged. The whole recipe on held-out (odd) NTL-LTER winters, 456 cores: white ice bias −0.2 cm, RMSE 9.5 cm, r = 0.61; total ice bias −0.4 cm, RMSE 8.5 cm, r = 0.69. White share: RMSE 25 percentage points, r = 0.46. Ranges are the 5th–95th percentile of measured ice in the 40 most similar cores and contain 82% of held-out white-ice values. Under 15 cm of modelled ice there are only 10 cores, so those estimates are flagged approximate.
+- **Comparison with normal:** the same model and date in the other winters 2005–06 to 2025–26, counting only winters when the lake had ice, with freeze-up estimated the same way every time. P-values come from moving each winter's incidents together into a random other winter; confidence intervals resample whole winters, because deaths in one winter share their weather.
+- **Thaw measures:** computed over the 14 days to the incident, on ice at least 15 days old so that the window can't reach back to before freeze-up.
+
 ### 9.13 References
 *Papers marked † were located and checked in this project's literature searches (Consensus); others are standard references cited from background knowledge and should be verified before publication.*
 - Abels, G. (1892). Beobachtungen der täglichen Periode der Temperatur im Schnee und Bestimmung des Wärmeleitungsvermögens des Schnees als Function seiner Dichtigkeit. *Repertorium für Meteorologie* 16. (snow conductivity relation)
@@ -393,4 +418,5 @@ Secchi and euphotic depth (DP1.20252.001; excluding "clear to bottom") were conv
 - Vose, R. S. et al. (2014). Improved historical temperature and precipitation time series for U.S. climate divisions. *J. Appl. Meteor. Climatol.* 53, 1232–1251. (nClimDiv)
 - † Weyhenmeyer, G. A. et al. (2022). [Towards critical white ice conditions in lakes under global warming](https://consensus.app/papers/details/w:3ffdbfed-8d21-4a92-b955-2ace4e9ae4e4/?utm_source=claude_desktop). *Nature Communications*.
 - Data: NTL-LTER (North Temperate Lakes LTER), Ice Duration – Trout Lake Area, EDI knb-lter-ntl.32. NTL-LTER Snow and Ice Depth 1982–current, EDI knb-lter-ntl.34 (revision 35). NOAA GHCN-Daily, Minocqua USC00475516. USGS National Hydrography Dataset. MRLC NLCD 2021. OpenStreetMap contributors (lake outlines, ODbL).
+- Data: Minnesota DNR ice fatality table, ice-in records and LakeFinder. Wisconsin DNR snowmobile, ATV/UTV and lake records. Michigan DNR snowmobile fatality summaries and inland lake contours. LakeIce.org fatality pages 2015–2020. PRISM Climate Group (Oregon State University) daily data via the Regional Climate Centers' ACIS. News sources are listed per incident in `data/ice_fatalities/`.
 - Data: NEON (National Ecological Observatory Network), data products listed in 9.2, https://data.neonscience.org (cite each product's DOI and release). PhenoCam Network (Richardson et al.). NOAA NCEI GHCN-Daily, nClimDiv, nClimGrid-Daily and NOAAGlobalTemp. Copernicus Sentinel-2 and Sentinel-1 data (ESA).
