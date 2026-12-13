@@ -1,0 +1,3 @@
+uid,startDate,endDate,domainID,siteID,namedLocation,maintenanceScheduled,maintenanceInterval,buoyInspected,buoySondeCleaned,buoySondeCalibrated,s1StreamInspected,s1StreamSondeCalibrated,s1StreamSondeCleaned,s2StreamInspected,s2StreamSondeCleaned,s2StreamSondeCalibrated
+"853cba41-c799-46d4-960d-292d545b00b7","2024-05-09T15:43Z","2024-05-09T15:43Z","D05","CRAM","CRAM","Scheduled","Biweekly, Monthly","Y","Y","Y",,,,,,
+"cf29130a-d25d-4be3-b542-3745c04173b9","2024-05-30T15:00Z","2024-05-30T15:00Z","D05","CRAM","CRAM","Scheduled","Biweekly, Biannual","N",,,,,,,,

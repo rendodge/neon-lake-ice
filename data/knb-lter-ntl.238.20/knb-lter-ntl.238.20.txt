@@ -1,0 +1,620 @@
+
+  
+    
+      uid=NTL,o=EDI,dc=edirepository,dc=org
+      all
+    
+    
+      public
+      read
+    
+  
+  
+    doi:10.6073/pasta/e876543ebe841bf7608f800a6cfb357eNorth Temperate Lakes LTER: Phytoplankton - Trout Lake Area 1984 - 2006
+    
+      John Magnuson
+      University of Wisconsin
+      			680 North park Street
+			Madison, WI 53706  US
+      john.magnuson@wisc.edu
+    
+    
+      Stephen Carpenter
+      University of Wisconsin
+      			680 North Park Street
+			Madison, WI 53706  US
+      steve.carpenter@wisc.edu
+      0000-0001-8097-8700
+    
+    
+      Emily Stanley
+      University of Wisconsin
+      			680 North Park Street
+			Madison, WI 53706  US
+      ehstanley@wisc.edu
+      0000-0003-4922-8121
+    
+    
+      North Temperate Lakes LTER
+      			Center for Limnology, UW Madison
+			Madison, WI 53706  United States
+      infomgr@lter.limnology.wisc.edu
+    
+    2023-06-08
+    english
+          Phytoplankton samples from the seven northern Wisconsin LTER lakes in the Trout Lake area (Allequash, Big Muskellunge, Crystal, Sparkling, and Trout lakes and bog lakes 27-02 [Crystal Bog], and 12-15 [Trout Bog]) are collected six times per year at the deep hole sampling station at the same time as our other limnological sampling is conducted. We use a peristaltic pump and tubing, collecting a separate sample from the epilimnion, metalimnion and hypolimnion for most of the lakes. For 27-2 Bog Lake, which is only 2m deep, we collect one 0-2m composite sample. The samples are preserved with Lugols iodine solution. We create a single hypsometrically pooled composite sample per lake from subsamples of the strata samples. The pooled samples are sent to PhycoTech, Inc., a private lab specializing in phytoplankton analysis, to be made into permanent slide mounts. The slide mounts, 3 slides per sample, are archived at the University of Wisconsin - Madison Zoology Museum Phytoplankton are identified to species using an inverted microscope (Utermohl technique) and are reported as natural unit (i.e., colonies, filaments, or single cells) densities per mL, cell densities per mL, and algal biovolume densities per mL. Multiple entries for the same species on the same date may be due to different variants or vegetative states - (e.g., colonial or attached vs. free cell.) Biovolumes for individual cells of each species are determined during the counting procedure by obtaining cell measurements needed to calculate volumes for geometric solids (e.g., cylinders, spheres, truncated cones) corresponding to actual cell shapes. Biovolume concentrations are then computed by mulitplying the average cell biovolume by the cell densities in the water sample. Note that one million cubicMicrometers of biovolume PerMilliliter of water are equal to a biovolume concentration of one cubicMillimeterPerMilliliter. Assuming a cell density equal to water, a cubicMillimeterPerMilliliter of biovolume converts to a biomass concentration of one milligramPerLiter. Sampling Frequency: 6 samples per year Number of sites: 7
+
+    
+      algae
+      biomass
+      phytoplankton
+      populations
+      primary production
+      LTER Keywords
+    
+    
+      NTL LTER
+      North Temperate Lakes - LTER
+      biomass concentration
+      biovolume concentration
+      plankton
+      NTL Keywords
+    
+    This information is released under the Creative Commons license - Attribution - CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User" herein) is required to cite it appropriately in any publication that results from its use. The Data User should realize that these data may be actively used by others for ongoing research and that coordination may be necessary to prevent duplicate publication. The Data User is urged to contact the authors of these data if any questions about methodology or results occur. Where appropriate, the Data User is encouraged to consider collaboration or co-authorship with the authors. The Data User should realize that misinterpretation of data may occur if used out of context of the original study. While substantial efforts are made to ensure the accuracy of data and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are made available "as is." The Data User should be aware, however, that data are updated periodically and it is the responsibility of the Data User to check for new versions of the data. The data authors and the repository where these data were obtained shall not be liable for damages resulting from any use or misinterpretation of the data. Thank you.
+    
+      Creative Commons Attribution 4.0 International
+      https://spdx.org/licenses/CC-BY-4.0.html
+      CC-BY-4.0
+    
+    https://doi.org/10.6073/pasta/e876543ebe841bf7608f800a6cfb357e
+      
+        Allequash Lake is located within the Northern Highland-American Legion State Forest, Vilas County. T41N-R7E, Sections 16, 17, 20, 21. 398 acres. (detailed lake description by the WDNR)It is a drainage lake with predominantly sand and gravel substrate. It has a surface area of 168.4 hectare, 9.5 kilometers of mostly undeveloped shoreline and a maximum depth of 8 meters.
+        
+          -89.6458
+          -89.6124
+          46.0481
+          46.0252
+          
+            494
+            494
+            meter
+          
+        
+      
+      
+        Big Muskellunge Lake is located within the Northern Highland-American Legion State Forest, Vilas County.It is a seepage lake with predominantly sand and gravel substrate. It has a surface area of 396.3 hectare, 16.1 kilometers of moderately developed shoreline and a maximum depth of 21.3 meters. Detailed Info: Surface Area (km2): 3.634, Mean Depth (m): 7.5, Maximum Depth (m): 21.3, Volume (m3): 27,255,000, Shoreline Length (km): 16.1, Landscape Position: intermediate, Development on shoreline: moderate, Duration of ice cover (days): 141, Water Temperature (C): 21.2, pH: 7.3, ANC (µeq/L): 390, Conductivity (µS/cm): 50, Total P (µg/l): 17.5, Total N (µg/l): 441, SiO2 (µg/l): 309, Secchi Depth (m): 6.6, Chlorophyll (µg/l): 2.9, Number of fish species: 34
+        
+          -89.6335
+          -89.5935
+          46.0273
+          46.0051
+          
+            500
+            500
+            meter
+          
+        
+      
+      
+        Crystal Lake is located within the Northern Highland-American Legion State Forest, Vilas County. It is a seepage lake with predominantly sand substrate. It has a surface area of 36.7 hectare, 2.3 kilometers of mostly undeveloped (campground) developed shoreline and a maximum depth of 20.4 meters. Crystal Lake represents one extreme in the groundwater input gradient, with a marked predominance of precipitation inputs. Groundwater accounts for only 5% of input water, yet, because groundwater is more concentrated chemically than precipitation, groundwater accounts for substantial amounts of incoming solutes. For example, about 50% of the silica budget comes into the lake via groundwater, exerting a major influence on primary production. The lake is an oligotrophic, dimictic lake high in the landscape with minimal groundwater input, a light attenuation coefficient of 0.24 per meter (average ice-free Secchi depth of 8 m), a mean depth of 11.4 m, and a maximum depth of 20.4 m. Crystal Lake is circular with a shoreline development factor very close to 1.0. The littoral zone is fairly homogenous and is dominated by sandy substrate with low macrophyte and coarse woody habitat densities. The fish community has been historically dominated by pelagic yellow perch. However, yellow perch drastically declined after the detection of rainbow smelt in 1985. Detailed Info: Surface area (km2): 0.375, Mean Depth (m): 10.4, Maximum Depth (m): 20.4, Volume (m3): 3,900,000, Shoreline Length (km): 2.3, Development on shoreline: low (campground), Landscape Position: high, Catchment Area (km2): 0.8625, Residence Time: 12.7, Duration of ice cover (days): 138, Water Temperature (C): 21.0, pH: 6.1, ANC (µeq/L): 23, Conductivity (µS/cm): 13, Total P (µg/l): 8.3, Total N (µg/l): 210, SiO2 (µg/l): 48, Secchi Depth (m): 7.5, Chlorophyll (µg/l): 1.8, Number of fish species: 24
+        
+          -89.6191
+          -89.6082
+          46.0047
+          45.9989
+          
+            502
+            502
+            meter
+          
+        
+      
+      
+        Sparkling Lake is located within the Northern Highland-American Legion State Forest, Vilas County. It is a seepage lake with predominantly sand and gravel substrate. It has a surface area of 64 hectare, 4.3 kilometers of moderately developed shoreline and a maximum depth of 20 meters. Detailed Info: Surface Area (km2): 0.637, Mean Depth (m): 10.9, Maximum Depth (m): 20, Volume (m3): 6943300, Shoreline Length (km): 4.3, Development on shoreline: moderate, Landscape Position: intermediate, Catchment Area (km2): 21.5102, Duration of ice cover (days): 136, Water Temperature (C): 21.1, pH: 7.4, ANC (µeq/L): 631, Conductivity (µS/cm): 86, Total P (µg/l): 15.0, Total N (µg/l): 371, SiO2 (µg/l): 7217, Chlorophyll (µg/l): 2.2, Secchi Depth (m): 6.2, Number of fish species: 30
+        
+          -89.7045
+          -89.6945
+          46.0158
+          46.0024
+          
+            495
+            495
+            meter
+          
+        
+      
+      
+        Trout Lake is located within the Northern Highland-American Legion State Forest, Vilas County. It is a drainage lake with predominantly gravel and sand substrate. It has a surface area of 1607.9 hectare, 25.9 kilometers of mostly undeveloped shoreline and a maximum depth of 35.7 meters. Detailed Info: Surface Area (km2): 15.651, Mean Depth (m): 14.6, Maximum Depth (m): 35.7, Volume (m3): 228,504,600, Shoreline Length (km): 25.9, Development on shoreline: moderate, Landscape Position: low, Duration of ice cover (days): 135, Water Temperature (C): 20.1, pH: 7.6, ANC (µeq/L): 846, Conductivity (µS/cm): 96, Total P (µg/l): 15.0, Total N (µg/l): 247, SiO2 (µg/l): 9529, Secchi Depth (m): 4.7, Chlorophyll (µg/l): 3.1, Number of fish species: 42
+        
+          -89.7038
+          -89.6464
+          46.079
+          46.0131
+          
+            492
+            492
+            meter
+          
+        
+      
+      
+        Crystal Bog (27-2) is located within the Northern Highland-American Legion State Forest, Vilas County. It is a small and shallow bog lake. It has a surface area of 0.5 hectare, mostly undeveloped shoreline and a maximum depth of 2.5 meters. Bog lakes are isolated to a large extent from surrounding groundwater flow systems. However, they exhibit a similar pattern, across landscapes, to that exhibited by other lakes in general. The proportional input of groundwater to the bogs' hydrologic inputs increases with decreasing elevation in the landscape. More detailed studies of Crystal Bog reveal a complex interplay between conditions in the lake and in the surrounding wetland due to the groundwater flow regime and resulting chemical transfers. Detailed Info: Surface Area (km2): 0.006, Mean Depth (m): 1.7, Maximum Depth (m): 2.5, Volume (m3): 10,200, Shoreline Length (km): 0.285, Development on shoreline: low, Landscape Position: high, Duration of ice cover (days): 152, Water Temperature (C): 19.9, pH: 5.2, ANC (µeq/L): 14, Conductivity (µS/cm): 11, Total P (µg/l): 18.2, Total N (µg/l): 722, SiO2 (µg/l): 834, Secchi Depth (m): 1.5, Chlorophyll (µg/l): 9.9, Number of fish species: 1
+        
+          -89.6068
+          -89.6057
+          46.008
+          46.0071
+          
+            503
+            503
+            meter
+          
+        
+      
+      
+        Trout Bog (12-15) is located within the Northern Highland-American Legion State Forest, Vilas County. It is a small bog lake. It has a surface area of 1.1 hectare, a mostly undeveloped shoreline and a maximum depth of 7.9 meters. Detailed Info: Surface Area (km2): 0.001, Mean Depth (m): 5.6, Maximum Depth (m): 7.9, Volume (m3): 5,600, Shoreline Length (km): 0.369, Landscape Position: high, Development on shoreline: low, Duration of ice cover (days): 154, Water Temperature (C): 17.9, pH: 4.8, ANC (µeq/L): 11, Conductivity (µS/cm): 23, Total P (µg/l): 46.6, Total N (µg/l): 961, SiO2 (µg/l): 1927, Secchi Depth (m): 1.1, Chlorophyll (µg/l): 16.2, Number of fish species: 3
+        
+          -89.6869
+          -89.6854
+          46.0417
+          46.0407
+          
+            499
+            499
+            meter
+          
+        
+      
+      
+        
+          
+            1984-04-26
+          
+          
+            2006-11-03
+          
+        
+      
+    
+    
+              ongoing
+
+    
+    
+      NTL LTER
+      			680 North Park Street
+			Madison, WI 53706  United States
+      ntl.infomgr@gmail.com
+      04gq8q482
+    
+    
+    Environmental Data Initiativeinfo@edirepository.orghttps://edirepository.org0330j0z60Environmental Data Initiative
+    
+      
+        
+          Water samples are taken along routine sampling and then prepared into permanent slides by the company Phyco Tech. Slides are available for all years, however, species may not have been determined for all available slides.
+        
+      
+    
+    
+      Comparative Studies of a Suite of Lakes in Wisconsin
+      
+        John Magnuson
+        PI
+      
+      
+        National Science Foundation LTER
+        8012313
+        Comparative Studies of a Suite of Lakes in Wisconsin
+      
+      
+        Comparative Studies of a Suite of Lakes in Wisconsin
+        
+          John Magnuson
+          PI
+        
+        
+          National Science Foundation LTER
+          8514330
+          Comparative Studies of a Suite of Lakes in Wisconsin
+        
+      
+      
+        LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+        
+          John Magnuson
+          PI
+        
+        
+          National Science Foundation LTER
+          9011660
+          LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+        
+      
+      
+        Comparative Study of a Suite of Lakes in Wisconsin
+        
+          Stephen Carpenter
+          PI
+        
+        
+          National Science Foundation LTER
+          9632853
+          Comparative Study of a Suite of Lakes in Wisconsin
+        
+      
+      
+        LTER: Comparative Study of a Suite of Lakes in Wisconsin
+        
+          Stephen Carpenter
+          PI
+        
+        
+          National Science Foundation LTER
+          0217533
+          LTER: Comparative Study of a Suite of Lakes in Wisconsin
+        
+      
+      
+        LTER: Comparative Study of a Suite of Lakes in Wisconsin
+        
+          Emily Stanley
+          PI
+        
+        
+          National Science Foundation LTER
+          0822700
+          LTER: Comparative Study of a Suite of Lakes in Wisconsin
+        
+      
+      
+        LTER: Comparative Study of a Suite of Lakes in Wisconsin
+        
+          Emily Stanley
+          PI
+        
+        
+          National Science Foundation LTER
+          1440297
+          LTER: Comparative Study of a Suite of Lakes in Wisconsin
+        
+      
+    
+    
+      North Temperate Lakes LTER: Phytoplankton - Trout Lake Area
+      Phytoplankton - Trout Lake Area
+      
+        phytoplanktonnl.csv
+        292466
+        f4d8e4fdea113a38cb92437c1f169f1b
+        
+          
+            1
+            \r\n
+            column
+            
+              ,
+              "
+            
+          
+        
+        
+          
+            https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/238/20/76505f244b022b902963f9665d30667b
+          
+        
+      
+      
+        
+          lakeid
+          lake name abbreviation
+          lake name abbreviation
+          string
+          
+            
+              
+                
+                  
+                    AL
+                    Allequash Lake
+                  
+                  
+                    BM
+                    Big Muskellunge Lake
+                  
+                  
+                    CB
+                    Bog 27-2 (Crystal Bog)
+                  
+                  
+                    CR
+                    Crystal Lake
+                  
+                  
+                    SP
+                    Sparkling Lake
+                  
+                  
+                    TB
+                    Bog 12-15 (Trout Bog)
+                  
+                  
+                    TR
+                    Trout Lake
+                  
+                
+              
+            
+          
+        
+        
+          year4
+          year
+          year
+          float
+          
+            
+              
+                nominalYear
+              
+              1
+              
+                real
+              
+            
+          
+        
+        
+          sampledate
+          sample date
+          sample date
+          date
+          
+            
+              YYYY-MM-DD
+            
+          
+        
+        
+          sta
+          station number
+          station number
+          string
+          
+            
+              
+                
+                  text
+                
+              
+            
+          
+        
+        
+          depth_range
+          depth range
+          depth range
+          string
+          
+            
+              
+                
+                  text
+                
+              
+            
+          
+        
+        
+          division
+          division
+          division
+          string
+          
+            
+              
+                
+                  text
+                
+              
+            
+          
+        
+        
+          taxa_name
+          taxon name
+          taxon name
+          string
+          
+            
+              
+                
+                  text
+                
+              
+            
+          
+        
+        
+          gald
+          avg greatest axial linear dim
+          avg greatest axial linear dimension
+          float
+          
+            
+              
+                micrometer
+              
+              
+                real
+                
+                  0
+                  1000
+                
+              
+            
+          
+        
+        
+          cells_per_nu
+          cells per natural unit (NU)
+          cells per natural unit (NU)
+          float
+          
+            
+              
+                number
+              
+              
+                real
+                
+                  1
+                  2000
+                
+              
+            
+          
+        
+        
+          nu_per_ml
+          natural units (NU) per ml
+          natural units (NU) per milliliter
+          float
+          
+            
+              
+                numberPerMilliliter
+              
+              
+                real
+                
+                  0.1
+                  500000
+                
+              
+            
+          
+        
+        
+          cells_per_ml
+          cells per ml
+          cells per milliliterl
+          float
+          
+            
+              
+                numberPerMilliliter
+              
+              
+                real
+                
+                  0.1
+                  1.5e+07
+                
+              
+            
+          
+        
+        
+          biovolume_conc
+          biovolume concentration
+          biovolume concentration
+          float
+          
+            
+              
+                micrometerCubedPerMilliliter
+              
+              
+                real
+                
+                  1
+                  1.5e+08
+                
+              
+            
+          
+        
+        
+          biomass_conc
+          biomass concentration
+          biomass concentration
+          float
+          
+            
+              
+                milligramPerLiter
+              
+              
+                real
+                
+                  0
+                  150
+                
+              
+            
+          
+        
+        
+          relative_total_biovolume
+          relative total biovolume
+          relative total biovolume
+          float
+          
+            
+              
+                percent
+              
+              
+                real
+                
+                  0
+                  100
+                
+              
+            
+          
+        
+        
+          genus
+          genus
+          genus
+          string
+          
+            
+              
+                
+                  text
+                
+              
+            
+          
+        
+      
+      no
+      2552
+    
+  
+  
+    
+      
+        
+        
+          milligrams / liter
+        
+        
+          ratio of two quantities as percent composition (1:100)
+        
+      
+    
+  
+  
+    
+      
+    
+  
+  
+    
+      
+    
+  

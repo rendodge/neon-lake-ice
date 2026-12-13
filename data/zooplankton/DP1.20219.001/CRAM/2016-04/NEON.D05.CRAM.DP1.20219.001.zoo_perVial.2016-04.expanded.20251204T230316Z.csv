@@ -1,0 +1,8 @@
+uid,domainID,siteID,namedLocation,startDate,collectDate,sampleID,sampleCode,scientificName,taxonID,morphospeciesID,referenceCount,referenceID,referenceCode,archiveLabSampleMedium,laboratoryName,dataQF
+"2c88e8cd-4a7f-4c30-b321-958a5c6f7f24","D05","CRAM","CRAM.AOS.littoral2","2016-04-29T17:00Z","2016-04-29T17:00Z","CRAM.20160429.SCHINDLERPATALAS.1",,"Disparalona acutirostris","DISACU",,1,,,,"GEI Consultants Inc.","legacyData"
+"b2ada278-7611-49ed-bd17-3d57dfab6744","D05","CRAM","CRAM.AOS.littoral1","2016-04-29T17:00Z","2016-04-29T17:00Z","CRAM.20160429.SCHINDLERPATALAS.2",,"Keratella serrulata curvicornis","KERSER1",,1,,,,"GEI Consultants Inc.","legacyData"
+"cdac593a-ec68-4e36-a410-c976e70ecdac","D05","CRAM","CRAM.AOS.littoral1","2016-04-29T17:00Z","2016-04-29T17:00Z","CRAM.20160429.SCHINDLERPATALAS.2",,"Alona guttata","ALOGUT",,1,,,,"GEI Consultants Inc.","legacyData"
+"799372d5-a889-4cae-aca7-7b7a2f4e66cc","D05","CRAM","CRAM.AOS.buoy.c0","2016-04-29T17:00Z","2016-04-29T17:00Z","CRAM.20160429.TOWNET.3",,"Daphnia catawba","DAPCAT1",,1,,,,"GEI Consultants Inc.","legacyData"
+"571b2d29-aa00-4e5e-8044-af01d8291afa","D05","CRAM","CRAM.AOS.littoral2","2016-04-29T17:00Z","2016-04-29T17:00Z","CRAM.20160429.SCHINDLERPATALAS.1",,"Leptodiaptomus minutus","LEPMIN",,1,,,,"GEI Consultants Inc.","legacyData"
+"6843cbfb-36ec-4130-847b-b9cf0578e883","D05","CRAM","CRAM.AOS.littoral1","2016-04-29T17:00Z","2016-04-29T17:00Z","CRAM.20160429.SCHINDLERPATALAS.2",,"Trichotria tetractis","TRITET",,1,,,,"GEI Consultants Inc.","legacyData"
+"76300e14-072f-4207-ae9c-e8dd33d47dff","D05","CRAM","CRAM.AOS.buoy.c0","2016-04-29T17:00Z","2016-04-29T17:00Z","CRAM.20160429.TOWNET.3",,"Tropocyclops prasinus mexicanus","TROPRA1",,1,,,,"GEI Consultants Inc.","legacyData"

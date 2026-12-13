@@ -1,0 +1,2 @@
+uid,startDate,endDate,domainID,siteID,namedLocation,maintenanceScheduled,maintenanceInterval,buoyInspected,buoySondeCleaned,buoySondeCalibrated,s1StreamInspected,s1StreamSondeCalibrated,s1StreamSondeCleaned,s2StreamInspected,s2StreamSondeCleaned,s2StreamSondeCalibrated
+"99bd3368-0e6e-4d58-99e2-f806a12f5174","2019-05-25T03:56Z","2019-05-25T03:56Z","D05","CRAM","CRAM","Scheduled","Biweekly, Monthly","Y","Y","Y",,,,,,

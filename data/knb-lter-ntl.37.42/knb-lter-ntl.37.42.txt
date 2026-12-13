@@ -1,0 +1,487 @@
+
+   
+      
+         uid=NTL,o=EDI,dc=edirepository,dc=org
+         all
+      
+      
+         public
+         read
+      
+   
+   
+      doi:10.6073/pasta/dc0439ba67f250d4e9b7b2f7f49c51c7North Temperate Lakes LTER: Zooplankton - Trout Lake Area 1982 - current
+      
+         NTL LTER
+         			680 North Park Street
+			Madison, WI 53706  United States
+         ntl.infomgr@gmail.com
+         04gq8q482
+      
+      
+         Emily Stanley
+         University of Wisconsin-Madison
+         ehstanley@wisc.edu
+         0000-0003-4922-8121
+      
+      
+         Stephen Carpenter
+         University of Wisconsin-Madison
+         steve.carpenter@wisc.edu
+         0000-0001-8097-8700
+      
+      
+         John Magnuson
+         University of Wisconsin-Madison
+         john.magnuson@wisc.edu
+         0000-0001-5612-8765
+      
+      
+         NTL Information Manager
+         University of Wisconsin-Madison
+         			680 North Park Street
+			Madison, WI 53706  United States
+         ntl.infomgr@gmail.com
+      
+      2026-07-20
+      
+         Zooplankton samples are collected from the seven primary northern lakes (Allequash, Big Muskellunge, Crystal, Sparkling, and Trout lakes and bog lakes 27-02 [Crystal Bog], and 12-15 [Trout Bog]) at two to nine depths using a 2m long Schindler Patalas trap (53um mesh) and with vertical tows using a Wisconsin net (20cm diameter, 80um mesh). Zooplankton samples are preserved in buffered formalin (until 2001) or 95% ethanol (2001 onwards). Subsamples of the individual Schindler trap samples are combined to create a hypsometrically pooled sample which is counted for copepods, cladocerans, and rotifers. Data are summed over sex and stage to provide a lake-wide estimate of organisms per liter for each species. A minimum of 5 samples per lake-year are counted. The data set also contains length measurements for copepods and cladocerans. The Wisconsin net sample and the pooled sample are archived in the UW Zoology museum. Each year one complete set of Schindler Patalas depth samples collected in August is also archived. From 1981 to August 1986 - used a 0.5m high Schindler Patalas trap.  Sampling Frequency: every two weeks during ice-free season, every 5 weeks during ice-cover. Number of sites: 7
+      
+      
+         NTL Core Datasets
+      
+      
+         zooplankton
+         populations
+         abundance
+         density
+         species
+         species composition
+         species diversity
+         species richness
+         plankton
+         LTER Controlled Vocabulary
+      
+      This information is released under the Creative Commons license - Attribution - CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User" herein) is required to cite it appropriately in any publication that results from its use. The Data User should realize that these data may be actively used by others for ongoing research and that coordination may be necessary to prevent duplicate publication. The Data User is urged to contact the authors of these data if any questions about methodology or results occur. Where appropriate, the Data User is encouraged to consider collaboration or co-authorship with the authors. The Data User should realize that misinterpretation of data may occur if used out of context of the original study. While substantial efforts are made to ensure the accuracy of data and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are made available "as is." The Data User should be aware, however, that data are updated periodically and it is the responsibility of the Data User to check for new versions of the data. The data authors and the repository where these data were obtained shall not be liable for damages resulting from any use or misinterpretation of the data. Thank you.
+      https://doi.org/10.6073/pasta/dc0439ba67f250d4e9b7b2f7f49c51c7
+         
+            Allequash Lake
+            
+               -89.6458
+               -89.6124
+               46.0481
+               46.0252
+            
+         
+         
+            Big Muskellunge Lake
+            
+               -89.6335
+               -89.5935
+               46.0273
+               46.0051
+            
+         
+         
+            Crystal Lake
+            
+               -89.6191
+               -89.6082
+               46.0047
+               45.9989
+            
+         
+         
+            Sparkling Lake
+            
+               -89.7045
+               -89.6945
+               46.0158
+               46.0024
+            
+         
+         
+            Trout Lake
+            
+               -89.7038
+               -89.6464
+               46.079
+               46.0131
+            
+         
+         
+            Crystal Bog
+            
+               -89.6068
+               -89.6057
+               46.008
+               46.0071
+            
+         
+         
+            Trout Bog
+            
+               -89.6869
+               -89.6854
+               46.0417
+               46.0407
+            
+         
+         
+            
+               
+                  1982-02-23
+               
+               
+                  2025-12-31
+               
+            
+         
+      
+      
+         
+            ongoing
+         
+      
+      
+         NTL LTER
+         			680 North Park Street
+			Madison, WI 53706  United States
+         ntl.infomgr@gmail.com
+         04gq8q482
+      
+      
+         Environmental Data Initiative
+         info@edirepository.org
+         https://edirepository.org
+         0330j0z60
+      
+      Environmental Data Initiative
+      
+         
+            
+               Schindler-Patalas trap samples are collected with a 2-meter high, 45L Schindler-Patalas trap with 53um mesh net at the deepest part of the lake. Samples are collected from specified target depths to include most or all of the water column, every two weeks during open water and every five weeks during ice cover.  In addition, a vertical tow taken with an 80um mesh Wisconsin net is collected from the same location. Samples are preserved in the field with cold 95 percent EtOH.
+               For zooplankton counting, a hypsometrically pooled sample is created from subsamples of the individual Schindler Patalas samples.  Subsample volumes are calculated using the hypsometric data for each lake, so that each subsample volume is proportional to the volume of lake water represented by the trap sample. A portion of the pooled sample is counted for copepods, cladocerans, and rotifers, identifying individuals to species or genus.  All eggs are counted and length measurements are taken on copepods and cladocerans. Taxonomic resolution: A genus-only designation may mean a different species than the otherwise named species in that lake, or it may mean that the person counting only identified it to genus in that sample.  Within one sample (same lake and date) it may be assumed that a genus only individual is a different species than other SameGenus/Named species in that count.
+               All records from 1981-1989 were modified in March 2015 to correct an error in how density had been calculated. Density values in many cases are significantly reduced. 
+            
+         
+      
+      
+         LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1980
+         
+            John Magnuson
+            University of Wisconsin-Madison
+            PI
+         
+         
+            National Science Foundation LTER
+            LTER 8012313
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1986
+            
+               John Magnuson
+               University of Wisconsin-Madison
+               PI
+            
+            
+               National Science Foundation
+               LTER 8514330
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1991
+            
+               John Magnuson
+               University of Wisconsin-Madison
+               PI
+            
+            
+               National Science Foundation
+               LTER 9011660
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1996
+            
+               Stephen Carpenter
+               University of Wisconsin-Madison
+               PI
+            
+            
+               National Science Foundation
+               LTER 9632853
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2002
+            
+               Stephen Carpenter
+               PI
+            
+            
+               National Science Foundation
+               LTER 0217533
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2008
+            
+               Emily Stanley
+               University of Wisconsin-Madison
+               PI
+            
+            
+               National Science Foundation
+               LTER 0822700
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2014
+            
+               Emily Stanley
+               University of Wisconsin-Madison
+               PI
+            
+            
+               National Science Foundation
+               LTER 1440297
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2021
+            
+               Emily Stanley
+               PI
+            
+            
+               National Science Foundation
+               LTER 2025928
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+      
+      
+         North Temperate Lakes LTER: Zooplankton - Trout Lake Area
+         North Temperate Lakes LTER: Zooplankton - Trout Lake Area
+         
+            ntl37_v15.csv
+            3035820
+            a38e824bd87d512b6a99713dc4d6129c
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/37/42/3d2b1ab343c670c5117824cbfdaeec12
+               
+            
+         
+         
+            
+               lakeid
+               lake name abbreviation
+               lake name abbreviation
+               string
+               
+                  
+                     
+                        
+                           
+                              AL
+                              Allequash Lake
+                           
+                           
+                              BM
+                              Big Muskellunge Lake
+                           
+                           
+                              CB
+                              Bog 27-2 (Crystal Bog)
+                           
+                           
+                              CR
+                              Crystal Lake
+                           
+                           
+                              SP
+                              Sparkling Lake
+                           
+                           
+                              TB
+                              Bog 12-15 (Trout Bog)
+                           
+                           
+                              TR
+                              Trout Lake
+                           
+                        
+                     
+                  
+               
+            
+            
+               station
+               station number
+               station number
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               year4
+               year
+               year
+               float
+               
+                  
+                     
+                        nominalYear
+                     
+                     1
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/YR
+               
+            
+            
+               sample_date
+               sample date
+               sample date
+               date
+               
+                  
+                     YYYY-MM-DD
+                     
+                  
+               
+            
+            
+               species_code
+               numeric species code
+               numeric species code
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               species_name
+               species name
+               species name
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               density
+               number per liter
+               number per liter summed over sex and stage and volumetrically integrated over the water column
+               float
+               
+                  
+                     
+                        numberPerLiter
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM-PER-L
+               
+            
+            
+               individuals_measured
+               number of individuals measured
+               number of individuals measured
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               avg_length
+               average length of measured
+               average length of measured individuals
+               
+                  
+                     
+                        millimeter
+                     
+                     
+                        real
+                        
+                           0
+                           15
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliM
+               
+            
+         
+         no
+         50939
+      
+   
+   
+      
+         
+      
+   

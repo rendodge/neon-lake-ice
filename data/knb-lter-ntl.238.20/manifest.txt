@@ -1,0 +1,5 @@
+Manifest file for knb-lter-ntl.238.20.zip created on Sun Dec 13 00:40:18 UTC 2026
+phytoplanktonnl.csv (292466 bytes)
+knb-lter-ntl.238.20.xml (38330 bytes)
+knb-lter-ntl.238.20.txt (20976 bytes)
+knb-lter-ntl.238.20.report.xml (32323 bytes)

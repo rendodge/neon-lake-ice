@@ -1,0 +1,4 @@
+uid,startDate,endDate,domainID,siteID,namedLocation,maintenanceScheduled,maintenanceInterval,buoyInspected,buoySondeCleaned,buoySondeCalibrated,s1StreamInspected,s1StreamSondeCalibrated,s1StreamSondeCleaned,s2StreamInspected,s2StreamSondeCleaned,s2StreamSondeCalibrated
+"8d2c2d2f-bd3b-4f1e-bb01-0df828482842","2023-05-08T14:34Z","2023-05-08T14:34Z","D05","LIRO","LIRO","Scheduled","Annual","Y",,,,,,,,
+"136f068f-481b-452f-8061-b44133c7fba6","2023-05-16T16:21Z","2023-05-16T16:21Z","D05","LIRO","LIRO","Scheduled","Biweekly, Quarterly","N",,,,,,,,
+"13f4c384-d471-4818-b10b-b66550db578b","2023-05-22T17:26Z","2023-05-22T17:26Z","D05","LIRO","LIRO","Scheduled","Quarterly, Annual, Monthly, Biweekly, Biannual","N",,,,,,,,

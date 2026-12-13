@@ -1,0 +1,3374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml packageId="knb-lter-ntl.1.65"
+  system="https://pasta.edirepository.org"
+  xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0"
+  xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd">
+   <access
+    authSystem="https://pasta.edirepository.org/authentication"
+    order="allowFirst" scope="document"
+      system="https://pasta.edirepository.org">
+      <allow>
+         <principal>uid=NTL,o=EDI,dc=edirepository,dc=org</principal>
+         <permission>all</permission>
+      </allow>
+      <allow>
+         <principal>public</principal>
+         <permission>read</permission>
+      </allow>
+   </access>
+   <dataset>
+      <alternateIdentifier
+        system="https://doi.org">doi:10.6073/pasta/ffa652bb3cb1a2c82c674c3e5354a5b2</alternateIdentifier><title>North Temperate Lakes LTER: Chemical Limnology of Primary Study Lakes: Nutrients, pH and Carbon 1981 - current</title>
+      <creator>
+         <individualName>
+            <givenName>John</givenName>
+            <givenName>J</givenName>
+            <surName>Magnuson</surName>
+         </individualName>
+         <organizationName>University of Wisconsin-Madison</organizationName>
+         <electronicMailAddress>john.magnuson@wisc.edu</electronicMailAddress>
+         <userId
+        directory="https://orcid.org">0000-0001-5612-8765</userId>
+      </creator>
+      <creator>
+         <individualName>
+            <givenName>Stephen</givenName>
+            <givenName>R</givenName>
+            <surName>Carpenter</surName>
+         </individualName>
+         <organizationName>University of Wisconsin-Madison</organizationName>
+         <electronicMailAddress>steve.carpenter@wisc.edu</electronicMailAddress>
+         <userId
+        directory="https://orcid.org">0000-0001-8097-8700</userId>
+      </creator>
+      <creator>
+         <individualName>
+            <givenName>Emily</givenName>
+            <givenName>H</givenName>
+            <surName>Stanley</surName>
+         </individualName>
+         <organizationName>University of Wisconsin-Madison</organizationName>
+         <electronicMailAddress>ehstanley@wisc.edu</electronicMailAddress>
+         <userId
+      directory="https://orcid.org">0000-0003-4922-8121</userId>
+      </creator>
+      <metadataProvider>
+         <individualName>
+            <givenName>NTL</givenName>
+            <surName>Information Manager</surName>
+         </individualName>
+         <organizationName>University of Wisconsin-Madison</organizationName>
+         <address>
+            <deliveryPoint>680 North Park Street</deliveryPoint>
+            <city>Madison</city>
+            <administrativeArea>WI</administrativeArea>
+            <postalCode>53706</postalCode>
+            <country>United States</country>
+         </address>
+         <electronicMailAddress>ntl.infomgr@gmail.com</electronicMailAddress>
+      </metadataProvider>
+      <pubDate>2026-04-27</pubDate>
+      <abstract>
+         <para>Parameters characterizing the nutrient chemistry of the eleven primary lakes (Allequash, Big Muskellunge, Crystal, Sparkling, and Trout lakes, unnamed lakes 27-02 [Crystal Bog] and 12-15 [Trout Bog], Mendota, Monona, Wingra, and Fish) are measured at multiple depths throughout the year. These parameters include total nitrogen, total dissolved nitrogen, nitrite+nitrate-N, ammonium-N, total phosphorus, total dissolved phosphorus, dissolved reactive phosphorus (only in the southern lakes and not in Wingra and Fish after 2003), bicarbonate-reactive filtered and unfiltered silica (both discontinued in 2003), dissolved reactive silica, pH, air equilibrated pH (discontinued in 2014 in the northern lakes and in 2020 in the southern lakes), total alkalinity, total inorganic carbon, dissolved inorganic carbon, total organic carbon, dissolved organic carbon, and total particulate matter (only in the northern lakes in this data set; total particulate matter in southern lakes starting in 2000 is available in a separate dataset). Sampling Frequency: Northern lakes- monthly during ice-free season - every 5 weeks during ice-covered season. Southern lakes- Southern lakes samples are collected every 2-4 weeks during the summer stratified period, at least monthly during the fall, and typically only once during the winter, depending on ice conditions. Number of sites: 11</para>
+      </abstract>
+      <keywordSet>
+         <keyword>chemical (all)</keyword>
+         <keyword>chemical limnology</keyword>
+         <keyword>NTL Core Datasets</keyword>
+      </keywordSet>
+      <keywordSet>
+         <keyword>organic matter</keyword>
+         <keyword>inorganic nutrients</keyword>
+         <keyword>alkalinity</keyword>
+         <keyword>ammonia</keyword>
+         <keyword>carbon</keyword>
+         <keyword>dissolved organic carbon</keyword>
+         <keyword>dissolved inorganic carbon</keyword>
+         <keyword>nitrate</keyword>
+         <keyword>nitrogen</keyword>
+         <keyword>nutrients</keyword>
+         <keyword>ph</keyword>
+         <keyword>phosphorus</keyword>
+         <keyword>total nitrogen</keyword>
+         <keyword>total organic carbon</keyword>
+         <keyword>total phosphorus</keyword>
+         <keyword>water chemistry</keyword>
+         <keywordThesaurus>LTER Controlled Vocabulary</keywordThesaurus>
+      </keywordSet>
+      <intellectualRights>This information is released under the Creative Commons license - Attribution - CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User" herein) is required to cite it appropriately in any publication that results from its use. The Data User should realize that these data may be actively used by others for ongoing research and that coordination may be necessary to prevent duplicate publication. The Data User is urged to contact the authors of these data if any questions about methodology or results occur. Where appropriate, the Data User is encouraged to consider collaboration or co-authorship with the authors. The Data User should realize that misinterpretation of data may occur if used out of context of the original study. While substantial efforts are made to ensure the accuracy of data and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are made available "as is." The Data User should be aware, however, that data are updated periodically and it is the responsibility of the Data User to check for new versions of the data. The data authors and the repository where these data were obtained shall not be liable for damages resulting from any use or misinterpretation of the data. Thank you.</intellectualRights>
+      <distribution
+      id="10.6073/pasta/325232e6e4cd1ce04025fa5674f7b782" scope="system"
+          system="https://pasta.edirepository.org">
+         <online>
+            <url
+      function="information">https://doi.org/10.6073/pasta/325232e6e4cd1ce04025fa5674f7b782</url>
+         </online>
+      </distribution>
+      <distribution
+      id="10.6073/pasta/ffa652bb3cb1a2c82c674c3e5354a5b2" scope="system"
+          system="https://pasta.edirepository.org"><online><url
+        function="information">https://doi.org/10.6073/pasta/ffa652bb3cb1a2c82c674c3e5354a5b2</url></online></distribution><coverage>
+         <geographicCoverage>
+            <geographicDescription>Allequash Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6458</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6124</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.0481</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0252</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Big Muskellunge Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6335</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.5935</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.0273</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0051</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Crystal Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6191</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6082</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.0047</northBoundingCoordinate>
+               <southBoundingCoordinate>45.9989</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Sparkling Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.7045</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6945</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.0158</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0024</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Trout Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.7038</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6464</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.079</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0131</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Crystal Bog</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6068</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6057</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.008</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0071</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Trout Bog</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6869</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6854</eastBoundingCoordinate>
+               <northBoundingCoordinate>46.0417</northBoundingCoordinate>
+               <southBoundingCoordinate>46.0407</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Fish Lake</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.6622</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.6439</eastBoundingCoordinate>
+               <northBoundingCoordinate>43.2922</northBoundingCoordinate>
+               <southBoundingCoordinate>43.2821</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Lake Mendota</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.4837</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.3673</eastBoundingCoordinate>
+               <northBoundingCoordinate>43.146</northBoundingCoordinate>
+               <southBoundingCoordinate>43.0766</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Lake Monona</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.4001</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.3251</eastBoundingCoordinate>
+               <northBoundingCoordinate>43.0905</northBoundingCoordinate>
+               <southBoundingCoordinate>43.0451</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <geographicCoverage>
+            <geographicDescription>Lake Wingra</geographicDescription>
+            <boundingCoordinates>
+               <westBoundingCoordinate>-89.4317</westBoundingCoordinate>
+               <eastBoundingCoordinate>-89.4046</eastBoundingCoordinate>
+               <northBoundingCoordinate>43.0581</northBoundingCoordinate>
+               <southBoundingCoordinate>43.0487</southBoundingCoordinate>
+            </boundingCoordinates>
+         </geographicCoverage>
+         <temporalCoverage>
+            <rangeOfDates>
+               <beginDate>
+                  <calendarDate>1981-06-29</calendarDate>
+               </beginDate>
+               <endDate>
+                  <calendarDate>2024-12-31</calendarDate>
+               </endDate>
+            </rangeOfDates>
+         </temporalCoverage>
+      </coverage>
+      <maintenance>
+         <description>
+            <para>ongoing</para>
+         </description>
+      </maintenance>
+      <contact>
+         <organizationName>NTL LTER</organizationName>
+         <address>
+            <deliveryPoint>680 North Park Street</deliveryPoint>
+            <city>Madison</city>
+            <administrativeArea>WI</administrativeArea>
+            <postalCode>53706</postalCode>
+            <country>United States</country>
+         </address>
+         <electronicMailAddress>ntl.infomgr@gmail.com</electronicMailAddress>
+         <userId
+        directory="https://ror.org/">04gq8q482</userId>
+      </contact>
+      <publisher>
+         <organizationName>Environmental Data Initiative</organizationName>
+         <electronicMailAddress>info@edirepository.org</electronicMailAddress>
+         <onlineUrl>https://edirepository.org</onlineUrl>
+         <userId
+      directory="https://ror.org">0330j0z60</userId>
+      </publisher>
+      <pubPlace>Environmental Data Initiative</pubPlace>
+      <methods>
+         <methodStep>
+            <description>
+               <para>Sample Collection and Storage</para>
+               <para>Routine water samples are collected at one station in the deepest part of each lake (see https://portal.edirepository.org/nis/mapbrowse?scope=knb-lter-ntl&amp;identifier=434).</para>
+               <para>Northern lakes- Samples are collected monthly during ice-free periods and every 5 weeks during ice-covered season for the northern lakes. Samples are collected at the top and bottom of the epilimnion, mid-thermocline, and top, middle, and bottom of the hypolimnion. When lakes are not stratified, samples are collected at the top, middle, and bottom of the water column.</para>
+               <para>Southern lakes- Samples are collected twice a month during spring and the summer stratified period, monthly during the fall, and typically only once during the winter (depending on ice conditions). During the summer, Fish Lake, Lake Mendota, and Lake Monona are sampled in an alternating fashion; full vertical profile sampling is done monthly in these 3 lakes, and epilimnion (0-4) samples are collected monthly, with these two different sampling efforts staggered by two weeks. Nutrient sampling of Lake Wingra is limited to monthly surface sampling only.</para>
+               <para>In all lakes, water is collected from each depth by lowering a tube to the targeted depth and pumping water to the surface with a peristaltic pump and if appropriate, passing this water through a 0.45 micron filter capsule (0.45 micron polycarbonate filter before 2015) prior to filling the appropriate clean sample containers.</para>
+               <para>Total and dissolved inorganic and organic carbon: Samples are collected in 24 ml glass vials, capped with septa, leaving no head space. Samples are stored refrigerated at 4 degrees Celsius until analysis, which should occur within 2-3 weeks.</para>
+               <para>Silica, total and dissolved nitrogen and phosphorus (filtered and unfiltered)-Northern lakes: 120 ml LDPE bottles filled in the field with filtered and unfiltered water are acidified to a 1 percent HCl matrix by adding 1 ml of ultra pure concentrated HCl to 100 mls of sample. For every sample acidification event, three acid blanks are created by adding the same acid used on the samples to 100 ml ultra pure water supplied from the lab. Once acidified, the samples are stable at room temperature until analysis, which should occur within one year. Until acidification, the samples should be refrigerated at 4 degrees Celsius.</para>
+               <para>Silica, total and dissolved nitrogen and phosphorus (filtered and unfiltered)-Southern lakes: Analysis of these nutrient fractions is done by both the Wisconsin State Laboratory of Hygiene (SLOH) and by the NTL Water Chemistry Lab, and varies among lakes and over time. Various constituents have been analyzed for the same lake/depth/date, allowing for lab intercomparison. Total N determination via Kjeldahl N + NO2NO3-N was terminated in 2016 and replaced with direct determination of Total N following a 1.5 year period for intercomparison (see Stanley et al. 2019).</para>
+               <para>For lakes Mendota, Monona, and Wingra, 250 ml bottles for TN/TP, NO2NO3-N, and NH4-N; and 60 ml bottles for Si and dissolved reactive phosphorus samples are provided SLOH. These bottles are filled with unfiltered water and the 250 mL bottles are acidified in the lab using ampules of pre-measured volumes of H2SO4 acid provided by SLOH. Note: for non-baseline efforts that involve the collection and analysis of samples for these constituents, the NTL protocols are used for all lakes (i.e., samples are collected and analyzed in house, not by SLOH).</para>
+               <para>Inorganic nitrogen: For NTL lab analysis, 20 ml HDPE plastic containers are filled with ca. 18 ml filtered water and sealed with conical caps. The samples are stored frozen until analysis, which occurs within 6 months. This protocol is also used when samples are collected for dissolved reactive phosphorus and for non-baseline projects.</para>
+               <para>pH and millivolts are measured on the Madison lakes during “profile” sampling periods (every 4 weeks during non-ice months, and usually once during ice-on months. Both air equilibrated and air excluded are conducted for each sample.</para>
+               <para>We measure water column total particulate matter (TPM) monthly during open water at the deepest part of the lake. The sample depths are the same as are used for other water chemistry sample collections. Using a peristaltic pump and tubing, we pump lake water through preweighed 0.45u membrane filters until the filters clog or until we have pumped 500ml. Filters are dried in a 60C drying oven for at least 24 hours, and then weighed on a Sartorius Research analytical balance. Particulates (mg per L) are calculated from the mass on the filter and the volume of lake water filtered.</para>
+               <para>Protocol Log: 1986 -- began collecting TPM samples. Filters were weighed in Madison.</para>
+               <para>2000 -- began weighing filters at Trout Lake Station. A Cahn Model 31 electrobalance is used.</para>
+               <para>2007 -- began using Sartorius Research analytical balance for filter weighing.</para>
+               <para>2021 -- discontinued TPM measurement</para>
+               <para>Sample Analysis</para>
+               <para>Inorganic and organic carbon</para>
+               <para>The detection limit for inorganic carbon is 0.15 ppm, and the analytical range for the method is 60 ppm. The detection limit for organic carbon is 0.30 ppm and the analytical range for the method is 30 ppm. Method Log: Prior to May 2006 samples, inorganic carbon was analyzed by phosphoric acid addition on an OI Model 700 Carbon Analyzer. From May 2006, inorganic carbon is still analyzed by phosphoric acid addition, on a Shimadzu TOC-V-csh Total Organic Carbon Analyzer until April 2016. From April 2016 to present, samples have been run on a Shimadzu TOC-L-cph Total Organic Carbon Analyzer. Method Log: Prior to May 2006 samples, organic carbon was analyzed by heated persulfate digestion on an OI Model 700 Carbon Analyzer. From May 2006, organic carbon is analyzed by combustion, on a Shimadzu TOC-V-csh Total Organic Carbon Analyzer until April 2016. From April 2016 to present, samples have been run on a Shimadzu TOC-L-cph Total Organic Carbon Analyzer.</para>
+               <para>Dissolved reactive silica</para>
+               <para>Dissolved reactive silica is determined by the Heteropoly Blue Method and the absorption is measured at 820 nm. The detection limit for silicon is 6 ppb and the analytical range is 15000 ppb. Method Log These determinations were performed manually using a Bausch and Lomb Spectrophotometer from the beginning of the project until April 1984. From 1984 through 2005, dissolved reactive silicon was determined on a Technicon AutoAnalyzer II. From January 2006 to present, samples are run on an Astoria-Pacific Astoria II AutoAnalyzer.</para>
+               <para>Total and total dissolved nitrogen and phosphorus</para>
+               <para>The samples must first be prepared for analysis by adding an NaOH–Persulfate digestion reagent and heated for an hour at 120 degrees C and 18-20 psi in an autoclave. The samples are analyzed for total nitrogen and total phosphorus simultaneously by automated colorimetric spectrophotometry, using a segmented flow autoanalyzer. Total nitrogen is determined by utilizing the automated cadmium reduction method, as described in Standard Methods, where the absorption is monitored at 520 nm. The detection limit for total and dissolved nitrogen is approximately 21 ppb and the analytical range for the method extends to 2500 ppb. The detection limit for total phosphorus is approximately 3 ppb and the analytical range for the method extends to 800 ppb. Method Log: Prior to January 2006 samples, total nitrogen was determined on a Technicon segmented flow autoanalyzer. From 2006 to present, total nitrogen is determined by an Astoria-Pacific Astoria II segmented flow autoanalyzer.</para>
+            </description>
+         </methodStep>
+      </methods>
+      <project>
+         <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1980</title>
+         <personnel>
+            <individualName>
+               <givenName>John</givenName>
+               <givenName>J</givenName>
+               <surName>Magnuson</surName>
+            </individualName>
+            <organizationName>University of Wisconsin-Madison</organizationName>
+            <role>PI</role>
+         </personnel>
+         <award>
+            <funderName>National Science Foundation LTER</funderName>
+            <awardNumber>LTER 8012313</awardNumber>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+         </award>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1986</title>
+            <personnel>
+               <individualName>
+                  <givenName>John</givenName>
+                  <givenName>J</givenName>
+                  <surName>Magnuson</surName>
+               </individualName>
+               <organizationName>University of Wisconsin-Madison</organizationName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 8514330</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1991</title>
+            <personnel>
+               <individualName>
+                  <givenName>John</givenName>
+                  <givenName>J</givenName>
+                  <surName>Magnuson</surName>
+               </individualName>
+               <organizationName>University of Wisconsin-Madison</organizationName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 9011660</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 1996</title>
+            <personnel>
+               <individualName>
+                  <givenName>Stephen</givenName>
+                  <givenName>R</givenName>
+                  <surName>Carpenter</surName>
+               </individualName>
+               <organizationName>University of Wisconsin-Madison</organizationName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 9632853</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2002</title>
+            <personnel>
+               <individualName>
+                  <givenName>Stephen</givenName>
+                  <givenName>R</givenName>
+                  <surName>Carpenter</surName>
+               </individualName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 0217533</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2008</title>
+            <personnel>
+               <individualName>
+                  <givenName>Emily</givenName>
+                  <givenName>H</givenName>
+                  <surName>Stanley</surName>
+               </individualName>
+               <organizationName>University of Wisconsin-Madison</organizationName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 0822700</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2014</title>
+            <personnel>
+               <individualName>
+                  <givenName>Emily</givenName>
+                  <givenName>H</givenName>
+                  <surName>Stanley</surName>
+               </individualName>
+               <organizationName>University of Wisconsin-Madison</organizationName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 1440297</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+         <relatedProject>
+            <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin 2021</title>
+            <personnel>
+               <individualName>
+                  <givenName>Emily</givenName>
+                  <givenName>H</givenName>
+                  <surName>Stanley</surName>
+               </individualName>
+               <role>PI</role>
+            </personnel>
+            <award>
+               <funderName>National Science Foundation</funderName>
+               <awardNumber>LTER 2025928</awardNumber>
+               <title>LTER: Comparative Studies of a Suite of Lakes in Wisconsin</title>
+            </award>
+         </relatedProject>
+      </project>
+      <dataTable
+      id="0ff1fd13116d6097376e3745194cdc5f" scope="document"
+          system="https://pasta.edirepository.org">
+         <entityName>Chemical Limnology of North Temperate Lakes LTER Primary Study Lakes: Nutrients, pH and Carbon</entityName>
+         <entityDescription>Chemical Limnology of North Temperate Lakes LTER Primary Study Lakes: Nutrients, pH and Carbon</entityDescription>
+         <physical>
+            <objectName>ntl1_v15.csv</objectName>
+            <size
+          unit="byte">2804618</size>
+            <authentication
+              method="MD5">ce53086cf303d5b9c286f2dd25aa5480</authentication>
+            <dataFormat>
+               <textFormat>
+                  <numHeaderLines>1</numHeaderLines>
+                  <recordDelimiter>\r\n</recordDelimiter>
+                  <attributeOrientation>column</attributeOrientation>
+                  <simpleDelimited>
+                     <fieldDelimiter>,</fieldDelimiter>
+                     <quoteCharacter>"</quoteCharacter>
+                  </simpleDelimited>
+               </textFormat>
+            </dataFormat>
+            <distribution>
+               <online>
+                  <url
+          function="download">https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/1/65/0ff1fd13116d6097376e3745194cdc5f</url>
+               </online>
+            </distribution>
+         </physical>
+         <attributeList>
+            <attribute
+          id="d16aa021-9dc9-4a99-b238-b3021fb10441"
+          xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+               <attributeName>lakeid</attributeName>
+               <attributeLabel>lake name abbreviation</attributeLabel>
+               <attributeDefinition>lake name abbreviation</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain>
+                           <codeDefinition>
+                              <code>AL</code>
+                              <definition>Allequash Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>BM</code>
+                              <definition>Big Muskellunge Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>CB</code>
+                              <definition>Bog 27-2 (Crystal Bog)</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>CR</code>
+                              <definition>Crystal Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>FI</code>
+                              <definition>Fish Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>ME</code>
+                              <definition>Lake Mendota</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>MO</code>
+                              <definition>Lake Monona</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>SP</code>
+                              <definition>Sparkling Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>TB</code>
+                              <definition>Bog 12-15 (Trout Bog)</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>TR</code>
+                              <definition>Trout Lake</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>WI</code>
+                              <definition>Lake Wingra</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+          id="db190678-cbe2-4086-ad97-a91e7e415051"
+          xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+              xmlns:xs="http://www.w3.org/2001/XMLSchema">
+               <attributeName>year4</attributeName>
+               <attributeLabel>year</attributeLabel>
+               <attributeDefinition>year</attributeDefinition>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>nominalYear</standardUnit>
+                     </unit>
+                     <precision>1</precision>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Year">http://qudt.org/vocab/unit/YR</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+          id="920086d2-991c-4986-ad29-c02b13ad55be"
+          xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+                    xmlns:xs="http://www.w3.org/2001/XMLSchema">
+               <attributeName>daynum</attributeName>
+               <attributeLabel>day of year</attributeLabel>
+               <attributeDefinition>day of year</attributeDefinition>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>nominalDay</standardUnit>
+                     </unit>
+                     <precision>1</precision>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">1</minimum>
+                           <maximum
+              exclusive="false">366</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Day">http://qudt.org/vocab/unit/DAY</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+          id="87c764e3-2b19-4221-93ea-84a647168e2d"
+          xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+               <attributeName>sampledate</attributeName>
+               <attributeLabel>sample date</attributeLabel>
+               <attributeDefinition>sample date</attributeDefinition>
+               <storageType>date</storageType>
+               <measurementScale>
+                  <dateTime>
+                     <formatString>YYYY-MM-DD</formatString>
+                  </dateTime>
+               </measurementScale>
+            </attribute>
+            <attribute
+            id="2fe2e179-ebf3-4fb2-8840-aec597338c0a">
+               <attributeName>depth</attributeName>
+               <attributeLabel>sample depth meter</attributeLabel>
+               <attributeDefinition>depth at which the sample or measurement was taken</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>meter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Metre">http://qudt.org/vocab/unit/M</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="4b35bce4-9968-4cb4-8b3c-a55e72787a4e">
+               <attributeName>rep</attributeName>
+               <attributeLabel>rep</attributeLabel>
+               <attributeDefinition>sample replicate</attributeDefinition>
+               <storageType
+          typeSystem="XML Schema Datatypes">string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <textDomain>
+                           <definition>text</definition>
+                        </textDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+            id="25dff18d-f348-493b-aadc-d28db9aae62a">
+               <attributeName>sta</attributeName>
+               <attributeLabel>sta</attributeLabel>
+               <attributeDefinition>Location station of sample</attributeDefinition>
+               <storageType
+          typeSystem="XML Schema Datatypes">string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <textDomain>
+                           <definition>text</definition>
+                        </textDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="93539170-0085-4836-a2e9-57edc9fd3f5d">
+               <attributeName>event</attributeName>
+               <attributeLabel>Sampling Event</attributeLabel>
+               <attributeDefinition>sampling event</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>Chem</code>
+                              <definition>Samples are taken during one of the monthly (but non-quarterly) chemistry profile sampling events</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Non-chem</code>
+                              <definition>Samples are not taken during one of the monthly (but non-quarterly) chemistry profile sampling events</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Other</code>
+                              <definition>Undesignated type of sample event</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Quarterly</code>
+                              <definition>Samples are taken during one of the four quarterly sampling events</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+            id="c308dca2-7dee-4c0f-b285-33fc4e6c85f9">
+               <attributeName>ph</attributeName>
+               <attributeLabel>pH</attributeLabel>
+               <attributeDefinition>pH</attributeDefinition>
+               <storageType
+                    typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>dimensionless</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">0</minimum>
+                           <maximum
+              exclusive="false">14</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Unitless">http://qudt.org/vocab/unit/UNITLESS</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="120b8929-2fe9-4728-9471-3cf6005e5dab">
+               <attributeName>phair</attributeName>
+               <attributeLabel>pH air equilibrated</attributeLabel>
+               <attributeDefinition>pH air equilibrated</attributeDefinition>
+               <storageType
+                    typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>dimensionless</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                        <bounds>
+                           <minimum
+                    exclusive="false">0</minimum>
+                           <maximum
+              exclusive="false">14</maximum>
+                        </bounds>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Unitless">http://qudt.org/vocab/unit/UNITLESS</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="ae7613c0-6be7-4264-8323-f483518fae27">
+               <attributeName>alk</attributeName>
+               <attributeLabel>alkalinity</attributeLabel>
+               <attributeDefinition>alkalinity</attributeDefinition>
+               <storageType
+          typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>microequivalentPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+            </attribute>
+            <attribute
+            id="713b5167-e2a7-43da-ae41-9f0c146668cf">
+               <attributeName>dic</attributeName>
+               <attributeLabel>dissolved inorganic carbon</attributeLabel>
+               <attributeDefinition>dissolved inorganic carbon</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="737131d7-1470-4d4f-8a12-9cb0ac2933c9">
+               <attributeName>tic</attributeName>
+               <attributeLabel>total inorganic carbon</attributeLabel>
+               <attributeDefinition>total inorganic carbon</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="a2098f75-506f-4a0d-832b-e6c454ca7d1c">
+               <attributeName>doc</attributeName>
+               <attributeLabel>dissolved organic carbon</attributeLabel>
+               <attributeDefinition>dissolved organic carbon</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="f4452c55-18ee-4013-83d1-555555acb552">
+               <attributeName>toc</attributeName>
+               <attributeLabel>total organic carbon</attributeLabel>
+               <attributeDefinition>total organic carbon</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="0e911932-0c3c-4837-bcd5-ea29ae956014">
+               <attributeName>no3no2</attributeName>
+               <attributeLabel>(NO3 + NO2) - N</attributeLabel>
+               <attributeDefinition>(NO3 + NO2) - N</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>microgramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Microgram per Litre">http://qudt.org/vocab/unit/MicroGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="04d1c1cd-4f60-4d4d-b229-3cf657e21cf2">
+               <attributeName>no2</attributeName>
+               <attributeLabel>NO2</attributeLabel>
+               <attributeDefinition>NO2</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>microgramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Microgram per Litre">http://qudt.org/vocab/unit/MicroGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="63b8fa83-6a66-41af-bfa6-d1086080c31a">
+               <attributeName>nh4</attributeName>
+               <attributeLabel>NH4 - N</attributeLabel>
+               <attributeDefinition>NH4 - N</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>microgramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Microgram per Litre">http://qudt.org/vocab/unit/MicroGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="0ea25678-94f9-4d5a-b98d-f669ac85c68f">
+               <attributeName>totnf</attributeName>
+               <attributeLabel>total N filtered</attributeLabel>
+               <attributeDefinition>total dissolved N (filtered sample)</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>microgramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Microgram per Litre">http://qudt.org/vocab/unit/MicroGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="db7f8747-f8e4-4072-a9ea-b82303027333">
+               <attributeName>totnuf</attributeName>
+               <attributeLabel>total N unfiltered</attributeLabel>
+               <attributeDefinition>total N (unfiltered sample)</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>microgramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Microgram per Litre">http://qudt.org/vocab/unit/MicroGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="290428b3-fc95-4a90-a022-5737e4dfa601">
+               <attributeName>totpf</attributeName>
+               <attributeLabel>total P filtered</attributeLabel>
+               <attributeDefinition>total dissolved P (filtered sample)</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>microgramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Microgram per Litre">http://qudt.org/vocab/unit/MicroGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="b3bbb852-6aa8-41aa-803b-0ee0a742abca">
+               <attributeName>totpuf</attributeName>
+               <attributeLabel>total P unfiltered</attributeLabel>
+               <attributeDefinition>total P unfiltered</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>microgramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Microgram per Litre">http://qudt.org/vocab/unit/MicroGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="f5dd33aa-d59c-48b2-983e-05215bba51b8">
+               <attributeName>drsif</attributeName>
+               <attributeLabel>drsif</attributeLabel>
+               <attributeDefinition>dissolved reactive silica filtered</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>microgramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Microgram per Litre">http://qudt.org/vocab/unit/MicroGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="91e45314-1ee3-4e9b-baf6-a17334ce7b8d">
+               <attributeName>brsif</attributeName>
+               <attributeLabel>brsif</attributeLabel>
+               <attributeDefinition>bicarbonate reactive silica filtered</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>microgramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Microgram per Litre">http://qudt.org/vocab/unit/MicroGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="59d6a366-99b3-4ab7-8110-38e3cf70cdcc">
+               <attributeName>brsiuf</attributeName>
+               <attributeLabel>bicarb reactive silica unfilt.</attributeLabel>
+               <attributeDefinition>bicarbonate reactive silica unfiltered</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>microgramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Microgram per Litre">http://qudt.org/vocab/unit/MicroGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="2f449f2c-6154-44f7-ab09-127f63307765">
+               <attributeName>tpm</attributeName>
+               <attributeLabel>total particulate matter</attributeLabel>
+               <attributeDefinition>total particulate matter</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="8a8c1946-3f4a-4394-81a2-84156c6454c7">
+               <attributeName>totnuf_wslh</attributeName>
+               <attributeLabel>Total Nitrogen Unfiltered</attributeLabel>
+               <attributeDefinition>Total Nitrogen (unfiltered) from WI State Lab of Hygiene</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="83f2de61-ae53-4b34-9797-fde0238e6f10">
+               <attributeName>no3no2_wslh</attributeName>
+               <attributeLabel>Nitrate + Nitrite Nitrogen</attributeLabel>
+               <attributeDefinition>Nitrate plus Nitrite Nitrogen from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="a3d04171-b702-409e-b3b2-793a8aa6ca9c">
+               <attributeName>nh4_wslh</attributeName>
+               <attributeLabel>Ammonium Nitrogen</attributeLabel>
+               <attributeDefinition>Ammonium Nitrogen from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="c663b905-8b9c-4ca5-818e-88e3d668906f">
+               <attributeName>kjdl_n_wslh</attributeName>
+               <attributeLabel>Total Kjeldahl Nitrogen</attributeLabel>
+               <attributeDefinition>Total Kjeldahl Nitrogen from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="8ff171c3-0143-4b0e-bf23-1319e72a6625">
+               <attributeName>totpuf_wslh</attributeName>
+               <attributeLabel>Total Phosphorus Unfiltered</attributeLabel>
+               <attributeDefinition>Total Phosphorus Unfiltered from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="632f1b2a-27b3-42a4-bbe7-095efbce27d8">
+               <attributeName>drp_wslh</attributeName>
+               <attributeLabel>Dissolved Reactive Phosphorus</attributeLabel>
+               <attributeDefinition>Dissolved Reactive Phosphorus from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+            id="651a285d-bdb2-46fe-97d1-8d42c3af85aa">
+               <attributeName>drsif_wslh</attributeName>
+               <attributeLabel>Dissolved Reactive Silica</attributeLabel>
+               <attributeDefinition>Dissolved Reactive Silica from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType
+              typeSystem="XML Schema Datatypes">float</storageType>
+               <measurementScale>
+                  <ratio>
+                     <unit>
+                        <standardUnit>milligramPerLiter</standardUnit>
+                     </unit>
+                     <numericDomain>
+                        <numberType>real</numberType>
+                     </numericDomain>
+                  </ratio>
+               </measurementScale>
+               <annotation>
+                  <propertyURI
+              label="has unit">http://qudt.org/schema/qudt/hasUnit</propertyURI>
+                  <valueURI
+          label="Milligram per Litre">http://qudt.org/vocab/unit/MilliGM-PER-L</valueURI>
+               </annotation>
+            </attribute>
+            <attribute
+                  id="e28d5895-8a30-41d0-a0b5-e43fbe0ec953">
+               <attributeName>flagdepth</attributeName>
+               <attributeLabel>data flag for depth</attributeLabel>
+               <attributeDefinition>data flag for depth</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="2607e189-a97d-49aa-98ae-9138741a1dd6">
+               <attributeName>flagph</attributeName>
+               <attributeLabel>data flag for ph</attributeLabel>
+               <attributeDefinition>data flag for ph</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="2aa6becd-2273-4ff0-abb6-7e5b49df3a51">
+               <attributeName>flagphair</attributeName>
+               <attributeLabel>data flag for phair</attributeLabel>
+               <attributeDefinition>data flag for phair</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Peak absorbance not near 665 nm</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+            id="1fa02714-bcfa-4793-bba4-638a6f49d861">
+               <attributeName>flagalk</attributeName>
+               <attributeLabel>data flag for alk</attributeLabel>
+               <attributeDefinition>data flag for alkalinity</attributeDefinition>
+               <storageType
+          typeSystem="XML Schema Datatypes">string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <textDomain>
+                           <definition>text</definition>
+                        </textDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+            id="52137082-c3fe-45d3-9e44-f53be74ee383">
+               <attributeName>flagdic</attributeName>
+               <attributeLabel>data flag for dic</attributeLabel>
+               <attributeDefinition>data flag for dissolved inorganic carbon</attributeDefinition>
+               <storageType
+          typeSystem="XML Schema Datatypes">string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <textDomain>
+                           <definition>text</definition>
+                        </textDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="5b2086aa-38b6-46d8-a3c7-dd8aadeda616">
+               <attributeName>flagtic</attributeName>
+               <attributeLabel>data flag for tic</attributeLabel>
+               <attributeDefinition>data flag for total inorganic carbon</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+            id="b71f8d80-000c-4271-b3a0-1c5d76756343">
+               <attributeName>flagdoc</attributeName>
+               <attributeLabel>data flag for doc</attributeLabel>
+               <attributeDefinition>data flag for dissolved organic carbon</attributeDefinition>
+               <storageType
+          typeSystem="XML Schema Datatypes">string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <textDomain>
+                           <definition>text</definition>
+                        </textDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="de4c4604-56dc-4633-8e70-665f7af54016">
+               <attributeName>flagtoc</attributeName>
+               <attributeLabel>data flag for toc</attributeLabel>
+               <attributeDefinition>data flag for total organic carbon</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Peak absorbance not near 665 nm</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+            id="475c75df-88d9-4a60-9ecc-21daef141630">
+               <attributeName>flagno3no2</attributeName>
+               <attributeLabel>data flag for no3no2</attributeLabel>
+               <attributeDefinition>data flag for no3no2-n</attributeDefinition>
+               <storageType
+          typeSystem="XML Schema Datatypes">string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <textDomain>
+                           <definition>text</definition>
+                        </textDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="3b88ba85-2d1b-4dc6-b874-39456f9d4e66">
+               <attributeName>flagno2</attributeName>
+               <attributeLabel>data flag for NO2</attributeLabel>
+               <attributeDefinition>data flag for NO2</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="yes"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>A</code>
+                              <definition>Sample suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>B</code>
+                              <definition>Standard curve/reduction suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>C</code>
+                              <definition>No sample taken</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>D</code>
+                              <definition>Sample lost</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit -- non SLOH data</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+            id="2eb54b14-a0b9-4093-ad5a-5c4afa826942">
+               <attributeName>flagnh4</attributeName>
+               <attributeLabel>data flag for nh4</attributeLabel>
+               <attributeDefinition>data flag for nh4</attributeDefinition>
+               <storageType
+          typeSystem="XML Schema Datatypes">string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <textDomain>
+                           <definition>text</definition>
+                        </textDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="7c4be333-507e-4eb7-8a74-77094509c694">
+               <attributeName>flagtotnf</attributeName>
+               <attributeLabel>data flag for totnf</attributeLabel>
+               <attributeDefinition>data flag for totnf</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Peak absorbance not near 665 nm</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="c938bb52-b806-4e61-ac1c-202f72acc6ff">
+               <attributeName>flagtotnuf</attributeName>
+               <attributeLabel>data flag for totnuf</attributeLabel>
+               <attributeDefinition>data flag for totnuf</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="5aa8bebc-2863-43e9-b7fb-3cf4ba584e3f">
+               <attributeName>flagtotpf</attributeName>
+               <attributeLabel>data flag for totpf</attributeLabel>
+               <attributeDefinition>data flag for totpf</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="30be9ea6-26dc-4431-8a78-355a7dd1e45f">
+               <attributeName>flagtotpuf</attributeName>
+               <attributeLabel>data flag for totpuf</attributeLabel>
+               <attributeDefinition>data flag for totpuf</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="064aaeca-b0b0-4b6e-8cb3-43ea044ab5cb">
+               <attributeName>flagdrsif</attributeName>
+               <attributeLabel>data flag for drsif</attributeLabel>
+               <attributeDefinition>data flag for drsif</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Peak absorbance not near 665 nm</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="15701175-a7ad-42b7-aec0-76a9671f4c4e">
+               <attributeName>flagbrsif</attributeName>
+               <attributeLabel>data flag for brsif</attributeLabel>
+               <attributeDefinition>data flag for brsif</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="1c7e5230-d734-48a6-bc15-2da59ba1d03b">
+               <attributeName>flagbrsiuf</attributeName>
+               <attributeLabel>data flag for brsiuf</attributeLabel>
+               <attributeDefinition>data flag for brsiuf</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="5d3fdd46-dca7-4b9c-b6c7-9bd87963133e">
+               <attributeName>flagtpm</attributeName>
+               <attributeLabel>data flag for tpm</attributeLabel>
+               <attributeDefinition>data flag for tpm</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="50b17375-1684-4465-a841-b99f6bbeb026">
+               <attributeName>flagtotnuf_wslh</attributeName>
+               <attributeLabel>data flag for totnuf</attributeLabel>
+               <attributeDefinition>data flag for totnuf from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Peak absorbance not near 665 nm</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="3b1ab758-3a3f-4f6e-9ddc-5320f5fa8106">
+               <attributeName>flagno3no2_wslh</attributeName>
+               <attributeLabel>data flag for no3no2</attributeLabel>
+               <attributeDefinition>data flag for no3no2 from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="7adf8da0-06a4-44b9-bd09-297a92dd379b">
+               <attributeName>flagnh4_wslh</attributeName>
+               <attributeLabel>data flag for nh4</attributeLabel>
+               <attributeDefinition>data flag for nh4 from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="5fc056ac-5962-4e6b-91ae-948fdb1c7639">
+               <attributeName>flagkjdl_n_wslh</attributeName>
+               <attributeLabel>data flag for kjdl_n</attributeLabel>
+               <attributeDefinition>data flag for kjdl_n from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="bd9890d5-be1b-4915-a071-e47893c8e68a">
+               <attributeName>flagtotpuf_wslh</attributeName>
+               <attributeLabel>data flag for totpuf</attributeLabel>
+               <attributeDefinition>data flag for totpuf from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Peak absorbance not near 665 nm</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+                  id="5846fe8c-91b1-45ef-afa7-2474477d9c93">
+               <attributeName>flagdrp_wslh</attributeName>
+               <attributeLabel>data flag for drp</attributeLabel>
+               <attributeDefinition>data flag for drp from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType>string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <enumeratedDomain
+                  enforced="no"
+                  xmlns:ds="eml://ecoinformatics.org/dataset-2.1.0"
+          xmlns:xs="http://www.w3.org/2001/XMLSchema">
+                           <codeDefinition>
+                              <code>E</code>
+                              <definition>Average of duplicate analyses</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>F</code>
+                              <definition>Duplicate analyses in error</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>G</code>
+                              <definition>Analysed late</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>H</code>
+                              <definition>Outside of standard range</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>I</code>
+                              <definition>Outside of data entry constraints</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>J</code>
+                              <definition>Non standard routine followed</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>K</code>
+                              <definition>Data suspect</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>L</code>
+                              <definition>Data point and blind value differ by more than 15%</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>M</code>
+                              <definition>More than t</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>N</code>
+                              <definition>Sample retested</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>O</code>
+                              <definition>Value suspect but total pigment(CHL + PHAEO) value accurate</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>P</code>
+                              <definition>TPM uncorrected for humidity change between filter weighing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>Q</code>
+                              <definition>Quality control comments on SLOH lab sheet</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>R</code>
+                              <definition>Value between LOD and LOQ</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>S</code>
+                              <definition>Value below detection limit; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>T</code>
+                              <definition>Sample contaminated; data not reported</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>U</code>
+                              <definition>Equipment malfunction produced bad value; value set to missing;</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>V</code>
+                              <definition>Could not be computed; set to missing</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>W</code>
+                              <definition>negative light value; set to zero</definition>
+                           </codeDefinition>
+                           <codeDefinition>
+                              <code>X</code>
+                              <definition>Value below detection limit (non-SLOH data)</definition>
+                           </codeDefinition>
+                        </enumeratedDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+            <attribute
+            id="7e83ed9d-39ee-4756-a1e1-c1e0a9964876">
+               <attributeName>flagdrsif_wslh</attributeName>
+               <attributeLabel>data flag for drsif</attributeLabel>
+               <attributeDefinition>data flag for drsif from WI State Lab. of Hygiene</attributeDefinition>
+               <storageType
+        typeSystem="XML Schema Datatypes">string</storageType>
+               <measurementScale>
+                  <nominal>
+                     <nonNumericDomain>
+                        <textDomain>
+                           <definition>text</definition>
+                        </textDomain>
+                     </nonNumericDomain>
+                  </nominal>
+               </measurementScale>
+            </attribute>
+         </attributeList>
+         <caseSensitive>no</caseSensitive>
+         <numberOfRecords>20441</numberOfRecords>
+      </dataTable>
+   </dataset>
+   <additionalMetadata>
+      <metadata>
+         <fetchedFromEDI
+        dateFetched="2025-04-23"
+        packageID="knb-lter-ntl.1.60"/>
+      </metadata>
+   </additionalMetadata>
+   <additionalMetadata>
+      <metadata>
+         <importedFromXML
+        dateImported="2025-04-23" filename="knb-lter-ntl.1.60.xml"
+        taxonomicCoverageExempt="True"/>
+      </metadata>
+   </additionalMetadata>
+   <additionalMetadata>
+      <metadata>
+         <emlEditor
+        app="ezEML" release="2026.04.08"/>
+      </metadata>
+   </additionalMetadata>
+</eml:eml>

@@ -517,8 +517,13 @@ if os.path.exists(os.path.join("data", "phytoplankton_tidy", "composition.csv"))
     phy = {"groups": list(_c.columns[5:]), "rows": {s: g.drop(columns="siteID").values.tolist() for s, g in _c.groupby("siteID")},
            "stats": json.load(open(os.path.join("data", "phytoplankton_tidy", "evaluation.json")))}
 
-# ---- study-area map (study_map.py), nitrate vs C:N (nitrate_vs_algae.py), nitrifiers (nitrifiers.py) ----
-study_map = ncn = nif = None
+# ---- study-area map (study_map.py), nitrate vs C:N (nitrate_vs_algae.py), nitrifiers (nitrifiers.py, ntl_microbes.py) ----
+study_map = ncn = nif = men = refr = None
+if os.path.exists(os.path.join("data", "spring_tidy", "refreeze_daily.csv")):  # refreeze_2024.py
+    _r = pd.read_csv(os.path.join("data", "spring_tidy", "refreeze_daily.csv"))
+    _l, _k = _r[(_r["kind"] == "light") & _r["pct"].notna()], _r[_r["kind"] == "temp"]
+    refr = {"light": [[r.site, r.day, int(r.hor_ver), round(r.pct, 1)] for r in _l.itertuples()], "temp": _k[["site", "day", "depth", "v"]].values.tolist(),
+            "stats": json.load(open(os.path.join("data", "spring_tidy", "refreeze_2024.json")))}
 if os.path.exists(os.path.join("data", "landscape", "study_map.json")):
     study_map = json.load(open(os.path.join("data", "landscape", "study_map.json")))
 if os.path.exists(os.path.join("data", "chemistry", "nitrate_vs_algae.csv")):
@@ -534,7 +539,12 @@ if os.path.exists(os.path.join("data", "microbes_tidy", "nitrifiers.csv")):
            "mid": [[int(y), round(float(r.CRAM), 4), round(float(r.LIRO), 4)] for y, r in _w.iterrows()],
            "ice": _i[(_i["site"] == "LIRO") & (_i["winter"] >= 2019)][["ice_on", "ice_off"]].values.tolist()}
 
-data = {"studyMap": study_map, "ncn": ncn, "nif": nif, "inv": inv, "phy": phy, "lrl": lrl, "uia": uia, "phen": phen, "deaths": deaths, "extra": extra, "ntl": ntl, "landscape": landscape, "cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
+if os.path.exists(os.path.join("data", "ntl_microbes", "mendota_nitrifiers.csv")):
+    _d = pd.read_csv(os.path.join("data", "ntl_microbes", "mendota_nitrifiers.csv"))
+    _t = json.load(open(os.path.join("data", "ntl_microbes", "ntl_microbes_tests.json")))
+    men = {"rows": _d[["date", "season", "nitrosospira_pct", "nitrotoga_pct"]].values.tolist(),
+           "tests": {k: _t[k] for k in ("nitrosospira_pct", "nitrotoga_pct")}}
+data = {"studyMap": study_map, "ncn": ncn, "nif": nif, "men": men, "refr": refr, "inv": inv, "phy": phy, "lrl": lrl, "uia": uia, "phen": phen, "deaths": deaths, "extra": extra, "ntl": ntl, "landscape": landscape, "cam": cam, "chem": chem, "algae": algae, "ftHomog": ft_homog, "ftHomogStats": ft_homog_stats, "warm": warm, "ftLong": ft_long, "ftLongStats": ft_long_stats, "ftSeason": ft_season if white_rows else [], "white": white_rows, "whiteCal": white_cal, "thick": thick_rows, "thickModel": thick_model, "snowSeason": snow_season, "iceFits": ice_fits, "airSeason": air_season, "s1": s1_rows, "s2dates": s2_dates, "s2scenes": s2_scenes, "snow": snow_rows, "air": air_rows, "ice": ice_rows, "chain": chain_rows, "par": par_rows, "prof": prof_rows, "gas": gas_rows}
 html = open("dashboard_template.html").read().replace("/*__DATA__*/null", json.dumps(data, separators=(",", ":")))
 open("winter_under_ice_dashboard.html", "w").write(html)
 print("wrote winter_under_ice_dashboard.html", round(len(html) / 1024), "KB")

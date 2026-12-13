@@ -1,0 +1,5 @@
+Manifest file for knb-lter-ntl.1.65.zip created on Sun Dec 13 00:05:44 UTC 2026
+ntl1_v15.csv (2804618 bytes)
+knb-lter-ntl.1.65.xml (179289 bytes)
+knb-lter-ntl.1.65.txt (107132 bytes)
+knb-lter-ntl.1.65.report.xml (35083 bytes)

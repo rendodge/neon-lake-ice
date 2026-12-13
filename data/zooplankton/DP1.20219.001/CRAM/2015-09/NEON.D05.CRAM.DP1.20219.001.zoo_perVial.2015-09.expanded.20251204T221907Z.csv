@@ -1,0 +1,5 @@
+uid,domainID,siteID,namedLocation,startDate,collectDate,sampleID,sampleCode,scientificName,taxonID,morphospeciesID,referenceCount,referenceID,referenceCode,archiveLabSampleMedium,laboratoryName,dataQF
+"e466ff4c-1114-48c6-b669-55dcaa631485","D05","CRAM","CRAM.AOS.littoral2","2015-09-14T17:00Z","2015-09-14T17:00Z","CRAM.20150914.SCHINDLERPATALAS.1",,"Polyarthra sp.","POLSP20",,1,,,,"GEI Consultants Inc.","legacyData"
+"cae982cf-953f-4bb2-b907-a371c677e03e","D05","CRAM","CRAM.AOS.littoral1","2015-09-14T17:00Z","2015-09-14T17:00Z","CRAM.20150914.SCHINDLERPATALAS.2",,"Keratella taurocephala","KERTAU",,1,,,,"GEI Consultants Inc.","legacyData"
+"77d68a76-57d7-4d0f-b968-5a7555cefc3e","D05","CRAM","CRAM.AOS.littoral1","2015-09-14T17:00Z","2015-09-14T17:00Z","CRAM.20150914.SCHINDLERPATALAS.2",,"Eubosmina tubicen","EUBTUB",,1,,,,"GEI Consultants Inc.","legacyData"
+"ebaf0f91-e45a-4f25-a716-acf330812b50","D05","CRAM","CRAM.AOS.littoral2","2015-09-14T17:00Z","2015-09-14T17:00Z","CRAM.20150914.SCHINDLERPATALAS.1",,"Trichocerca multicrinis","TRIMUL",,1,,,,"GEI Consultants Inc.","legacyData"

@@ -1,0 +1,695 @@
+
+  
+    
+      uid=NTL,o=EDI,dc=edirepository,dc=org
+      all
+    
+    
+      public
+      read
+    
+  
+  
+    doi:10.6073/pasta/3a3684166f857e7a5cfabe32911d1d0dMicrobial Community Composition in Lakes - Taxonomic/Ecological characteristics of the sample at North Temperate Lakes LTER 2000 - 2007
+    
+      Angela Kent
+      NTL LTER
+      			Urbana, IL 61801  
+      (217) 333-4216
+      akent@uiuc.edu
+      0000-0003-1837-2382
+    
+    
+      Katherine McMahon
+      University of Wisconsin
+      			1415 Engineering Dr
+			Madison, WI 53706  
+      (608) 263-3137
+      tmcmahon@engr.wisc.edu
+      0000-0002-7038-026X
+    
+    
+      Ryan Newton
+      NTL LTER
+      			Madison, WI 53706  
+      (608) 262-3967
+      rjnewton@wisc.edu
+      0000-0001-8946-0035
+    
+    
+      Anthony Yannarell
+      NTL LTER
+      acyann@email.unc.edu
+    
+    
+      North Temperate Lakes LTER
+      			Center for Limnology, UW Madison
+			Madison, WI 53706  United States
+      infomgr@lter.limnology.wisc.edu
+    
+    2022-11-17
+    english
+    
+      Microbial community composition is inferred by a combination of automated ribosomal
+				intergenic spacer analysis (ARISA) and PCR-generated clone library analysis. Clone libraries
+				include both the 16S rRNA gene and the 16S-23S ribosomal intergenic spacer fragment.
+				Phylogenetic assignments for individual ARISA fragments are obtained by comparing the ARISA
+				fragment length from each clone to all of the profiles stored in our database. We have
+				analyzed over 3900 clones obtained from 41 lakes that represent the range of trophic types
+				found in temperate landscapes. Querying by a combination of taxonomic and ecological
+				characteristics of the sample allows the user to retrieve sample information [sample IDs,
+				sample dates, lake information (region, type, size, depth) and physical/chemical data (water
+				temperature, clarity, pH, DOC, SUVA, TN, TP, nitrates/nitrites)] and clone information
+				[clone IDs, sequence data, and characteristics of the sequence (length, chimera status,
+				accession number, taxonomic affiliation)]. The data can be filtered by ecological
+				characteristics of the sample [lake name, sample date, lake information (region, type, size,
+				depth)] and taxonomic characteristics of the community members [clone ID, ARISA fragment
+				length (raw or binned), and/or taxonomic characteristics (Phylum and Phylum-Class)]. The
+				output can include links to individual sample records, which contain links to the taxonomic
+				composition of the sample inferred by dynamically matching clones to ARISA fragments in the
+				individual sample. The output can also include links to clone records directly (though this
+				creates a very large number of lines in the output and is not recommended). Project ID's 30
+				Lakes - Survey of 30 lakes in northern and southern Wisconsin. June, August and October,
+				2002. See http://microbes.limnology.wisc.edu/lakes30.html. Lake Characteristics. CB0000 -
+				Time series monitoring microbial community composition in Crystal Bog. 2000-2002. CBX_02 -
+				Food web manipulation experiment in Crystal Bog. Summer, 2002. 
+    
+    
+      NTL LTER
+      NTL Keywords
+    
+    
+      Microbial Observatory
+      biological all
+      microbial
+      NTL Themes
+    
+    This information is released under the Creative Commons license - Attribution -
+    CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User"
+    herein) is required to cite it appropriately in any publication that results from its use. The
+    Data User should realize that these data may be actively used by others for ongoing research and
+    that coordination may be necessary to prevent duplicate publication. The Data User is urged to
+    contact the authors of these data if any questions about methodology or results occur. Where
+    appropriate, the Data User is encouraged to consider collaboration or co-authorship with the
+    authors. The Data User should realize that misinterpretation of data may occur if used out of
+    context of the original study. While substantial efforts are made to ensure the accuracy of data
+    and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are
+    made available "as is." The Data User should be aware, however, that data are updated
+    periodically and it is the responsibility of the Data User to check for new versions of the
+    data. The data authors and the repository where these data were obtained shall not be liable for
+    damages resulting from any use or misinterpretation of the data. Thank you.
+    
+      Creative Commons Attribution 4.0 International
+      https://spdx.org/licenses/CC-BY-4.0.html
+      CC-BY-4.0
+    
+    https://doi.org/10.6073/pasta/3a3684166f857e7a5cfabe32911d1d0d
+      
+        31 lakes in northern and southern Wis for MO ARISA spatial study, WI, USA
+
+        
+          -90.110
+          -88.930
+          46.203
+          42.798
+        
+      
+      
+        
+          
+            2000-04-17
+          
+          
+            2007-07-27
+          
+        
+      
+    
+    
+      
+        completed
+      
+    
+    
+      NTL LTER
+      			680 North Park Street
+			Madison, WI 53706  United States
+      ntl.infomgr@gmail.com
+      04gq8q482
+    
+    
+    Environmental Data Initiativeinfo@edirepository.orghttps://edirepository.org0330j0z60Environmental Data Initiative
+    
+      
+        
+          Microbial community composition is inferred by a combination of automated
+							ribosomal intergenic spacer analysis (ARISA) and PCR-generated clone library analysis.
+							Clone libraries include both the 16S rRNA gene and the 16S-23S ribosomal intergenic
+							spacer fragment. Phylogenetic assignments for individual ARISA fragments are obtained
+							by comparing the ARISA fragment length from each clone to all of the profiles stored
+							in our database. We have analyzed over 3900 clones obtained from 41 lakes that
+							represent the range of trophic types found in temperate landscapes. Querying by a
+							combination of taxonomic and ecological characteristics of the sample allows the user
+							to retrieve sample information [sample IDs, sample dates, lake information (region,
+							type, size, depth) and physical/chemical data (water temperature, clarity, pH, DOC,
+							SUVA, TN, TP, nitrates/nitrites)] and clone information [clone IDs, sequence data, and
+							characteristics of the sequence (length, chimera status, accession number, taxonomic
+							affiliation)]. The data can be filtered by ecological characteristics of the sample
+							[lake name, sample date, lake information (region, type, size, depth)] and taxonomic
+							characteristics of the community members [clone ID, ARISA fragment length (raw or
+							binned), and/or taxonomic characteristics (Phylum and Phylum-Class)]. The output can
+							include links to individual sample records, which contain links to the taxonomic
+							composition of the sample inferred by dynamically matching clones to ARISA fragments
+							in the individual sample. The output can also include links to clone records directly
+							(though this creates a very large number of lines in the output and is not
+							recommended). Project ID's 30 Lakes - Survey of 30 lakes in northern and southern
+							Wisconsin. June, August and October, 2002. See
+							http://microbes.limnology.wisc.edu/lakes30.html. Lake Characteristics. CB0000 - Time
+							series monitoring microbial community composition in Crystal Bog. 2000-2002. CBX_02 -
+							Food web manipulation experiment in Crystal Bog. Summer, 2002. 
+        
+      
+    
+    
+      North Temperate Lakes Microbial Observatory
+      
+        Katherine McMahon
+        University of Wisconsin
+        			1415 Engineering Dr
+			Madison, WI 53706  
+        (608) 263-3137
+        tmcmahon@engr.wisc.edu
+        project personnel
+      
+      
+        Timothy Kratz
+        University of Wisconsin
+        			10810 County Highway N
+			Boulder Junction, WI 54512  United States
+        (715) 356-9494
+        (715) 356-6866
+        tkkratz@wisc.edu
+        project personnel
+      
+      
+        Lucas Beversdorf
+        University of Wisconsin
+        			1550 Linden Drive
+			Madison, WI 53706  United States
+        (608) 890-2858
+        lbeversdorf@wisc.edu
+        project personnel
+      
+      
+        Ashley Shade
+        NTL LTER
+        			madison, WI 53706  
+        (608) 262-3967
+        shade@wisc.edu
+        project personnel
+      
+      
+        Our primary goal in the Microbial Observatory is to advance the understanding of lake
+					bacterioplankton, whose diversity and population dynamics are currently the least
+					understood off all freshwater planktonic organisms. Through identification and
+					characterization of predominant bacterial populations in a suite of strongly contrasting
+					lakes, we will gain significant new insight into the ecological roles of bacteria in
+					diverse freshwater ecosystems. Our research is structured to answer four key questions:
+				
+      
+      
+        National Science Foundation DEB 
+        0702395
+        North Temperate Lakes Microbial Observatory
+      
+    
+    
+      mo_snap
+      Microbial Community Composition - Taxonomic/Ecological characteristics of the sample
+      
+        mosnap.csv
+        336800235
+        1c7394ea57d1718a99075815fe94d56c
+        
+          
+            1
+            \r\n
+            column
+            
+              ,
+              "
+            
+          
+        
+        
+          
+            https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/76/4/9506c1c80431b5e4bdbc02244bb9685e
+          
+        
+      
+      
+        
+          sample_id
+          sample id
+          sample id
+          string
+          
+            
+              
+                
+                  sample id
+                
+              
+            
+          
+        
+        
+          clone_id
+          clone ID
+          clone ID
+          string
+          
+            
+              
+                
+                  clone ID
+                
+              
+            
+          
+        
+        
+          bin_assign
+          bin assignment
+          bin assignment
+          float
+          
+            
+              
+                numberBasePairs
+              
+              
+                real
+              
+            
+          
+        
+        
+          project_id
+          ID for sampling effort
+          project ID
+          string
+          
+            
+              
+                
+                  
+                    30LAKE
+                    30 lake experiment
+                  
+                  
+                    CB0000
+                    Crystal Bog Experiment
+                  
+                  
+                    CBX_02
+                    Crystal Bog Experiment 2
+                  
+                
+              
+            
+          
+        
+        
+          lake_id
+          lake abbreviation
+          lake abbreviation
+          string
+          
+            
+              
+                
+                  
+                    BL
+                    Blueberry Lake
+                  
+                  
+                    BO
+                    Boulder Lake
+                  
+                  
+                    BR
+                    Brandy Lake
+                  
+                  
+                    CB
+                    Bog 27-2 (Crystal Bog)
+                  
+                  
+                    CH
+                    Cox Hollow Lake
+                  
+                  
+                    CL
+                    Clear Lake
+                  
+                  
+                    CR
+                    Crystal Lake
+                  
+                  
+                    DE
+                    Lake Delton
+                  
+                  
+                    FF
+                    Firefly Lake
+                  
+                  
+                    GR
+                    Green Lake
+                  
+                  
+                    HO
+                    Hook Lake
+                  
+                  
+                    IW
+                    Ike Walton Lake
+                  
+                  
+                    JB
+                    Jimi Hendrix Bog
+                  
+                  
+                    KO
+                    Lake Koshkonong
+                  
+                  
+                    LA
+                    Little Arbor Vitae Lake
+                  
+                  
+                    LC
+                    Little Crooked Lake
+                  
+                  
+                    LJ
+                    Little John Jr Lake
+                  
+                  
+                    LT
+                    Little Trout Lake
+                  
+                  
+                    MI
+                    Mirr
+                  
+                
+              
+            
+          
+        
+        
+          lakename
+          lake name
+          lake name
+          string
+          
+            
+              
+                
+                  lake name
+                
+              
+            
+          
+        
+        
+          year4
+          year
+          year
+          float
+          
+            
+              
+                nominalYear
+              
+              1
+              
+                real
+              
+            
+          
+        
+        
+          sampledate
+          sample date
+          sample date
+          date
+          
+            
+              YYYY-MM-DD
+            
+          
+        
+        
+          region
+          region
+          region
+          string
+          
+            
+              
+                
+                  
+                    NORTH
+                    Northern lakes
+                  
+                  
+                    OTHER
+                    Other region
+                  
+                  
+                    SOUTH
+                    Southern lakes
+                  
+                
+              
+            
+          
+        
+        
+          lake_type
+          lake type
+          lake type
+          string
+          
+            
+              
+                
+                  lake type
+                
+              
+            
+          
+        
+        
+          thermal_layer
+          thermal layer
+          thermal layer
+          string
+          
+            
+              
+                
+                  
+                    E
+                    Epilimnion
+                  
+                  
+                    H
+                    Hypolimnion
+                  
+                
+              
+            
+          
+        
+        
+          accession_no
+          accession number
+          accession number
+          string
+          
+            
+              
+                
+                  accession number
+                
+              
+            
+          
+        
+        
+          sequence_length
+          sequence_length
+          sequence_length
+          float
+          
+            
+              
+                numberBasePairs
+              
+              
+                real
+              
+            
+          
+        
+        
+          chimera_status
+          chimera checked
+          chimera checked
+          string
+          
+            
+              
+                
+                  chimera checked
+                
+              
+            
+          
+        
+        
+          rdp_domain
+          domain assigned RDP classifier
+          RDP domain
+          string
+          
+            
+              
+                
+                  RDP domain
+                
+              
+            
+          
+        
+        
+          rdp_phylum
+          phylum assigned RDP classifier
+          RDP phylum
+          string
+          
+            
+              
+                
+                  RDP phylum
+                
+              
+            
+          
+        
+        
+          rdp_class
+          class assigned RDP classifier
+          RDP class
+          string
+          
+            
+              
+                
+                  RDP class
+                
+              
+            
+          
+        
+        
+          rdp_order
+          order assigned RDP classifier
+          RDP order
+          string
+          
+            
+              
+                
+                  RDP order
+                
+              
+            
+          
+        
+        
+          rdp_family
+          family assigned RDP classifier
+          RDP family
+          string
+          
+            
+              
+                
+                  RDP family
+                
+              
+            
+          
+        
+        
+          rdp_genus
+          genus assigned RDP classifier
+          RDP genus
+          string
+          
+            
+              
+                
+                  RDP genus
+                
+              
+            
+          
+        
+        
+          phylum_class
+          phylum _class RDP classifier
+          RDP phylum _class
+          string
+          
+            
+              
+                
+                  RDP phylum _class
+                
+              
+            
+          
+        
+        
+          sequence
+          16S rRNA sequence
+          16S rRNA sequence
+          string
+          
+            
+              
+                
+                  16S rRNA sequence
+                
+              
+            
+          
+        
+      
+      312127
+    
+  
+  
+    
+      
+        
+      
+    
+  

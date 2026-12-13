@@ -1,0 +1,3 @@
+uid,domainID,siteID,namedLocation,startDate,collectDate,sampleID,sampleCode,scientificName,taxonID,morphospeciesID,referenceCount,referenceID,referenceCode,archiveLabSampleMedium,laboratoryName,dataQF
+"8e8ccf3a-d99b-4b5e-b927-15a419b9f9e2","D05","CRAM","CRAM.AOS.buoy.c1","2021-09-27T16:03Z","2021-09-27T16:03Z","CRAM.20210927.TOWNET.1","A00000208333","Leptodiaptomus minutus","LEPMIN",,1,"LEPTODIAOPTOMUS_MINUTUS_400X_MALE_P5_BA22NEOZ03004",,"photo","Rhithron Associates, Inc.",
+"2685fc27-05dd-4ad2-be6b-a32d6158e020","D05","CRAM","CRAM.AOS.littoral2","2021-09-27T16:03Z","2021-09-27T16:03Z","CRAM.20210927.SCHINDLER.3","A00000208321","Ploesoma sp.","PLOSP1",,1,"PLOESOMA_100X_ANTERIORSPINES_BA22NEOZ03005",,"photo","Rhithron Associates, Inc.",

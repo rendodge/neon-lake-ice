@@ -1,0 +1,3 @@
+srfID,startDateTime,endDateTime,domainID,siteID,dpID,fieldName,horizontalPosition,verticalPosition,srfValue,srfValueJustification,createDateTime,lastUpdateDateTime
+15484,2018-05-24T00:00:00Z,2020-10-21T14:33:00Z,D05,CRAM,DP1.20288.001,dissolvedOxygenFinalQFSciRvw,103,100,1,"Calibrated using incorrect atmospheric pressure",2020-12-17T20:20:59Z,2020-12-17T20:20:59Z
+15485,2018-05-24T00:00:00Z,2020-10-21T14:33:00Z,D05,CRAM,DP1.20288.001,dissolvedOxygenSatFinalQFSciRvw,103,100,1,"Calibrated using incorrect atmospheric pressure",2020-12-17T20:22:08Z,2020-12-17T20:22:08Z

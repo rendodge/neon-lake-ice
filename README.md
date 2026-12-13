@@ -56,6 +56,11 @@ Correlations rest on only 9–10 winters, and the black/white split is modelled,
 | `nitrate_vs_algae.py` | Tests nitrate against spring algal C:N, and what drives nitrate under the ice → `data/chemistry/` |
 | `download_microbes.py`, `nitrifiers.py` | Bacteria and archaea identified by DNA (NEON DP1.20141.002), and the nitrate-making groups under the ice → `data/microbes_tidy/` |
 | `bog_nitrifiers.py` | Looks for *Nitrosospira* in NTL-LTER's bog lake bacteria series, 2005–2009 → `data/ntl_microbes/` |
+| `ntl_microbes.py` | NTL-LTER microbes: Lake Mendota nitrifiers by season, bacterial growth under ice, and lake traits vs bacteria → `data/ntl_microbes/`. Needs EDI packages knb-lter-ntl.46, .76 and .81 |
+| `download_spring.py` | Downloads spring depth profiles, buoy sensors and zooplankton → `data/spring/`, `data/zooplankton/` |
+| `madison_ice.py` | Freeze and thaw dates for Lakes Mendota and Monona, including winters that froze more than once → `data/ntl/madison_ice_periods.csv` |
+| `refreeze_ntl.py` | NTL lakes that opened and refroze in March 2024 vs lakes that stayed shut → `data/ntl/refreeze_ntl*`. Needs EDI packages knb-lter-ntl.29, .1, .35 and .37 in `data/` |
+| `refreeze_2024.py` | What happened under water when both lakes opened and refroze in March 2024 → `data/spring_tidy/` |
 | `camera_ice.py` | Daily ice/open-water classification from NEON's lakeshore cameras (PhenoCam), checked against the Sentinel-2 dates → `data/camera/` |
 | `chem_vs_ice.py` | NEON surface water chemistry: under-ice vs open water, links to ice and algal C:N, single-lab trends → `data/chemistry/` |
 | `underice_light.py` | Water clarity vs colour at the NEON lakes; under-ice light budget per winter, checked against NEON PAR |

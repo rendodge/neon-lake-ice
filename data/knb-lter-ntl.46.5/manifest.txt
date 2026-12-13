@@ -1,0 +1,5 @@
+Manifest file for knb-lter-ntl.46.5.zip created on Sat Dec 12 17:41:35 UTC 2026
+microbialactivitysummaryq1.csv (16923 bytes)
+knb-lter-ntl.46.5.xml (43719 bytes)
+knb-lter-ntl.46.5.txt (23660 bytes)
+knb-lter-ntl.46.5.report.xml (31745 bytes)

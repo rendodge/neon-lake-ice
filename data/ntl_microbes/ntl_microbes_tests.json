@@ -1,0 +1,316 @@
+{
+ "midwinter_open": [
+  {
+   "date": "2002-02-28",
+   "year": 2002,
+   "season": "midwinter open",
+   "days_since_ice_on": 57,
+   "nitrosospira_pct": 0.02607521001627395,
+   "nitrotoga_pct": 0.0365040066425028
+  }
+ ],
+ "nitrosospira_pct": {
+  "days_ice": 25,
+  "days_open": 450,
+  "mean_ice": 0.9059554072213483,
+  "mean_open": 0.02874594591037181,
+  "median_ice": 0.5292985834394914,
+  "median_open": 0.001972347962435907,
+  "share_days_found_ice": 0.88,
+  "share_days_found_open": 0.5377777777777778,
+  "p_days": 2.0306798639590802e-10,
+  "winters": 10,
+  "winters_higher_under_ice": 8,
+  "p_paired_years": 0.013671875,
+  "rho_days_since_ice_on": 0.26926040061633283,
+  "p_days_since_ice_on": 0.19306301434338283
+ },
+ "nitrotoga_pct": {
+  "days_ice": 25,
+  "days_open": 450,
+  "mean_ice": 0.7336090792300526,
+  "mean_open": 0.01586375027102653,
+  "median_ice": 0.19909474362699,
+  "median_open": 0.0,
+  "share_days_found_ice": 0.84,
+  "share_days_found_open": 0.46444444444444444,
+  "p_days": 2.971794409280804e-09,
+  "winters": 10,
+  "winters_higher_under_ice": 7,
+  "p_paired_years": 0.02734375,
+  "rho_days_since_ice_on": 0.5383729017798027,
+  "p_days_since_ice_on": 0.005497967277607401
+ },
+ "growth": {
+  "CB ice": {
+   "count": 2.0,
+   "median": 2.12
+  },
+  "CB other": {
+   "count": 14.0,
+   "median": 1.38
+  },
+  "CB summer": {
+   "count": 9.0,
+   "median": 0.12
+  },
+  "CR ice": {
+   "count": 2.0,
+   "median": 0.47
+  },
+  "CR other": {
+   "count": 13.0,
+   "median": 0.74
+  },
+  "CR summer": {
+   "count": 8.0,
+   "median": 0.2
+  },
+  "MA other": {
+   "count": 2.0,
+   "median": 2.32
+  },
+  "MA summer": {
+   "count": 4.0,
+   "median": 1.5
+  },
+  "ME ice": {
+   "count": 2.0,
+   "median": 6.42
+  },
+  "ME other": {
+   "count": 15.0,
+   "median": 3.88
+  },
+  "ME summer": {
+   "count": 13.0,
+   "median": 17.45
+  },
+  "Mendota rho with temperature": [
+   27,
+   0.6974046126638135,
+   5.2792170270435364e-05
+  ]
+ },
+ "lakes": {
+  "all": {
+   "n": 29,
+   "traits": {
+    "Water clarity": {
+     "r2": 0.0965,
+     "p": 0.0001,
+     "chance": 0.0357,
+     "passes_fdr": true
+    },
+    "Total nitrogen": {
+     "r2": 0.1115,
+     "p": 0.0001,
+     "chance": 0.0357,
+     "passes_fdr": true
+    },
+    "Lake type": {
+     "r2": 0.2238,
+     "p": 0.0001,
+     "chance": 0.1071,
+     "passes_fdr": true
+    },
+    "North or south": {
+     "r2": 0.1108,
+     "p": 0.0001,
+     "chance": 0.0357,
+     "passes_fdr": true
+    },
+    "Total phosphorus": {
+     "r2": 0.0975,
+     "p": 0.0003,
+     "chance": 0.0357,
+     "passes_fdr": true
+    },
+    "pH": {
+     "r2": 0.0846,
+     "p": 0.001,
+     "chance": 0.0357,
+     "passes_fdr": true
+    },
+    "Depth": {
+     "r2": 0.0697,
+     "p": 0.009,
+     "chance": 0.0357,
+     "passes_fdr": true
+    },
+    "Nitrate": {
+     "r2": 0.0601,
+     "p": 0.0322,
+     "chance": 0.0357,
+     "passes_fdr": true
+    },
+    "Water temperature": {
+     "r2": 0.0556,
+     "p": 0.0566,
+     "chance": 0.0357,
+     "passes_fdr": false
+    },
+    "Dissolved carbon": {
+     "r2": 0.052,
+     "p": 0.0853,
+     "chance": 0.0357,
+     "passes_fdr": false
+    },
+    "Lake area": {
+     "r2": 0.0464,
+     "p": 0.1502,
+     "chance": 0.0357,
+     "passes_fdr": false
+    },
+    "Ammonium": {
+     "r2": 0.0448,
+     "p": 0.1764,
+     "chance": 0.0357,
+     "passes_fdr": false
+    }
+   }
+  },
+  "north": {
+   "n": 18,
+   "traits": {
+    "Lake type": {
+     "r2": 0.2291,
+     "p": 0.0044,
+     "chance": 0.1176,
+     "passes_fdr": true
+    },
+    "Total nitrogen": {
+     "r2": 0.115,
+     "p": 0.0252,
+     "chance": 0.0588,
+     "passes_fdr": false
+    },
+    "Total phosphorus": {
+     "r2": 0.1057,
+     "p": 0.0408,
+     "chance": 0.0588,
+     "passes_fdr": false
+    },
+    "Lake area": {
+     "r2": 0.0988,
+     "p": 0.0598,
+     "chance": 0.0588,
+     "passes_fdr": false
+    },
+    "Water clarity": {
+     "r2": 0.0958,
+     "p": 0.0697,
+     "chance": 0.0588,
+     "passes_fdr": false
+    },
+    "Depth": {
+     "r2": 0.0832,
+     "p": 0.1254,
+     "chance": 0.0588,
+     "passes_fdr": false
+    },
+    "Nitrate": {
+     "r2": 0.0796,
+     "p": 0.1432,
+     "chance": 0.0588,
+     "passes_fdr": false
+    },
+    "Dissolved carbon": {
+     "r2": 0.0806,
+     "p": 0.153,
+     "chance": 0.0588,
+     "passes_fdr": false
+    },
+    "Ammonium": {
+     "r2": 0.0729,
+     "p": 0.2082,
+     "chance": 0.0588,
+     "passes_fdr": false
+    },
+    "pH": {
+     "r2": 0.0597,
+     "p": 0.3955,
+     "chance": 0.0588,
+     "passes_fdr": false
+    },
+    "Water temperature": {
+     "r2": 0.0569,
+     "p": 0.44,
+     "chance": 0.0588,
+     "passes_fdr": false
+    }
+   }
+  },
+  "south": {
+   "n": 11,
+   "traits": {
+    "pH": {
+     "r2": 0.1939,
+     "p": 0.0005,
+     "chance": 0.1,
+     "passes_fdr": true
+    },
+    "Lake type": {
+     "r2": 0.4332,
+     "p": 0.0012,
+     "chance": 0.3,
+     "passes_fdr": true
+    },
+    "Depth": {
+     "r2": 0.1526,
+     "p": 0.0299,
+     "chance": 0.1,
+     "passes_fdr": false
+    },
+    "Water temperature": {
+     "r2": 0.1466,
+     "p": 0.0706,
+     "chance": 0.1,
+     "passes_fdr": false
+    },
+    "Total phosphorus": {
+     "r2": 0.1186,
+     "p": 0.2247,
+     "chance": 0.1,
+     "passes_fdr": false
+    },
+    "Water clarity": {
+     "r2": 0.1147,
+     "p": 0.2766,
+     "chance": 0.1,
+     "passes_fdr": false
+    },
+    "Dissolved carbon": {
+     "r2": 0.1109,
+     "p": 0.3137,
+     "chance": 0.1,
+     "passes_fdr": false
+    },
+    "Lake area": {
+     "r2": 0.1063,
+     "p": 0.3747,
+     "chance": 0.1,
+     "passes_fdr": false
+    },
+    "Ammonium": {
+     "r2": 0.1024,
+     "p": 0.4286,
+     "chance": 0.1,
+     "passes_fdr": false
+    },
+    "Nitrate": {
+     "r2": 0.086,
+     "p": 0.683,
+     "chance": 0.1,
+     "passes_fdr": false
+    },
+    "Total nitrogen": {
+     "r2": 0.0812,
+     "p": 0.7432,
+     "chance": 0.1,
+     "passes_fdr": false
+    }
+   }
+  }
+ }
+}

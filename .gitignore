@@ -40,3 +40,7 @@ assets/camera_timelapse_LIRO.mp4
 
 # McMahon Lab sequences (all rights reserved): download from their GitHub repository
 data/ntl_microbes/*.fasta
+
+# Over GitHub's 100 MB limit (free from EDI), and a file ntl_microbes.py downloads itself
+data/knb-lter-ntl.76.4/mosnap.csv
+data/ntl_microbes/limony.rda

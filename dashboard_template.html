@@ -168,7 +168,7 @@ h1{font-size:30px;line-height:1.2;margin:8px 0 8px;text-wrap:balance}
         <li><span class="ev e2">Moderate</span>Ice dates follow temperature, over only 9–10 winters. The trend toward shorter ice seasons since 1982 is not yet statistically clear.</li>
         <li><span class="ev e2">Moderate</span>For the same amount of cold, snowier periods had thicker ice, probably because of added white ice.</li>
         <li><span class="ev e1">Exploratory</span>Spring algae held less carbon per unit of nitrogen after snowier winters.</li>
-        <li><span class="ev e1">Exploratory</span>A nitrogen-cycling bacterium peaks under the ice, mostly in one lake.</li></ul></div>
+        <li><span class="ev e1">Exploratory</span>A nitrogen-cycling bacterium peaks under the ice at Little Rock, and in Lake Mendota too.</li></ul></div>
       <div><h3>Guiding questions</h3><ul>
         <li>How is winter warming changing when ice forms, when it leaves and what it is made of?</li>
         <li>What does a change in ice do to light, chemistry and life in the water below?</li>
@@ -392,6 +392,16 @@ h1{font-size:30px;line-height:1.2;margin:8px 0 8px;text-wrap:balance}
     <div class="pair"><div id="uiaBars"></div><div id="uiaDots"></div></div>
   </div>
 
+  <div class="card" style="margin-bottom:16px">
+    <h2>When the ice opened and refroze in March 2024, the water mixed and then dimmed</h2>
+    <p class="orig">Light in the water near shore, and water temperature by depth, 1 March – 20 April 2024</p>
+    <p class="note" id="refrNote"></p>
+    <div class="legend"><span><i style="background:var(--s3);height:3px;width:14px"></i>Light sensor 1 (170)</span><span><i style="background:var(--s7);height:3px;width:14px"></i>Light sensor 2 (180)</span><span><i style="background:var(--s1);opacity:.2;height:9px;width:12px"></i>Iced over, from satellite images</span></div>
+    <div class="pair"><div id="refrLightCRAM"></div><div id="refrLightLIRO"></div></div>
+    <div class="pair"><div id="refrTempCRAM"></div><div id="refrTempLIRO"></div></div>
+    <p class="note" id="refrCaveat"></p>
+  </div>
+
   <div class="grid2">
     <div class="card">
       <h2>Water under the ice holds more CO₂ than the air above it</h2>
@@ -453,7 +463,7 @@ h1{font-size:30px;line-height:1.2;margin:8px 0 8px;text-wrap:balance}
   </section>
 
   <section id="s6" class="sec">
-  <header class="sechead"><p class="scale"><b>6</b>Microbes</p><h2>A nitrogen-cycling bacterium peaks under the ice, mostly in one lake</h2><p class="why">This brings the scales together. Nitrate builds up under Little Rock's ice every winter, and the bacterium that starts making it shows up there under the ice and nearly vanishes in open water. Crampton, under the same winters, has much less of it. With one sample a winter this is a lead, not proof, and why the lakes differ is unknown.</p></header>
+  <header class="sechead"><p class="scale"><b>6</b>Microbes</p><h2>Nitrate-making bacteria peak under the ice at Little Rock and in Lake Mendota</h2><p class="why">This brings the scales together. Nitrate builds up under Little Rock's ice every winter, and the bacterium that starts making it shows up there under the ice and nearly vanishes in open water. Crampton, under the same winters, has much less of it. One sample a winter makes this a lead, not proof. But the same winter peak appears in 11 winters of samples from Lake Mendota in southern Wisconsin. Why Crampton differs is unknown.</p></header>
 
   <div class="card" style="margin-bottom:16px">
     <h2>A bacterium that starts nitrate production peaks under Little Rock's ice</h2>
@@ -462,6 +472,14 @@ h1{font-size:30px;line-height:1.2;margin:8px 0 8px;text-wrap:balance}
     <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Crampton (CRAM)</span><span><i class="dot" style="background:var(--s2)"></i>Little Rock (LIRO)</span><span><i style="background:#9dc8f7;opacity:.6;height:9px;width:12px"></i>Ice season at Little Rock</span></div>
     <div id="nifTime"></div>
     <div class="pair" style="margin-top:8px"><div id="nifNo3"></div><div id="nifSeason"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>Lake Mendota shows the same winter peak, in a much bigger and richer lake</h2>
+    <p class="orig">Nitrate-making bacteria by season in Lake Mendota, 2000–2019 (<a href="#r-rohwer">Rohwer &amp; McMahon 2022</a>)</p>
+    <p class="note" id="menNote"></p>
+    <div class="legend"><span><i class="dot" style="background:var(--s1)"></i>Under ice, one dot per sampling day</span><span><i class="dot" style="background:var(--text-secondary);opacity:.45"></i>Rest of the year</span><span><i style="background:var(--text-primary);height:12px;width:3px"></i>Average</span></div>
+    <div class="pair"><div id="menSpira"></div><div id="menToga"></div></div>
   </div>
 
   </section>
@@ -530,7 +548,7 @@ h1{font-size:30px;line-height:1.2;margin:8px 0 8px;text-wrap:balance}
     <div><h3>Lingering questions</h3><ul>
       <li>Is white ice actually increasing at these lakes, or only becoming more variable?</li>
       <li>Which matters more for a lake's ice: shelter, water colour, size or depth?</li>
-      <li>What happens to life below when ice opens and refreezes mid-winter, as in March 2024?</li>
+      <li>What happens to life below when ice opens and refreezes mid-winter, as in March 2024? The water mixed, cooled and then dimmed (<a href="#s4">section 4</a>). Weeks later there was no clear effect on life, but no one sampled during the event.</li>
       <li>Does the spring algae signal come from light, from nitrogen, or from a change in sampling?</li>
       <li>Why does nitrate build up every winter at Little Rock but not at Crampton?</li></ul></div>
     <div><h3>Next steps</h3><ul>
@@ -538,6 +556,7 @@ h1{font-size:30px;line-height:1.2;margin:8px 0 8px;text-wrap:balance}
       <li><b>Test the landscape idea.</b> Sample 10–15 lakes spanning shelter, colour and size for ice layers and light.</li>
       <li><b>Separate light from nitrogen.</b> Track light, nitrate and algal C:N from February to May, with snow cleared from part of the same lake.</li>
       <li><b>Use the long record.</b> Compare NTL-LTER under-ice chlorophyll since 1981 with measured white ice.</li>
+      <li><b>Catch the next opening.</b> Sample algae, zooplankton and nutrients, shallow and deep, within days of an opening and again after a refreeze.</li>
       <li><b>Follow the microbes.</b> Sample DNA and nitrate at several depths through one winter, with a measure of activity.</li></ul></div>
   </div>
   </section>
@@ -648,16 +667,21 @@ h1{font-size:30px;line-height:1.2;margin:8px 0 8px;text-wrap:balance}
     <li id="r-culp">Culpepper et al. (2024). <a href="https://consensus.app/papers/details/w:087c3217-2d81-47ff-8480-92c3bc8edb6f/?utm_source=claude_desktop">Lake ice quality in a warming world</a>. <i>Nature Reviews Earth &amp; Environment</i>.</li>
     <li>Donini et al. (2026). <a href="https://consensus.app/papers/details/w:58c76870-d966-4bc9-b6a3-31329a77f13a/?utm_source=claude_desktop">Bayesian estimates of ice optical properties for lake ice modeling</a>. <i>Geophysical Research Letters</i>.</li>
     <li id="r-hampton">Hampton et al. (2017). <a href="https://consensus.app/papers/details/w:b2d6ef49-f1fc-48e8-a586-0cea1a7f37b5/?utm_source=claude_desktop">Ecology under lake ice</a>. <i>Ecology Letters</i>.</li>
+    <li id="r-hrycik">Hrycik et al. (2020). <a href="https://consensus.app/papers/details/w:3a9023e4-34d4-40b3-9679-33f4c30e636c/?utm_source=claude_desktop">Under-ice mesocosms reveal the primacy of light but the importance of zooplankton in winter phytoplankton dynamics</a>. <i>Limnology and Oceanography</i>.</li>
+    <li id="r-hrycik22">Hrycik et al. (2022). <a href="https://consensus.app/papers/details/w:cc80c54d-5684-439e-9252-f8ede535c8e9/?utm_source=claude_desktop">Winter severity shapes spring plankton succession in a small, eutrophic lake</a>. <i>Hydrobiologia</i>.</li>
+    <li id="r-jakobsson">Jakobsson et al. (2025). <a href="https://consensus.app/papers/details/w:26cf3a55-6cb8-4868-9c35-377d70db704a/?utm_source=claude_desktop">Effects of Changing Snow and Ice Cover Conditions on Phytoplankton Chlorophyll-a and Community Composition in a Mesotrophic Lake</a>. <i>Freshwater Biology</i>.</li>
     <li id="r-kratz">Kratz et al. (1997). <a href="https://doi.org/10.1046/j.1365-2427.1997.00149.x">The influence of landscape position on lakes in northern Wisconsin</a>. <i>Freshwater Biology</i> 37, 209–217.</li>
     <li>Leppäranta (1983). A growth model for black ice, snow ice and snow thickness in subarctic basins. <i>Nordic Hydrology</i>.</li>
+    <li>Linz et al. (2017). <a href="https://doi.org/10.1128/mSphere.00169-17">Bacterial Community Composition and Dynamics Spanning Five Years in Freshwater Bog Lakes</a>. <i>mSphere</i> 2(3), e00169-17.</li>
     <li id="r-powers">Powers et al. (2017). <a href="https://consensus.app/papers/details/w:f0a90289-38b5-4454-9dae-cac5914e17d6/?utm_source=claude_desktop">Ice duration drives winter nitrate accumulation in north temperate lakes</a>. <i>Limnology and Oceanography Letters</i>.</li>
+    <li id="r-rohwer">Rohwer &amp; McMahon (2022). <a href="https://doi.org/10.1101/2022.08.04.502869">A two-decade microbial time series from a freshwater lake, introducing the limony and TYMEFLIES datasets</a>. <i>bioRxiv</i> (preprint).</li>
     <li id="r-sharma">Sharma et al. (2019). <a href="https://consensus.app/papers/details/w:c6f82adf-92bc-43cf-8df4-34327eac4e49/?utm_source=claude_desktop">Widespread loss of lake ice around the Northern Hemisphere in a warming world</a>. <i>Nature Climate Change</i>.</li>
     <li id="r-socha">Socha et al. (2023). <a href="https://doi.org/10.1002/lno.12319">Under-ice plankton community response to snow removal experiment in bog lake</a>. <i>Limnology and Oceanography</i>.</li>
     <li id="r-turner">Turner (1989). <a href="https://doi.org/10.1146/annurev.es.20.110189.001131">Landscape ecology: the effect of pattern on process</a>. <i>Annual Review of Ecology and Systematics</i> 20, 171–197.</li>
     <li id="r-webster">Webster et al. (1996). <a href="https://doi.org/10.4319/lo.1996.41.5.0977">The influence of landscape position on lake chemical responses to drought in northern Wisconsin</a>. <i>Limnology and Oceanography</i> 41, 977–984.</li>
     <li id="r-wey">Weyhenmeyer et al. (2022). <a href="https://consensus.app/papers/details/w:3ffdbfed-8d21-4a92-b955-2ace4e9ae4e4/?utm_source=claude_desktop">Towards critical white ice conditions in lakes under global warming</a>. <i>Nature Communications</i>.</li>
   </ul><p class="note">Full methods and the complete reference list are in <code>lake_ice_research_ideas.md</code> in the <a href="https://github.com/rendodge/neon-lake-ice">project repository</a>.</p></div>
-  <footer>Ice deaths: Minnesota, Wisconsin and Michigan DNR records, news reports and LakeIce.org, with PRISM weather from ACIS. Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature), DP1.20163.001 (algae chemistry), DP1.20093.001 (surface water chemistry), DP1.20002.001 (lakeshore camera images, via PhenoCam), DP1.20275.001 (riparian composition and structure), DP1.20276.001 and DP1.20206.001 (water isotopes, groundwater and lake), DP1.20278.001 (surface water microbe group abundances), DP1.20281.001 and DP1.20282.001 (surface water microbe metagenome and marker gene sequence metadata). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
+  <footer>Ice deaths: Minnesota, Wisconsin and Michigan DNR records, news reports and LakeIce.org, with PRISM weather from ACIS. Source: NEON Data Portal API. Products DP1.20254.001 (depth profiles, ice and snow), DP1.20055.001 (moored temperature chain), DP1.20261.001 (under-water PAR), DP1.00024.001 (PAR at the lakeshore), DP1.20097.001 (dissolved gases), DP1.00002.001 (UNDE air temperature), DP1.20163.001 (algae chemistry), DP1.20093.001 (surface water chemistry), DP1.20002.001 (lakeshore camera images, via PhenoCam), DP1.20275.001 (riparian composition and structure), DP1.20276.001 and DP1.20206.001 (water isotopes, groundwater and lake), DP1.20278.001 (surface water microbe group abundances), DP1.20281.001 and DP1.20282.001 (surface water microbe metagenome and marker gene sequence metadata). Lake ice: Copernicus Sentinel-2 L2A via Earth Search (AWS), processed by s2_ice.py; Sentinel-1 RTC via Microsoft Planetary Computer, processed by s1_ice.py. Snow depth on land: NOAA NCEI GHCN-Daily stations US1WIVL0009 and USC00475516. Built by build_dashboard.py from data/winter_tidy/.</footer>
   </section>
 </div></div>
 <div id="tip" role="tooltip"></div>
@@ -1435,6 +1459,55 @@ function nifCharts() {
     el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg); }
 }
 
+function refreezeCharts() {
+  const X = DATA.refr; if (!X) return;
+  const S = X.stats, p = v => Math.round(v) + "%", sh = (k, h) => S[k].light_pct_of_above[h], C1 = sh("CRAM", "170.100"), C2 = sh("CRAM", "180.100"), L1 = sh("LIRO", "170.100"), L2 = sh("LIRO", "180.100");
+  const day = s => (Date.parse(s) - Date.parse("2024-03-01")) / 864e5, gone = {CRAM: "2024-04-08", LIRO: "2024-04-07"};
+  document.getElementById("refrNote").innerHTML = `Both lakes were open on 21 March and iced again by 23 March, until about 7–8 April. <b>Mixed:</b> Little Rock cooled by 1.2–1.7 °C from 1.5 m down to 7.5 m within days, so its lines fall together. Crampton cooled mostly in its top 5 m. <b>Brighter, in most places:</b> the share of daylight reaching the water rose at three of four sensors (Crampton ${p(C1.before)} → ${p(C1.open)} and ${p(C2.before)} → ${p(C2.open)}; Little Rock ${p(L1.before)} → ${p(L1.open)}), but not at the fourth (${p(L2.before)} → ${p(L2.open)}). It had begun rising before the lakes opened, as the thin, snow-free ice melted. <b>Then darker:</b> it fell at all four after the refreeze and 18 cm of snow on 25 March (to ${p(C1.refrozen)}, ${p(C2.refrozen)}, ${p(L1.refrozen)} and ${p(L2.refrozen)}).`;
+  document.getElementById("refrCaveat").innerHTML = `<b>What we can't say: how life responded.</b> No algae, zooplankton or water chemistry was sampled between 4 March and 9 April. Algae may have gained from the light and from nutrients mixed up from below, then lost out when it dimmed, but that is a <b>hypothesis</b>. Deep-water nutrients weren't sampled that winter, and surface ammonium and nitrate were lower afterwards, not higher. Elsewhere, one study followed plankton in a winter when the ice broke up and refroze: the water mixed and cooled, and <i>Daphnia</i>, which eat algae, peaked late that spring (<a class="cite" href="#r-hrycik22">Hrycik et al. 2022</a>). Other work makes the light part plausible: light matters more than grazing for algae under ice (<a class="cite" href="#r-hrycik">Hrycik et al. 2020</a>), and snow on ice cuts them back (<a class="cite" href="#r-jakobsson">Jakobsson et al. 2025</a>). This is one event in two lakes under the same weather. <b>Nearby lakes did the same:</b> NTL-LTER observers saw Allequash, Big Muskellunge, Crystal and Sparkling open in mid-March 2024 and refreeze, and noted no opening at Trout Lake, Trout Bog or Crystal Bog. Right after final ice-off, deep water in all four opened lakes was the coldest in about 40 springs, while Trout Lake was near normal. Nitrogen was low and <i>Daphnia</i> high in the opened lakes, but just as much so in Trout Lake, which points to the mild winter rather than the refreeze. No one sampled during the event, so short-lived effects would be missed. <b>How to read the charts:</b> light is the water sensor's daily mean divided by a shore sensor's, which removes the effect of clouds. Compare each line with itself, not between lakes. Ice edges are approximate, and Crampton was still 91% ice on 13 March. Days with very little light are left out.`;
+  for (const k of SITES) {
+    const base = (id, title, H, lo, hi, ticks, ft) => { const f = frame(document.getElementById(id), 500, H, {l: 44, r: 46, t: 44, b: 26}), x = lin(0, 50, f.x0, f.x1), y = lin(lo, hi, f.y1, f.y0);
+      el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = title;
+      [[0, 12], [22, day(gone[k])]].forEach(([a, b]) => el("rect", {x: x(a), width: x(b) - x(a), y: f.y0, height: f.y1 - f.y0, fill: "var(--s1)", "fill-opacity": 0.13}, f.svg));
+      [[6, "ice"], [17, "opening"], [30, "ice again"], [44, "open"]].forEach(([d, t]) => el("text", {x: x(d), y: f.y0 - 7, "text-anchor": "middle"}, f.svg).textContent = t);
+      yAxis(f, ticks, y, "", ft); xTicks(f, [[0, "1 Mar"], [14, "15 Mar"], [31, "1 Apr"], [45, "15 Apr"]], x, f.y1); el("line", {x1: f.x0, x2: f.x1, y1: f.y1, y2: f.y1, stroke: "var(--axis)"}, f.svg);
+      return {f, x, y}; };
+    const line = (o, pts, col, w, tipf) => { let run = []; const flush = () => { if (run.length) el("polyline", {points: run.map(d => `${o.x(day(d[0]))},${o.y(d[1])}`).join(" "), fill: "none", stroke: col, "stroke-width": w, "stroke-linejoin": "round"}, o.f.svg); run = []; };
+      pts.forEach((d, i) => { if (i && day(d[0]) - day(pts[i - 1][0]) > 1.5) flush(); run.push(d); }); flush();
+      pts.forEach(d => dotsTip(el("circle", {cx: o.x(day(d[0])), cy: o.y(d[1]), r: 6, fill: "transparent"}, o.f.svg), tipf(d))); };
+    const a = base("refrLight" + k, SITE_NAME[k] + ": % of daylight reaching the water", 250, 0, 110, [0, 25, 50, 75, 100], v => v + "%");
+    [[170.1, "var(--s3)", 1], [180.1, "var(--s7)", 2]].forEach(([h, c, n]) => { const q = X.light.filter(d => d[0] === k && Math.abs(d[2] - Math.floor(h)) < 0.5).map(d => [d[1], d[3]]);
+      line(a, q, c, 2, d => `<b>${SITE_NAME[k]}</b> · ${dateLabel(d[0])}<br>sensor ${n}: ${p(d[1])} of daylight`);
+      q.forEach(d => el("circle", {cx: a.x(day(d[0])), cy: a.y(d[1]), r: 2.4, fill: c, "pointer-events": "none"}, a.f.svg)); });
+    const b = base("refrTemp" + k, SITE_NAME[k] + ": water temperature (°C)", 250, 2.5, 8, [3, 4, 5, 6, 7, 8], v => v);
+    const use = k === "CRAM" ? [2.4, 4.8, 10.8, 14.8] : [1.5, 4.5, 7.5, 8.5], id = "clipRefr" + k;
+    const cp = el("clipPath", {id}, b.f.svg); el("rect", {x: b.f.x0, y: b.f.y0, width: b.f.x1 - b.f.x0, height: b.f.y1 - b.f.y0}, cp); const g = el("g", {"clip-path": `url(#${id})`}, b.f.svg);
+    const cols = ["var(--s2)", "var(--s3)", "var(--s1)", "var(--s7)"], labs = [];
+    use.forEach((z, i) => { const q = X.temp.filter(d => d[0] === k && Math.abs(d[2] - z) < 0.06).map(d => [d[1], d[3]]);
+      line({f: {svg: g}, x: b.x, y: b.y}, q, cols[i], 2, d => `<b>${SITE_NAME[k]}, ${z} m deep</b> · ${dateLabel(d[0])}<br>${d[1].toFixed(1)} °C`);
+      labs.push([Math.max(b.f.y0 + 4, b.y(q[q.length - 1][1])), z, cols[i]]); });
+    labs.sort((m, n) => m[0] - n[0]).forEach((l, i) => { if (i) l[0] = Math.max(l[0], labs[i - 1][0] + 14); });
+    labs.forEach(([y, z, c]) => el("text", {x: b.f.x1 + 5, y: y + 4, style: `fill:${c};font-weight:600`}, b.f.svg).textContent = z + " m");
+  }
+}
+
+function mendotaCharts() {
+  const X = DATA.men; if (!X) return;
+  const S = ["ice-on", "spring", "clearwater", "early summer", "late summer", "fall"], NM = ["Under ice", "Spring", "Clear water", "Early summer", "Late summer", "Fall"], A = X.tests.nitrosospira_pct, B = X.tests.nitrotoga_pct, pc = v => v >= 0.01 ? v.toFixed(2) + "%" : v > 0 ? "<0.01%" : "0%", p = v => v < 0.001 ? "p < 0.001" : "p = " + v.toFixed(v < 0.01 ? 3 : 2);
+  document.getElementById("menNote").innerHTML = `Making nitrate takes two steps, done by different bacteria: <i>Nitrosospira</i> turns ammonium into nitrite, and <i>Nitrotoga</i> turns nitrite into nitrate. <b>In Lake Mendota both peak under the ice:</b> <i>Nitrosospira</i> averages ${pc(A.mean_ice)} of DNA reads there and ${pc(A.mean_open)} the rest of the year, and was higher under ice in ${A.winters_higher_under_ice} of ${A.winters} years (${p(A.p_paired_years)}); <i>Nitrotoga</i> averages ${pc(B.mean_ice)} and ${pc(B.mean_open)} (${B.winters_higher_under_ice} of ${B.winters} years, ${p(B.p_paired_years)}). Mendota's main <i>Nitrosospira</i> sequence is 98.7% identical to Little Rock's over the 372 bases compared. <b>Limits:</b> only ${A.days_ice} of ${A.days_ice + A.days_open} sampling days were under ice. Shares of DNA are not cell counts or activity, and a share can rise because other bacteria decline. The pattern is not universal: three small bog lakes sampled under ice in 2005–2009 had no <i>Nitrosospira</i>.`;
+  [["menSpira", 2, "Nitrosospira: ammonium → nitrite (% of DNA reads)", 3], ["menToga", 3, "Nitrotoga: nitrite → nitrate (% of DNA reads)", 5]].forEach(([id, c, t, top]) => {
+    const f = frame(document.getElementById(id), 500, 320, {l: 132, r: 78, t: 30, b: 26}), x = lin(0, top, f.x0, f.x1), h = (f.y1 - f.y0) / 6;
+    el("text", {x: 6, y: 14, class: "title"}, f.svg).textContent = t;
+    for (let v = 1; v <= top; v++) el("line", {x1: x(v), x2: x(v), y1: f.y0, y2: f.y1, stroke: "var(--grid)"}, f.svg);
+    el("line", {x1: f.x0, x2: f.x0, y1: f.y0, y2: f.y1, stroke: "var(--axis)"}, f.svg); xTicks(f, Array.from({length: top + 1}, (_, v) => [v, v + "%"]), x, f.y1);
+    S.forEach((s, i) => { const q = X.rows.filter(d => d[1] === s), y = f.y0 + (i + 0.5) * h, m = q.reduce((a, d) => a + d[c], 0) / q.length;
+      el("text", {x: f.x0 - 8, y: y + 4, "text-anchor": "end"}, f.svg).textContent = `${NM[i]} (${q.length})`;
+      q.forEach((d, k) => dotsTip(el("circle", {cx: x(d[c]), cy: y + ((k * 0.618) % 1 - 0.5) * h * 0.55, r: 3.6, fill: i ? "var(--text-secondary)" : "var(--s1)", "fill-opacity": i ? 0.45 : 0.8}, f.svg), `<b>Lake Mendota</b> · ${d[0]}<br>${NM[i].toLowerCase()}: ${pc(d[c])} of reads`));
+      el("line", {x1: x(m), x2: x(m), y1: y - h * 0.36, y2: y + h * 0.36, stroke: "var(--text-primary)", "stroke-width": 2.4}, f.svg);
+      el("text", {x: f.x1 + 8, y: y + 4}, f.svg).textContent = pc(m); });
+  });
+}
+
 // ---------- phytoplankton and invertebrates ----------
 const COMP = ["#2f8f9d", "#6aa84f", "#e0a93b", "#9a6b42", "#b5538f", "#c2572b", "#7a68b8", "#a3a7ad"];
 const compLegend = (id, names, extra = "") => { document.getElementById(id).innerHTML = names.map((n, i) => `<span><i style="background:${COMP[i]};height:9px;width:12px"></i>${n}</span>`).join("") + extra; };
@@ -1844,6 +1917,8 @@ seqChart();
 studyMap();
 ncnCharts();
 nifCharts();
+mendotaCharts();
+refreezeCharts();
 phyCharts();
 invCharts();
 lrlCharts();

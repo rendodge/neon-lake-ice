@@ -1,0 +1,5 @@
+Manifest file for knb-lter-ntl.81.4.zip created on Sat Dec 12 17:41:47 UTC 2026
+moenvview.csv (57363 bytes)
+knb-lter-ntl.81.4.xml (30811 bytes)
+knb-lter-ntl.81.4.txt (15381 bytes)
+knb-lter-ntl.81.4.report.xml (31280 bytes)

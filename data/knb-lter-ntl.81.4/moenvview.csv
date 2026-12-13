@@ -1,0 +1,511 @@
+sampleid,lakeid,lakename,sampledate,region,lake_type,lsize,thermal_layer,wtemp_c,secchi,depth,ph,suva254,suva280,doc,tp,tn,nh4,no2no3
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BL0604200201>BL0604200201</a>","BL","BLUEBERRY",2002-06-04,"NORTH","mesotrophic","SMALL","E",15.40,3.90,4.80,7.33,90,67,6.32,7.00,379.00,90.00,48.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BL0604200202>BL0604200202</a>","BL","BLUEBERRY",2002-06-04,"NORTH","mesotrophic","SMALL","E",15.40,3.90,4.80,7.33,90,67,6.32,7.00,379.00,90.00,48.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BL0604200203>BL0604200203</a>","BL","BLUEBERRY",2002-06-04,"NORTH","mesotrophic","SMALL","E",15.40,3.90,4.80,7.33,90,67,6.32,7.00,379.00,90.00,48.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BL0723200201>BL0723200201</a>","BL","BLUEBERRY",2002-07-23,"NORTH","mesotrophic","SMALL","E",24.90,3.80,5.10,6.53,223,162,4.90,4.90,371.30,96.90,9.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BL0723200202>BL0723200202</a>","BL","BLUEBERRY",2002-07-23,"NORTH","mesotrophic","SMALL","E",24.90,3.80,5.10,6.53,223,162,4.90,4.90,371.30,96.90,9.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BL0723200203>BL0723200203</a>","BL","BLUEBERRY",2002-07-23,"NORTH","mesotrophic","SMALL","E",24.90,3.80,5.10,6.53,223,162,4.90,4.90,371.30,96.90,9.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BO0527200201>BO0527200201</a>","BO","BOULDER",2002-05-27,"NORTH","mesotrophic","LARGE","E",14.00,1.90,6.30,5.91,218,180,7.13,9.00,379.00,25.00,51.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BO0527200202>BO0527200202</a>","BO","BOULDER",2002-05-27,"NORTH","mesotrophic","LARGE","E",14.00,1.90,6.30,5.91,218,180,7.13,9.00,379.00,25.00,51.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BO0527200203>BO0527200203</a>","BO","BOULDER",2002-05-27,"NORTH","mesotrophic","LARGE","E",14.00,1.90,6.30,5.91,218,180,7.13,9.00,379.00,25.00,51.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BO0719200201>BO0719200201</a>","BO","BOULDER",2002-07-19,"NORTH","mesotrophic","LARGE","E",25.30,2.60,5.40,6.56,409,312,6.10,5.80,404.00,46.40,9.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BO0719200202>BO0719200202</a>","BO","BOULDER",2002-07-19,"NORTH","mesotrophic","LARGE","E",25.30,2.60,5.40,6.56,409,312,6.10,5.80,404.00,46.40,9.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BO0719200203>BO0719200203</a>","BO","BOULDER",2002-07-19,"NORTH","mesotrophic","LARGE","E",25.30,2.60,5.40,6.56,409,312,6.10,5.80,404.00,46.40,9.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BO1007200201>BO1007200201</a>","BO","BOULDER",2002-10-07,"NORTH","mesotrophic","LARGE","E",11.00,1.80,7.60,6.47,432,330,6.70,11.00,536.90,59.50,29.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BO1007200202>BO1007200202</a>","BO","BOULDER",2002-10-07,"NORTH","mesotrophic","LARGE","E",11.00,1.80,7.60,6.47,432,330,6.70,11.00,536.90,59.50,29.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BO1007200203>BO1007200203</a>","BO","BOULDER",2002-10-07,"NORTH","mesotrophic","LARGE","E",11.00,1.80,7.60,6.47,432,330,6.70,11.00,536.90,59.50,29.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BR0531200201>BR0531200201</a>","BR","BRANDY",2002-05-31,"NORTH","oligotrophic","SMALL","E",18.50,2.80,12.90,8.63,67,50,5.18,7.00,244.00,20.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BR0531200202>BR0531200202</a>","BR","BRANDY",2002-05-31,"NORTH","oligotrophic","SMALL","E",18.50,2.80,12.90,8.63,67,50,5.18,7.00,244.00,20.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BR0531200203>BR0531200203</a>","BR","BRANDY",2002-05-31,"NORTH","oligotrophic","SMALL","E",18.50,2.80,12.90,8.63,67,50,5.18,7.00,244.00,20.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BR0717200201>BR0717200201</a>","BR","BRANDY",2002-07-17,"NORTH","oligotrophic","SMALL","E",26.20,3.40,10.90,6.96,181,128,3.70,4.00,345.80,15.70,0.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BR0717200202>BR0717200202</a>","BR","BRANDY",2002-07-17,"NORTH","oligotrophic","SMALL","E",26.20,3.40,10.90,6.96,181,128,3.70,4.00,345.80,15.70,0.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BR0717200203>BR0717200203</a>","BR","BRANDY",2002-07-17,"NORTH","oligotrophic","SMALL","E",26.20,3.40,10.90,6.96,181,128,3.70,4.00,345.80,15.70,0.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BR1005200201>BR1005200201</a>","BR","BRANDY",2002-10-05,"NORTH","oligotrophic","SMALL","E",13.60,2.50,10.00,6.07,203,149,3.90,7.30,431.30,18.20,27.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BR1005200202>BR1005200202</a>","BR","BRANDY",2002-10-05,"NORTH","oligotrophic","SMALL","E",13.60,2.50,10.00,6.07,203,149,3.90,7.30,431.30,18.20,27.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=BR1005200203>BR1005200203</a>","BR","BRANDY",2002-10-05,"NORTH","oligotrophic","SMALL","E",13.60,2.50,10.00,6.07,203,149,3.90,7.30,431.30,18.20,27.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CH0529200201>CH0529200201</a>","CH","COX HOLLOW",2002-05-29,"SOUTH","eutrophic","SMALL","E",20.70,1.30,6.00,8.05,145,112,4.73,18.00,928.00,22.00,441.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CH0529200202>CH0529200202</a>","CH","COX HOLLOW",2002-05-29,"SOUTH","eutrophic","SMALL","E",20.70,1.30,6.00,8.05,145,112,4.73,18.00,928.00,22.00,441.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CH0529200203>CH0529200203</a>","CH","COX HOLLOW",2002-05-29,"SOUTH","eutrophic","SMALL","E",20.70,1.30,6.00,8.05,145,112,4.73,18.00,928.00,22.00,441.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CH0719200201>CH0719200201</a>","CH","COX HOLLOW",2002-07-19,"SOUTH","eutrophic","SMALL","E",28.50,3.00,5.20,8.87,181,129,3.80,10.30,658.80,37.70,253.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CH0719200202>CH0719200202</a>","CH","COX HOLLOW",2002-07-19,"SOUTH","eutrophic","SMALL","E",28.50,3.00,5.20,8.87,181,129,3.80,10.30,658.80,37.70,253.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CH0719200203>CH0719200203</a>","CH","COX HOLLOW",2002-07-19,"SOUTH","eutrophic","SMALL","E",28.50,3.00,5.20,8.87,181,129,3.80,10.30,658.80,37.70,253.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CH1016200201>CH1016200201</a>","CH","COX HOLLOW",2002-10-16,"SOUTH","eutrophic","SMALL","E",12.60,2.00,5.40,8.55,210,153,3.40,8.20,584.20,63.00,105.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CH1016200202>CH1016200202</a>","CH","COX HOLLOW",2002-10-16,"SOUTH","eutrophic","SMALL","E",12.60,2.00,5.40,8.55,210,153,3.40,8.20,584.20,63.00,105.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CH1016200203>CH1016200203</a>","CH","COX HOLLOW",2002-10-16,"SOUTH","eutrophic","SMALL","E",12.60,2.00,5.40,8.55,210,153,3.40,8.20,584.20,63.00,105.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CL0531200201>CL0531200201</a>","CL","CLEAR",2002-05-31,"SOUTH","mesotrophic","SMALL","E",21.30,3.20,4.00,7.70,217,154,4.51,9.00,560.00,35.00,15.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CL0531200202>CL0531200202</a>","CL","CLEAR",2002-05-31,"SOUTH","mesotrophic","SMALL","E",21.30,3.20,4.00,7.70,217,154,4.51,9.00,560.00,35.00,15.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CL0531200203>CL0531200203</a>","CL","CLEAR",2002-05-31,"SOUTH","mesotrophic","SMALL","E",21.30,3.20,4.00,7.70,217,154,4.51,9.00,560.00,35.00,15.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CL0718200201>CL0718200201</a>","CL","CLEAR",2002-07-18,"SOUTH","mesotrophic","SMALL","E",28.60,2.00,3.60,8.85,181,121,5.90,11.30,658.80,0.20,-1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CL0718200202>CL0718200202</a>","CL","CLEAR",2002-07-18,"SOUTH","mesotrophic","SMALL","E",28.60,2.00,3.60,8.85,181,121,5.90,11.30,658.80,0.20,-1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CL0718200203>CL0718200203</a>","CL","CLEAR",2002-07-18,"SOUTH","mesotrophic","SMALL","E",28.60,2.00,3.60,8.85,181,121,5.90,11.30,658.80,0.20,-1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CL1021200201>CL1021200201</a>","CL","CLEAR",2002-10-21,"SOUTH","mesotrophic","SMALL","E",10.30,2.00,4.00,8.47,161,110,6.40,8.20,686.10,37.70,39.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CL1021200202>CL1021200202</a>","CL","CLEAR",2002-10-21,"SOUTH","mesotrophic","SMALL","E",10.30,2.00,4.00,8.47,161,110,6.40,8.20,686.10,37.70,39.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CL1021200203>CL1021200203</a>","CL","CLEAR",2002-10-21,"SOUTH","mesotrophic","SMALL","E",10.30,2.00,4.00,8.47,161,110,6.40,8.20,686.10,37.70,39.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CR0524200201>CR0524200201</a>","CR","CRYSTAL",2002-05-24,"NORTH","oligotrophic","SMALL","E",10.20,5.80,20.10,7.90,23,16,3.13,5.00,214.00,31.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CR0524200202>CR0524200202</a>","CR","CRYSTAL",2002-05-24,"NORTH","oligotrophic","SMALL","E",10.20,5.80,20.10,7.90,23,16,3.13,5.00,214.00,31.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CR0524200203>CR0524200203</a>","CR","CRYSTAL",2002-05-24,"NORTH","oligotrophic","SMALL","E",10.20,5.80,20.10,7.90,23,16,3.13,5.00,214.00,31.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CR0718200201>CR0718200201</a>","CR","CRYSTAL",2002-07-18,"NORTH","oligotrophic","SMALL","E",25.60,7.40,21.10,6.59,46,30,3.30,2.10,283.90,22.50,1.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CR0718200202>CR0718200202</a>","CR","CRYSTAL",2002-07-18,"NORTH","oligotrophic","SMALL","E",25.60,7.40,21.10,6.59,46,30,3.30,2.10,283.90,22.50,1.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CR0718200203>CR0718200203</a>","CR","CRYSTAL",2002-07-18,"NORTH","oligotrophic","SMALL","E",25.60,7.40,21.10,6.59,46,30,3.30,2.10,283.90,22.50,1.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CR1006200201>CR1006200201</a>","CR","CRYSTAL",2002-10-06,"NORTH","oligotrophic","SMALL","E",14.00,6.50,21.20,7.50,47,44,9.80,1.80,205.70,20.40,34.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CR1006200202>CR1006200202</a>","CR","CRYSTAL",2002-10-06,"NORTH","oligotrophic","SMALL","E",14.00,6.50,21.20,7.50,47,44,9.80,1.80,205.70,20.40,34.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=CR1006200203>CR1006200203</a>","CR","CRYSTAL",2002-10-06,"NORTH","oligotrophic","SMALL","E",14.00,6.50,21.20,7.50,47,44,9.80,1.80,205.70,20.40,34.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=DE0530200201>DE0530200201</a>","DE","DELTON",2002-05-30,"SOUTH","eutrophic","LARGE","E",21.30,0.80,3.00,8.65,354,298,4.89,16.00,598.00,15.00,8.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=DE0530200202>DE0530200202</a>","DE","DELTON",2002-05-30,"SOUTH","eutrophic","LARGE","E",21.30,0.80,3.00,8.65,354,298,4.89,16.00,598.00,15.00,8.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=DE0530200203>DE0530200203</a>","DE","DELTON",2002-05-30,"SOUTH","eutrophic","LARGE","E",21.30,0.80,3.00,8.65,354,298,4.89,16.00,598.00,15.00,8.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=DE0723200201>DE0723200201</a>","DE","DELTON",2002-07-23,"SOUTH","eutrophic","LARGE","E",26.00,0.60,2.10,8.84,334,244,4.80,26.80,600.60,36.10,29.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=DE0723200202>DE0723200202</a>","DE","DELTON",2002-07-23,"SOUTH","eutrophic","LARGE","E",26.00,0.60,2.10,8.84,334,244,4.80,26.80,600.60,36.10,29.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=DE0723200203>DE0723200203</a>","DE","DELTON",2002-07-23,"SOUTH","eutrophic","LARGE","E",26.00,0.60,2.10,8.84,334,244,4.80,26.80,600.60,36.10,29.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=DE1025200201>DE1025200201</a>","DE","DELTON",2002-10-25,"SOUTH","eutrophic","LARGE","E",5.80,1.00,3.00,8.23,298,221,4.10,10.00,737.10,21.60,106.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=DE1025200202>DE1025200202</a>","DE","DELTON",2002-10-25,"SOUTH","eutrophic","LARGE","E",5.80,1.00,3.00,8.23,298,221,4.10,10.00,737.10,21.60,106.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=DE1025200203>DE1025200203</a>","DE","DELTON",2002-10-25,"SOUTH","eutrophic","LARGE","E",5.80,1.00,3.00,8.23,298,221,4.10,10.00,737.10,21.60,106.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=FF0604200201>FF0604200201</a>","FF","FIREFLY",2002-06-04,"NORTH","oligotrophic","SMALL","E",14.90,8.00,12.10,7.83,27,18,3.16,4.00,240.00,23.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=FF0604200202>FF0604200202</a>","FF","FIREFLY",2002-06-04,"NORTH","oligotrophic","SMALL","E",14.90,8.00,12.10,7.83,27,18,3.16,4.00,240.00,23.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=FF0604200203>FF0604200203</a>","FF","FIREFLY",2002-06-04,"NORTH","oligotrophic","SMALL","E",14.90,8.00,12.10,7.83,27,18,3.16,4.00,240.00,23.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=FF0723200201>FF0723200201</a>","FF","FIREFLY",2002-07-23,"NORTH","oligotrophic","SMALL","E",25.00,5.60,12.80,6.55,56,40,3.30,4.00,480.50,16.70,-1.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=FF0723200202>FF0723200202</a>","FF","FIREFLY",2002-07-23,"NORTH","oligotrophic","SMALL","E",25.00,5.60,12.80,6.55,56,40,3.30,4.00,480.50,16.70,-1.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=FF0723200203>FF0723200203</a>","FF","FIREFLY",2002-07-23,"NORTH","oligotrophic","SMALL","E",25.00,5.60,12.80,6.55,56,40,3.30,4.00,480.50,16.70,-1.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=FF1013200201>FF1013200201</a>","FF","FIREFLY",2002-10-13,"NORTH","oligotrophic","SMALL","E",12.50,6.50,13.70,6.17,96,68,2.40,2.70,314.90,13.60,5.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=FF1013200202>FF1013200202</a>","FF","FIREFLY",2002-10-13,"NORTH","oligotrophic","SMALL","E",12.50,6.50,13.70,6.17,96,68,2.40,2.70,314.90,13.60,5.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=FF1013200203>FF1013200203</a>","FF","FIREFLY",2002-10-13,"NORTH","oligotrophic","SMALL","E",12.50,6.50,13.70,6.17,96,68,2.40,2.70,314.90,13.60,5.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=GR0530200201>GR0530200201</a>","GR","GREEN",2002-05-30,"SOUTH","mesotrophic","LARGE","E",15.30,1.90,5.50,8.37,160,109,5.03,13.00,548.00,19.00,8.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=GR0530200202>GR0530200202</a>","GR","GREEN",2002-05-30,"SOUTH","mesotrophic","LARGE","E",15.30,1.90,5.50,8.37,160,109,5.03,13.00,548.00,19.00,8.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=GR0530200203>GR0530200203</a>","GR","GREEN",2002-05-30,"SOUTH","mesotrophic","LARGE","E",15.30,1.90,5.50,8.37,160,109,5.03,13.00,548.00,19.00,8.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=GR0725200201>GR0725200201</a>","GR","GREEN",2002-07-25,"SOUTH","mesotrophic","LARGE","E",27.40,2.50,90.00,8.76,132,85,6.20,6.70,491.40,8.90,21.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=GR0725200202>GR0725200202</a>","GR","GREEN",2002-07-25,"SOUTH","mesotrophic","LARGE","E",27.40,2.50,90.00,8.76,132,85,6.20,6.70,491.40,8.90,21.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=GR0725200203>GR0725200203</a>","GR","GREEN",2002-07-25,"SOUTH","mesotrophic","LARGE","E",27.40,2.50,90.00,8.76,132,85,6.20,6.70,491.40,8.90,21.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=GR1017200201>GR1017200201</a>","GR","GREEN",2002-10-17,"SOUTH","mesotrophic","LARGE","E",12.60,5.60,90.00,8.54,175,119,5.00,6.40,576.90,17.00,78.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=GR1017200202>GR1017200202</a>","GR","GREEN",2002-10-17,"SOUTH","mesotrophic","LARGE","E",12.60,5.60,90.00,8.54,175,119,5.00,6.40,576.90,17.00,78.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=GR1017200203>GR1017200203</a>","GR","GREEN",2002-10-17,"SOUTH","mesotrophic","LARGE","E",12.60,5.60,90.00,8.54,175,119,5.00,6.40,576.90,17.00,78.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=HO0531200201>HO0531200201</a>","HO","HOOK",2002-05-31,"SOUTH","humic","SMALL","E",23.60,0.90,1.00,4.94,278,393,11.45,23.00,770.00,52.00,9.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=HO0531200202>HO0531200202</a>","HO","HOOK",2002-05-31,"SOUTH","humic","SMALL","E",23.60,0.90,1.00,4.94,278,393,11.45,23.00,770.00,52.00,9.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=HO0531200203>HO0531200203</a>","HO","HOOK",2002-05-31,"SOUTH","humic","SMALL","E",23.60,0.90,1.00,4.94,278,393,11.45,23.00,770.00,52.00,9.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=HO0722200201>HO0722200201</a>","HO","HOOK",2002-07-22,"SOUTH","humic","SMALL","E",27.60,1.00,1.00,5.31,346,254,11.90,16.70,738.90,152.00,44.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=HO0722200202>HO0722200202</a>","HO","HOOK",2002-07-22,"SOUTH","humic","SMALL","E",27.60,1.00,1.00,5.31,346,254,11.90,16.70,738.90,152.00,44.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=HO0722200203>HO0722200203</a>","HO","HOOK",2002-07-22,"SOUTH","humic","SMALL","E",27.60,1.00,1.00,5.31,346,254,11.90,16.70,738.90,152.00,44.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=IW0530200201>IW0530200201</a>","IW","IKE WALTON",2002-05-30,"NORTH","mesotrophic","LARGE","E",18.00,3.40,17.70,5.76,172,130,2.79,5.00,393.00,26.00,148.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=IW0530200202>IW0530200202</a>","IW","IKE WALTON",2002-05-30,"NORTH","mesotrophic","LARGE","E",18.00,3.40,17.70,5.76,172,130,2.79,5.00,393.00,26.00,148.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=IW0530200203>IW0530200203</a>","IW","IKE WALTON",2002-05-30,"NORTH","mesotrophic","LARGE","E",18.00,3.40,17.70,5.76,172,130,2.79,5.00,393.00,26.00,148.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=IW0730200201>IW0730200201</a>","IW","IKE WALTON",2002-07-30,"NORTH","mesotrophic","LARGE","E",25.40,2.80,18.60,6.55,282,208,4.10,4.00,338.50,110.00,20.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=IW0730200202>IW0730200202</a>","IW","IKE WALTON",2002-07-30,"NORTH","mesotrophic","LARGE","E",25.40,2.80,18.60,6.55,282,208,4.10,4.00,338.50,110.00,20.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=IW0730200203>IW0730200203</a>","IW","IKE WALTON",2002-07-30,"NORTH","mesotrophic","LARGE","E",25.40,2.80,18.60,6.55,282,208,4.10,4.00,338.50,110.00,20.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=IW1009200201>IW1009200201</a>","IW","IKE WALTON",2002-10-09,"NORTH","mesotrophic","LARGE","E",10.60,3.10,15.90,6.16,327,243,3.30,3.70,475.00,52.60,77.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=IW1009200202>IW1009200202</a>","IW","IKE WALTON",2002-10-09,"NORTH","mesotrophic","LARGE","E",10.60,3.10,15.90,6.16,327,243,3.30,3.70,475.00,52.60,77.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=IW1009200203>IW1009200203</a>","IW","IKE WALTON",2002-10-09,"NORTH","mesotrophic","LARGE","E",10.60,3.10,15.90,6.16,327,243,3.30,3.70,475.00,52.60,77.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=JB0521200201>JB0521200201</a>","JB","JIMI HENDRIX BOG",2002-05-21,"NORTH","humic","SMALL","E",14.40,1.80,3.00,8.16,143,110,5.87,10.00,546.00,23.00,5.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=JB0521200202>JB0521200202</a>","JB","JIMI HENDRIX BOG",2002-05-21,"NORTH","humic","SMALL","E",14.40,1.80,3.00,8.16,143,110,5.87,10.00,546.00,23.00,5.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=JB0521200203>JB0521200203</a>","JB","JIMI HENDRIX BOG",2002-05-21,"NORTH","humic","SMALL","E",14.40,1.80,3.00,8.16,143,110,5.87,10.00,546.00,23.00,5.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=JB0724200201>JB0724200201</a>","JB","JIMI HENDRIX BOG",2002-07-24,"NORTH","humic","SMALL","E",24.60,1.50,3.30,6.41,333,250,7.70,8.50,535.10,150.10,20.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=JB0724200202>JB0724200202</a>","JB","JIMI HENDRIX BOG",2002-07-24,"NORTH","humic","SMALL","E",24.60,1.50,3.30,6.41,333,250,7.70,8.50,535.10,150.10,20.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=JB0724200203>JB0724200203</a>","JB","JIMI HENDRIX BOG",2002-07-24,"NORTH","humic","SMALL","E",24.60,1.50,3.30,6.41,333,250,7.70,8.50,535.10,150.10,20.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=JB1012200201>JB1012200201</a>","JB","JIMI HENDRIX BOG",2002-10-12,"NORTH","humic","SMALL","E",10.60,2.40,3.50,6.52,229,166,6.80,4.60,515.50,34.20,16.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=JB1012200202>JB1012200202</a>","JB","JIMI HENDRIX BOG",2002-10-12,"NORTH","humic","SMALL","E",10.60,2.40,3.50,6.52,229,166,6.80,4.60,515.50,34.20,16.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=JB1012200203>JB1012200203</a>","JB","JIMI HENDRIX BOG",2002-10-12,"NORTH","humic","SMALL","E",10.60,2.40,3.50,6.52,229,166,6.80,4.60,515.50,34.20,16.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=KO0528200201>KO0528200201</a>","KO","KOSHKONONG",2002-05-28,"SOUTH","eutrophic","LARGE","E",20.00,0.50,2.00,8.36,265,386,11.66,45.00,1256.00,646.00,7.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=KO0528200202>KO0528200202</a>","KO","KOSHKONONG",2002-05-28,"SOUTH","eutrophic","LARGE","E",20.00,0.50,2.00,8.36,265,386,11.66,45.00,1256.00,646.00,7.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=KO0528200203>KO0528200203</a>","KO","KOSHKONONG",2002-05-28,"SOUTH","eutrophic","LARGE","E",20.00,0.50,2.00,8.36,265,386,11.66,45.00,1256.00,646.00,7.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=KO0716200201>KO0716200201</a>","KO","KOSHKONONG",2002-07-16,"SOUTH","eutrophic","LARGE","E",26.90,0.30,1.90,8.66,369,264,11.20,200.10,968.30,9.30,6.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=KO0716200202>KO0716200202</a>","KO","KOSHKONONG",2002-07-16,"SOUTH","eutrophic","LARGE","E",26.90,0.30,1.90,8.66,369,264,11.20,200.10,968.30,9.30,6.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=KO0716200203>KO0716200203</a>","KO","KOSHKONONG",2002-07-16,"SOUTH","eutrophic","LARGE","E",26.90,0.30,1.90,8.66,369,264,11.20,200.10,968.30,9.30,6.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=KO1021200201>KO1021200201</a>","KO","KOSHKONONG",2002-10-21,"SOUTH","eutrophic","LARGE","E",7.00,0.50,2.00,8.54,334,240,8.40,84.90,1997.50,312.90,366.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=KO1021200202>KO1021200202</a>","KO","KOSHKONONG",2002-10-21,"SOUTH","eutrophic","LARGE","E",7.00,0.50,2.00,8.54,334,240,8.40,84.90,1997.50,312.90,366.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=KO1021200203>KO1021200203</a>","KO","KOSHKONONG",2002-10-21,"SOUTH","eutrophic","LARGE","E",7.00,0.50,2.00,8.54,334,240,8.40,84.90,1997.50,312.90,366.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LA0601200201>LA0601200201</a>","LA","LITTLE ARBOR VITAE",2002-06-01,"NORTH","mesotrophic","LARGE","E",18.40,4.30,7.60,6.82,130,96,2.94,11.00,323.00,26.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LA0601200202>LA0601200202</a>","LA","LITTLE ARBOR VITAE",2002-06-01,"NORTH","mesotrophic","LARGE","E",18.40,4.30,7.60,6.82,130,96,2.94,11.00,323.00,26.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LA0601200203>LA0601200203</a>","LA","LITTLE ARBOR VITAE",2002-06-01,"NORTH","mesotrophic","LARGE","E",18.40,4.30,7.60,6.82,130,96,2.94,11.00,323.00,26.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LA0717200201>LA0717200201</a>","LA","LITTLE ARBOR VITAE",2002-07-17,"NORTH","mesotrophic","LARGE","E",28.40,2.10,8.30,8.35,144,100,5.20,11.30,418.60,51.90,14.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LA0717200202>LA0717200202</a>","LA","LITTLE ARBOR VITAE",2002-07-17,"NORTH","mesotrophic","LARGE","E",28.40,2.10,8.30,8.35,144,100,5.20,11.30,418.60,51.90,14.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LA0717200203>LA0717200203</a>","LA","LITTLE ARBOR VITAE",2002-07-17,"NORTH","mesotrophic","LARGE","E",28.40,2.10,8.30,8.35,144,100,5.20,11.30,418.60,51.90,14.70
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LA1011200201>LA1011200201</a>","LA","LITTLE ARBOR VITAE",2002-10-11,"NORTH","mesotrophic","LARGE","E",12.20,1.40,8.40,6.33,264,191,3.60,5.50,544.20,13.60,11.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LA1011200202>LA1011200202</a>","LA","LITTLE ARBOR VITAE",2002-10-11,"NORTH","mesotrophic","LARGE","E",12.20,1.40,8.40,6.33,264,191,3.60,5.50,544.20,13.60,11.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LA1011200203>LA1011200203</a>","LA","LITTLE ARBOR VITAE",2002-10-11,"NORTH","mesotrophic","LARGE","E",12.20,1.40,8.40,6.33,264,191,3.60,5.50,544.20,13.60,11.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LC0529200201>LC0529200201</a>","LC","LITTLE CROOKED",2002-05-29,"NORTH","oligotrophic","SMALL","E",17.60,2.20,5.90,5.92,93,69,5.02,6.00,272.00,21.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LC0529200202>LC0529200202</a>","LC","LITTLE CROOKED",2002-05-29,"NORTH","oligotrophic","SMALL","E",17.60,2.20,5.90,5.92,93,69,5.02,6.00,272.00,21.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LC0529200203>LC0529200203</a>","LC","LITTLE CROOKED",2002-05-29,"NORTH","oligotrophic","SMALL","E",17.60,2.20,5.90,5.92,93,69,5.02,6.00,272.00,21.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LC0725200201>LC0725200201</a>","LC","LITTLE CROOKED",2002-07-25,"NORTH","oligotrophic","SMALL","E",23.60,1.80,5.00,6.65,228,159,4.40,5.80,356.70,59.20,10.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LC0725200202>LC0725200202</a>","LC","LITTLE CROOKED",2002-07-25,"NORTH","oligotrophic","SMALL","E",23.60,1.80,5.00,6.65,228,159,4.40,5.80,356.70,59.20,10.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LC0725200203>LC0725200203</a>","LC","LITTLE CROOKED",2002-07-25,"NORTH","oligotrophic","SMALL","E",23.60,1.80,5.00,6.65,228,159,4.40,5.80,356.70,59.20,10.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LC1008200201>LC1008200201</a>","LC","LITTLE CROOKED",2002-10-08,"NORTH","oligotrophic","SMALL","E",11.30,2.00,6.60,6.36,215,153,5.20,8.20,566.00,61.80,62.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LC1008200202>LC1008200202</a>","LC","LITTLE CROOKED",2002-10-08,"NORTH","oligotrophic","SMALL","E",11.30,2.00,6.60,6.36,215,153,5.20,8.20,566.00,61.80,62.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LC1008200203>LC1008200203</a>","LC","LITTLE CROOKED",2002-10-08,"NORTH","oligotrophic","SMALL","E",11.30,2.00,6.60,6.36,215,153,5.20,8.20,566.00,61.80,62.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LJ0521200201>LJ0521200201</a>","LJ","LITTLE JOHN JR",2002-05-21,"NORTH","mesotrophic","SMALL","E",14.80,1.60,6.80,8.08,81,62,7.81,11.00,616.00,158.00,70.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LJ0521200202>LJ0521200202</a>","LJ","LITTLE JOHN JR",2002-05-21,"NORTH","mesotrophic","SMALL","E",14.80,1.60,6.80,8.08,81,62,7.81,11.00,616.00,158.00,70.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LJ0521200203>LJ0521200203</a>","LJ","LITTLE JOHN JR",2002-05-21,"NORTH","mesotrophic","SMALL","E",14.80,1.60,6.80,8.08,81,62,7.81,11.00,616.00,158.00,70.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LJ0723200201>LJ0723200201</a>","LJ","LITTLE JOHN JR",2002-07-23,"NORTH","mesotrophic","SMALL","E",25.10,3.10,5.30,6.50,177,128,5.90,4.90,429.50,33.10,0.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LJ0723200202>LJ0723200202</a>","LJ","LITTLE JOHN JR",2002-07-23,"NORTH","mesotrophic","SMALL","E",25.10,3.10,5.30,6.50,177,128,5.90,4.90,429.50,33.10,0.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LJ0723200203>LJ0723200203</a>","LJ","LITTLE JOHN JR",2002-07-23,"NORTH","mesotrophic","SMALL","E",25.10,3.10,5.30,6.50,177,128,5.90,4.90,429.50,33.10,0.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LJ1013200201>LJ1013200201</a>","LJ","LITTLE JOHN JR",2002-10-13,"NORTH","mesotrophic","SMALL","E",10.40,4.00,4.90,6.63,193,141,5.60,3.70,442.30,12.40,10.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LJ1013200202>LJ1013200202</a>","LJ","LITTLE JOHN JR",2002-10-13,"NORTH","mesotrophic","SMALL","E",10.40,4.00,4.90,6.63,193,141,5.60,3.70,442.30,12.40,10.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LJ1013200203>LJ1013200203</a>","LJ","LITTLE JOHN JR",2002-10-13,"NORTH","mesotrophic","SMALL","E",10.40,4.00,4.90,6.63,193,141,5.60,3.70,442.30,12.40,10.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LT0605200201>LT0605200201</a>","LT","LITTLE TROUT",2002-06-05,"NORTH","oligotrophic","LARGE","E",16.10,3.60,18.50,6.77,108,78,6.15,7.00,295.00,48.00,-1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LT0605200202>LT0605200202</a>","LT","LITTLE TROUT",2002-06-05,"NORTH","oligotrophic","LARGE","E",16.10,3.60,18.50,6.77,108,78,6.15,7.00,295.00,48.00,-1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LT0605200203>LT0605200203</a>","LT","LITTLE TROUT",2002-06-05,"NORTH","oligotrophic","LARGE","E",16.10,3.60,18.50,6.77,108,78,6.15,7.00,295.00,48.00,-1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LT0730200201>LT0730200201</a>","LT","LITTLE TROUT",2002-07-30,"NORTH","oligotrophic","LARGE","E",24.50,2.90,7.60,6.49,195,131,6.10,4.90,400.40,133.70,21.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LT0730200202>LT0730200202</a>","LT","LITTLE TROUT",2002-07-30,"NORTH","oligotrophic","LARGE","E",24.50,2.90,7.60,6.49,195,131,6.10,4.90,400.40,133.70,21.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LT0730200203>LT0730200203</a>","LT","LITTLE TROUT",2002-07-30,"NORTH","oligotrophic","LARGE","E",24.50,2.90,7.60,6.49,195,131,6.10,4.90,400.40,133.70,21.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LT1009200201>LT1009200201</a>","LT","LITTLE TROUT",2002-10-09,"NORTH","oligotrophic","LARGE","E",12.00,3.00,19.70,6.69,188,133,7.00,3.70,438.60,41.10,37.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LT1009200202>LT1009200202</a>","LT","LITTLE TROUT",2002-10-09,"NORTH","oligotrophic","LARGE","E",12.00,3.00,19.70,6.69,188,133,7.00,3.70,438.60,41.10,37.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=LT1009200203>LT1009200203</a>","LT","LITTLE TROUT",2002-10-09,"NORTH","oligotrophic","LARGE","E",12.00,3.00,19.70,6.69,188,133,7.00,3.70,438.60,41.10,37.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MI0530200201>MI0530200201</a>","MI","MIRROR",2002-05-30,"SOUTH","eutrophic","SMALL","E",23.10,2.00,3.60,8.06,442,354,2.81,36.00,1035.00,80.00,511.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MI0530200202>MI0530200202</a>","MI","MIRROR",2002-05-30,"SOUTH","eutrophic","SMALL","E",23.10,2.00,3.60,8.06,442,354,2.81,36.00,1035.00,80.00,511.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MI0530200203>MI0530200203</a>","MI","MIRROR",2002-05-30,"SOUTH","eutrophic","SMALL","E",23.10,2.00,3.60,8.06,442,354,2.81,36.00,1035.00,80.00,511.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MI0723200201>MI0723200201</a>","MI","MIRROR",2002-07-23,"SOUTH","eutrophic","SMALL","E",24.70,1.75,3.50,8.60,296,222,3.00,21.30,771.70,29.20,542.20
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MI0723200202>MI0723200202</a>","MI","MIRROR",2002-07-23,"SOUTH","eutrophic","SMALL","E",24.70,1.75,3.50,8.60,296,222,3.00,21.30,771.70,29.20,542.20
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MI0723200203>MI0723200203</a>","MI","MIRROR",2002-07-23,"SOUTH","eutrophic","SMALL","E",24.70,1.75,3.50,8.60,296,222,3.00,21.30,771.70,29.20,542.20
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MI1025200201>MI1025200201</a>","MI","MIRROR",2002-10-25,"SOUTH","eutrophic","SMALL","E",5.80,2.20,3.00,7.95,276,212,3.50,33.80,1582.10,38.80,721.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MI1025200202>MI1025200202</a>","MI","MIRROR",2002-10-25,"SOUTH","eutrophic","SMALL","E",5.80,2.20,3.00,7.95,276,212,3.50,33.80,1582.10,38.80,721.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MI1025200203>MI1025200203</a>","MI","MIRROR",2002-10-25,"SOUTH","eutrophic","SMALL","E",5.80,2.20,3.00,7.95,276,212,3.50,33.80,1582.10,38.80,721.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MO0717200201>MO0717200201</a>","MO","MONONA",2002-07-17,"SOUTH","eutrophic","LARGE","E",27.40,1.95,15.50,8.30,191,128,5.50,14.90,597.00,18.70,14.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MO0717200202>MO0717200202</a>","MO","MONONA",2002-07-17,"SOUTH","eutrophic","LARGE","E",27.40,1.95,15.50,8.30,191,128,5.50,14.90,597.00,18.70,14.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MO0717200203>MO0717200203</a>","MO","MONONA",2002-07-17,"SOUTH","eutrophic","LARGE","E",27.40,1.95,15.50,8.30,191,128,5.50,14.90,597.00,18.70,14.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MO1020200201>MO1020200201</a>","MO","MONONA",2002-10-20,"SOUTH","eutrophic","LARGE","E",13.10,1.50,15.80,8.30,212,143,4.90,66.60,846.30,273.00,39.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MO1020200202>MO1020200202</a>","MO","MONONA",2002-10-20,"SOUTH","eutrophic","LARGE","E",13.10,1.50,15.80,8.30,212,143,4.90,66.60,846.30,273.00,39.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=MO1020200203>MO1020200203</a>","MO","MONONA",2002-10-20,"SOUTH","eutrophic","LARGE","E",13.10,1.50,15.80,8.30,212,143,4.90,66.60,846.30,273.00,39.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=PA0526200201>PA0526200201</a>","PA","PALMER",2002-05-26,"NORTH","oligotrophic","LARGE","E",13.20,1.30,3.90,7.68,185,159,11.12,11.00,393.00,48.00,6.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=PA0526200202>PA0526200202</a>","PA","PALMER",2002-05-26,"NORTH","oligotrophic","LARGE","E",13.20,1.30,3.90,7.68,185,159,11.12,11.00,393.00,48.00,6.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=PA0526200203>PA0526200203</a>","PA","PALMER",2002-05-26,"NORTH","oligotrophic","LARGE","E",13.20,1.30,3.90,7.68,185,159,11.12,11.00,393.00,48.00,6.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=PA0729200201>PA0729200201</a>","PA","PALMER",2002-07-29,"NORTH","oligotrophic","LARGE","E",24.30,0.70,3.70,7.29,396,288,9.40,11.30,531.40,33.30,7.40
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=PA0729200202>PA0729200202</a>","PA","PALMER",2002-07-29,"NORTH","oligotrophic","LARGE","E",24.30,0.70,3.70,7.29,396,288,9.40,11.30,531.40,33.30,7.40
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=PA0729200203>PA0729200203</a>","PA","PALMER",2002-07-29,"NORTH","oligotrophic","LARGE","E",24.30,0.70,3.70,7.29,396,288,9.40,11.30,531.40,33.30,7.40
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=PA1007200201>PA1007200201</a>","PA","PALMER",2002-10-07,"NORTH","oligotrophic","LARGE","E",10.00,2.40,3.80,6.21,354,261,7.50,2.70,595.10,98.60,19.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=PA1007200202>PA1007200202</a>","PA","PALMER",2002-10-07,"NORTH","oligotrophic","LARGE","E",10.00,2.40,3.80,6.21,354,261,7.50,2.70,595.10,98.60,19.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=PA1007200203>PA1007200203</a>","PA","PALMER",2002-10-07,"NORTH","oligotrophic","LARGE","E",10.00,2.40,3.80,6.21,354,261,7.50,2.70,595.10,98.60,19.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RC0531200201>RC0531200201</a>","RC","RED CEDAR",2002-05-31,"SOUTH","humic","LARGE","E",25.40,1.50,1.50,7.26,211,184,10.99,18.00,1012.00,29.00,14.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RC0531200202>RC0531200202</a>","RC","RED CEDAR",2002-05-31,"SOUTH","humic","LARGE","E",25.40,1.50,1.50,7.26,211,184,10.99,18.00,1012.00,29.00,14.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RC0531200203>RC0531200203</a>","RC","RED CEDAR",2002-05-31,"SOUTH","humic","LARGE","E",25.40,1.50,1.50,7.26,211,184,10.99,18.00,1012.00,29.00,14.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RC0718200201>RC0718200201</a>","RC","RED CEDAR",2002-07-18,"SOUTH","humic","LARGE","E",26.30,1.00,1.00,7.14,203,142,12.90,11.30,1725.80,57.30,7.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RC0718200202>RC0718200202</a>","RC","RED CEDAR",2002-07-18,"SOUTH","humic","LARGE","E",26.30,1.00,1.00,7.14,203,142,12.90,11.30,1725.80,57.30,7.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RC0718200203>RC0718200203</a>","RC","RED CEDAR",2002-07-18,"SOUTH","humic","LARGE","E",26.30,1.00,1.00,7.14,203,142,12.90,11.30,1725.80,57.30,7.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RC1022200201>RC1022200201</a>","RC","RED CEDAR",2002-10-22,"SOUTH","humic","LARGE","E",6.00,1.00,1.00,7.15,208,145,11.60,5.50,849.90,11.30,8.20
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RC1022200202>RC1022200202</a>","RC","RED CEDAR",2002-10-22,"SOUTH","humic","LARGE","E",6.00,1.00,1.00,7.15,208,145,11.60,5.50,849.90,11.30,8.20
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RC1022200203>RC1022200203</a>","RC","RED CEDAR",2002-10-22,"SOUTH","humic","LARGE","E",6.00,1.00,1.00,7.15,208,145,11.60,5.50,849.90,11.30,8.20
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RO0528200201>RO0528200201</a>","RO","ROCK",2002-05-28,"SOUTH","mesotrophic","LARGE","E",17.20,3.00,18.10,8.03,161,113,9.93,9.00,626.00,32.00,11.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RO0528200202>RO0528200202</a>","RO","ROCK",2002-05-28,"SOUTH","mesotrophic","LARGE","E",17.20,3.00,18.10,8.03,161,113,9.93,9.00,626.00,32.00,11.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RO0528200203>RO0528200203</a>","RO","ROCK",2002-05-28,"SOUTH","mesotrophic","LARGE","E",17.20,3.00,18.10,8.03,161,113,9.93,9.00,626.00,32.00,11.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RO0716200201>RO0716200201</a>","RO","ROCK",2002-07-16,"SOUTH","mesotrophic","LARGE","E",27.20,2.40,18.20,8.18,189,120,8.30,11.30,666.10,50.50,73.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RO0716200202>RO0716200202</a>","RO","ROCK",2002-07-16,"SOUTH","mesotrophic","LARGE","E",27.20,2.40,18.20,8.18,189,120,8.30,11.30,666.10,50.50,73.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RO0716200203>RO0716200203</a>","RO","ROCK",2002-07-16,"SOUTH","mesotrophic","LARGE","E",27.20,2.40,18.20,8.18,189,120,8.30,11.30,666.10,50.50,73.30
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RO1018200201>RO1018200201</a>","RO","ROCK",2002-10-18,"SOUTH","mesotrophic","LARGE","E",11.40,2.00,18.10,8.50,195,124,8.10,6.40,708.00,37.70,30.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RO1018200202>RO1018200202</a>","RO","ROCK",2002-10-18,"SOUTH","mesotrophic","LARGE","E",11.40,2.00,18.10,8.50,195,124,8.10,6.40,708.00,37.70,30.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=RO1018200203>RO1018200203</a>","RO","ROCK",2002-10-18,"SOUTH","mesotrophic","LARGE","E",11.40,2.00,18.10,8.50,195,124,8.10,6.40,708.00,37.70,30.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=SA0529200201>SA0529200201</a>","SA","SALMO POND",2002-05-29,"SOUTH","oligotrophic","SMALL","E",19.60,2.20,3.60,7.64,82,62,2.62,4.00,630.00,26.00,250.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=SA0529200202>SA0529200202</a>","SA","SALMO POND",2002-05-29,"SOUTH","oligotrophic","SMALL","E",19.60,2.20,3.60,7.64,82,62,2.62,4.00,630.00,26.00,250.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=SA0529200203>SA0529200203</a>","SA","SALMO POND",2002-05-29,"SOUTH","oligotrophic","SMALL","E",19.60,2.20,3.60,7.64,82,62,2.62,4.00,630.00,26.00,250.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=SA0715200201>SA0715200201</a>","SA","SALMO POND",2002-07-15,"SOUTH","oligotrophic","SMALL","E",21.40,3.10,4.20,7.43,77,60,2.00,4.00,586.00,21.50,426.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=SA0715200202>SA0715200202</a>","SA","SALMO POND",2002-07-15,"SOUTH","oligotrophic","SMALL","E",21.40,3.10,4.20,7.43,77,60,2.00,4.00,586.00,21.50,426.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=SA0715200203>SA0715200203</a>","SA","SALMO POND",2002-07-15,"SOUTH","oligotrophic","SMALL","E",21.40,3.10,4.20,7.43,77,60,2.00,4.00,586.00,21.50,426.10
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=SA1019200201>SA1019200201</a>","SA","SALMO POND",2002-10-19,"SOUTH","oligotrophic","SMALL","E",9.80,1.50,4.50,7.84,219,177,1.50,5.50,718.90,53.80,365.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=SA1019200202>SA1019200202</a>","SA","SALMO POND",2002-10-19,"SOUTH","oligotrophic","SMALL","E",9.80,1.50,4.50,7.84,219,177,1.50,5.50,718.90,53.80,365.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=SA1019200203>SA1019200203</a>","SA","SALMO POND",2002-10-19,"SOUTH","oligotrophic","SMALL","E",9.80,1.50,4.50,7.84,219,177,1.50,5.50,718.90,53.80,365.50
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TB0524200201>TB0524200201</a>","TB","BOG 12-15 (TROUT BOG)",2002-05-24,"NORTH","humic","SMALL","E",14.70,0.80,7.60,5.18,397,508,9.02,14.00,667.00,132.00,13.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TB0524200202>TB0524200202</a>","TB","BOG 12-15 (TROUT BOG)",2002-05-24,"NORTH","humic","SMALL","E",14.70,0.80,7.60,5.18,397,508,9.02,14.00,667.00,132.00,13.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TB0524200203>TB0524200203</a>","TB","BOG 12-15 (TROUT BOG)",2002-05-24,"NORTH","humic","SMALL","E",14.70,0.80,7.60,5.18,397,508,9.02,14.00,667.00,132.00,13.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TB0716200201>TB0716200201</a>","TB","BOG 12-15 (TROUT BOG)",2002-07-16,"NORTH","humic","SMALL","E",25.20,0.90,7.90,6.19,524,398,21.10,14.00,666.10,57.20,7.40
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TB0716200202>TB0716200202</a>","TB","BOG 12-15 (TROUT BOG)",2002-07-16,"NORTH","humic","SMALL","E",25.20,0.90,7.90,6.19,524,398,21.10,14.00,666.10,57.20,7.40
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TB0716200203>TB0716200203</a>","TB","BOG 12-15 (TROUT BOG)",2002-07-16,"NORTH","humic","SMALL","E",25.20,0.90,7.90,6.19,524,398,21.10,14.00,666.10,57.20,7.40
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TB1010200201>TB1010200201</a>","TB","BOG 12-15 (TROUT BOG)",2002-10-10,"NORTH","humic","SMALL","E",10.30,0.80,8.40,5.81,466,355,27.10,9.10,682.50,21.60,16.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TB1010200202>TB1010200202</a>","TB","BOG 12-15 (TROUT BOG)",2002-10-10,"NORTH","humic","SMALL","E",10.30,0.80,8.40,5.81,466,355,27.10,9.10,682.50,21.60,16.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TB1010200203>TB1010200203</a>","TB","BOG 12-15 (TROUT BOG)",2002-10-10,"NORTH","humic","SMALL","E",10.30,0.80,8.40,5.81,466,355,27.10,9.10,682.50,21.60,16.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TO0605200201>TO0605200201</a>","TO","TOMAHAWK",2002-06-05,"NORTH","oligotrophic","LARGE","E",14.40,5.40,17.10,6.53,62,44,2.92,5.00,216.00,20.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TO0605200202>TO0605200202</a>","TO","TOMAHAWK",2002-06-05,"NORTH","oligotrophic","LARGE","E",14.40,5.40,17.10,6.53,62,44,2.92,5.00,216.00,20.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TO0605200203>TO0605200203</a>","TO","TOMAHAWK",2002-06-05,"NORTH","oligotrophic","LARGE","E",14.40,5.40,17.10,6.53,62,44,2.92,5.00,216.00,20.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TO0717200201>TO0717200201</a>","TO","TOMAHAWK",2002-07-17,"NORTH","oligotrophic","LARGE","E",26.50,5.80,16.50,7.19,91,58,3.90,4.00,338.50,37.90,4.20
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TO0717200202>TO0717200202</a>","TO","TOMAHAWK",2002-07-17,"NORTH","oligotrophic","LARGE","E",26.50,5.80,16.50,7.19,91,58,3.90,4.00,338.50,37.90,4.20
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TO0717200203>TO0717200203</a>","TO","TOMAHAWK",2002-07-17,"NORTH","oligotrophic","LARGE","E",26.50,5.80,16.50,7.19,91,58,3.90,4.00,338.50,37.90,4.20
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TR0521200201>TR0521200201</a>","TR","TROUT",2002-05-21,"NORTH","oligotrophic","LARGE","E",7.50,3.90,32.40,8.21,94,66,2.57,6.00,221.00,62.00,36.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TR0521200202>TR0521200202</a>","TR","TROUT",2002-05-21,"NORTH","oligotrophic","LARGE","E",7.50,3.90,32.40,8.21,94,66,2.57,6.00,221.00,62.00,36.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TR0521200203>TR0521200203</a>","TR","TROUT",2002-05-21,"NORTH","oligotrophic","LARGE","E",7.50,3.90,32.40,8.21,94,66,2.57,6.00,221.00,62.00,36.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TR0715200201>TR0715200201</a>","TR","TROUT",2002-07-15,"NORTH","oligotrophic","LARGE","E",25.70,5.90,33.30,7.30,112,73,3.90,4.90,287.60,44.70,8.40
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TR0715200202>TR0715200202</a>","TR","TROUT",2002-07-15,"NORTH","oligotrophic","LARGE","E",25.70,5.90,33.30,7.30,112,73,3.90,4.90,287.60,44.70,8.40
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TR0715200203>TR0715200203</a>","TR","TROUT",2002-07-15,"NORTH","oligotrophic","LARGE","E",25.70,5.90,33.30,7.30,112,73,3.90,4.90,287.60,44.70,8.40
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TR1010200201>TR1010200201</a>","TR","TROUT",2002-10-10,"NORTH","oligotrophic","LARGE","E",11.80,3.50,34.00,6.36,115,81,4.60,2.70,303.90,21.60,27.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TR1010200202>TR1010200202</a>","TR","TROUT",2002-10-10,"NORTH","oligotrophic","LARGE","E",11.80,3.50,34.00,6.36,115,81,4.60,2.70,303.90,21.60,27.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TR1010200203>TR1010200203</a>","TR","TROUT",2002-10-10,"NORTH","oligotrophic","LARGE","E",11.80,3.50,34.00,6.36,115,81,4.60,2.70,303.90,21.60,27.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TW0529200201>TW0529200201</a>","TW","TWIN VALLEY",2002-05-29,"SOUTH","eutrophic","SMALL","E",22.30,2.00,6.00,8.17,194,145,3.51,10.00,370.00,9.00,10.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TW0529200202>TW0529200202</a>","TW","TWIN VALLEY",2002-05-29,"SOUTH","eutrophic","SMALL","E",22.30,2.00,6.00,8.17,194,145,3.51,10.00,370.00,9.00,10.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TW0529200203>TW0529200203</a>","TW","TWIN VALLEY",2002-05-29,"SOUTH","eutrophic","SMALL","E",22.30,2.00,6.00,8.17,194,145,3.51,10.00,370.00,9.00,10.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TW0719200201>TW0719200201</a>","TW","TWIN VALLEY",2002-07-19,"SOUTH","eutrophic","SMALL","E",27.60,1.85,2.00,8.91,201,144,3.70,9.40,404.00,8.30,1.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TW0719200202>TW0719200202</a>","TW","TWIN VALLEY",2002-07-19,"SOUTH","eutrophic","SMALL","E",27.60,1.85,2.00,8.91,201,144,3.70,9.40,404.00,8.30,1.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TW0719200203>TW0719200203</a>","TW","TWIN VALLEY",2002-07-19,"SOUTH","eutrophic","SMALL","E",27.60,1.85,2.00,8.91,201,144,3.70,9.40,404.00,8.30,1.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TW1016200201>TW1016200201</a>","TW","TWIN VALLEY",2002-10-16,"SOUTH","eutrophic","SMALL","E",13.70,1.10,7.20,8.31,237,170,3.40,8.20,682.50,172.10,67.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TW1016200202>TW1016200202</a>","TW","TWIN VALLEY",2002-10-16,"SOUTH","eutrophic","SMALL","E",13.70,1.10,7.20,8.31,237,170,3.40,8.20,682.50,172.10,67.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=TW1016200203>TW1016200203</a>","TW","TWIN VALLEY",2002-10-16,"SOUTH","eutrophic","SMALL","E",13.70,1.10,7.20,8.31,237,170,3.40,8.20,682.50,172.10,67.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=VE0531200201>VE0531200201</a>","VE","VERNA",2002-05-31,"NORTH","oligotrophic","SMALL","E",20.80,2.80,3.40,7.81,140,110,8.13,6.00,467.00,21.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=VE0531200202>VE0531200202</a>","VE","VERNA",2002-05-31,"NORTH","oligotrophic","SMALL","E",20.80,2.80,3.40,7.81,140,110,8.13,6.00,467.00,21.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=VE0531200203>VE0531200203</a>","VE","VERNA",2002-05-31,"NORTH","oligotrophic","SMALL","E",20.80,2.80,3.40,7.81,140,110,8.13,6.00,467.00,21.00,1.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=VE0724200201>VE0724200201</a>","VE","VERNA",2002-07-24,"NORTH","oligotrophic","SMALL","E",24.70,3.00,3.30,7.29,270,194,6.50,4.90,567.80,29.10,3.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=VE0724200202>VE0724200202</a>","VE","VERNA",2002-07-24,"NORTH","oligotrophic","SMALL","E",24.70,3.00,3.30,7.29,270,194,6.50,4.90,567.80,29.10,3.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=VE0724200203>VE0724200203</a>","VE","VERNA",2002-07-24,"NORTH","oligotrophic","SMALL","E",24.70,3.00,3.30,7.29,270,194,6.50,4.90,567.80,29.10,3.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=VE1011200201>VE1011200201</a>","VE","VERNA",2002-10-11,"NORTH","oligotrophic","SMALL","E",11.30,3.00,3.00,6.55,346,260,6.50,5.50,584.20,45.70,16.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=VE1011200202>VE1011200202</a>","VE","VERNA",2002-10-11,"NORTH","oligotrophic","SMALL","E",11.30,3.00,3.00,6.55,346,260,6.50,5.50,584.20,45.70,16.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=VE1011200203>VE1011200203</a>","VE","VERNA",2002-10-11,"NORTH","oligotrophic","SMALL","E",11.30,3.00,3.00,6.55,346,260,6.50,5.50,584.20,45.70,16.80
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WC0528200201>WC0528200201</a>","WC","WILDCAT",2002-05-28,"NORTH","oligotrophic","LARGE","E",15.00,2.20,6.90,6.83,129,95,5.59,6.00,323.00,26.00,4.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WC0528200202>WC0528200202</a>","WC","WILDCAT",2002-05-28,"NORTH","oligotrophic","LARGE","E",15.00,2.20,6.90,6.83,129,95,5.59,6.00,323.00,26.00,4.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WC0528200203>WC0528200203</a>","WC","WILDCAT",2002-05-28,"NORTH","oligotrophic","LARGE","E",15.00,2.20,6.90,6.83,129,95,5.59,6.00,323.00,26.00,4.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WC0729200201>WC0729200201</a>","WC","WILDCAT",2002-07-29,"NORTH","oligotrophic","LARGE","E",25.20,2.80,5.70,6.58,240,163,5.40,4.90,364.00,217.80,36.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WC0729200202>WC0729200202</a>","WC","WILDCAT",2002-07-29,"NORTH","oligotrophic","LARGE","E",25.20,2.80,5.70,6.58,240,163,5.40,4.90,364.00,217.80,36.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WC0729200203>WC0729200203</a>","WC","WILDCAT",2002-07-29,"NORTH","oligotrophic","LARGE","E",25.20,2.80,5.70,6.58,240,163,5.40,4.90,364.00,217.80,36.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WC1007200201>WC1007200201</a>","WC","WILDCAT",2002-10-07,"NORTH","oligotrophic","LARGE","E",11.80,1.95,6.00,6.32,234,162,5.40,7.30,460.50,18.20,6.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WC1007200202>WC1007200202</a>","WC","WILDCAT",2002-10-07,"NORTH","oligotrophic","LARGE","E",11.80,1.95,6.00,6.32,234,162,5.40,7.30,460.50,18.20,6.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WC1007200203>WC1007200203</a>","WC","WILDCAT",2002-10-07,"NORTH","oligotrophic","LARGE","E",11.80,1.95,6.00,6.32,234,162,5.40,7.30,460.50,18.20,6.60
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WS0529200201>WS0529200201</a>","WS","WHITE SAND",2002-05-29,"NORTH","oligotrophic","LARGE","E",14.60,3.60,18.30,5.75,64,44,2.57,4.00,212.00,9.00,0.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WS0529200202>WS0529200202</a>","WS","WHITE SAND",2002-05-29,"NORTH","oligotrophic","LARGE","E",14.60,3.60,18.30,5.75,64,44,2.57,4.00,212.00,9.00,0.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WS0529200203>WS0529200203</a>","WS","WHITE SAND",2002-05-29,"NORTH","oligotrophic","LARGE","E",14.60,3.60,18.30,5.75,64,44,2.57,4.00,212.00,9.00,0.00
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WS0722200201>WS0722200201</a>","WS","WHITE SAND",2002-07-22,"NORTH","oligotrophic","LARGE","E",24.30,4.10,13.20,6.56,106,68,4.10,3.00,287.60,37.90,2.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WS0722200202>WS0722200202</a>","WS","WHITE SAND",2002-07-22,"NORTH","oligotrophic","LARGE","E",24.30,4.10,13.20,6.56,106,68,4.10,3.00,287.60,37.90,2.90
+"<a
+href=http://lterquery.limnology.wisc.edu/ntlmosampleid.jsp?sample_id=WS0722200203>WS0722200203</a>","WS","WHITE SAND",2002-07-22,"NORTH","oligotrophic","LARGE","E",24.30,4.10,13.20,6.56,106,68,4.10,3.00,287.60,37.90,2.90

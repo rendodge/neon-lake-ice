@@ -1,0 +1,884 @@
+
+  
+    
+      uid=NTL,o=EDI,dc=edirepository,dc=org
+      all
+    
+    
+      public
+      read
+    
+  
+  
+    doi:10.6073/pasta/5bdbbc8c2c9ae67ef5dfbc4e00ed7ac7North Temperate Lakes LTER: Summary of Microbial Activity 2000 - 2002
+    
+      David Armstrong
+      University of Wisconsin
+      			660 North Park Street
+			Madison , WI 53706  United States
+      (608) 262-0768
+      (608) 262-0768
+      armstron@engr.wisc.edu
+    
+    
+      Stephen Carpenter
+      University of Wisconsin
+      			680 North Park Street
+			Madison, WI 53706  United States
+      (608) 262-3014
+      (608) 265-2340
+      srcarpen@wisc.edu
+      0000-0001-8097-8700
+    
+    
+      George Lauster
+      NTL LTER
+      			Madison, WI 53706  
+      lausterg@yahoo.com
+    
+    
+      Eric Triplett
+      NTL LTER
+      			Gainesville, FL 32611  
+      (352) 392-1906
+      (352) 392-5922
+      ewt@flu.edu
+    
+    
+      North Temperate Lakes LTER
+      			Center for Limnology, UW Madison
+			Madison, WI 53706  United States
+      infomgr@lter.limnology.wisc.edu
+    
+    2022-11-15
+    english
+    
+      Summary of Microbial Observatory data from the bacterial production, planktonic
+				respiration and alakline phosphatase activity databases, plus bacterial cell counts from
+				epifluorescence microscopy using DAPI cell stain. Information on integrated sample depth and
+				incubation temperature is also included Sampling Frequency: fortnightly during ice-free
+				season - every 6 weeks during ice-covered season Number of sites: 4 
+    
+    
+      populations
+      microbial
+      metabolism
+      LTER Keywords
+    
+    
+      microbe
+      North Temperate Lakes - LTER
+      NTL LTER
+      Microbial Observatory
+      NTL Keywords
+    
+    This information is released under the Creative Commons license - Attribution -
+    CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User"
+    herein) is required to cite it appropriately in any publication that results from its use. The
+    Data User should realize that these data may be actively used by others for ongoing research and
+    that coordination may be necessary to prevent duplicate publication. The Data User is urged to
+    contact the authors of these data if any questions about methodology or results occur. Where
+    appropriate, the Data User is encouraged to consider collaboration or co-authorship with the
+    authors. The Data User should realize that misinterpretation of data may occur if used out of
+    context of the original study. While substantial efforts are made to ensure the accuracy of data
+    and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are
+    made available "as is." The Data User should be aware, however, that data are updated
+    periodically and it is the responsibility of the Data User to check for new versions of the
+    data. The data authors and the repository where these data were obtained shall not be liable for
+    damages resulting from any use or misinterpretation of the data. Thank you.
+    
+      Creative Commons Attribution 4.0 International
+      https://spdx.org/licenses/CC-BY-4.0.html
+      CC-BY-4.0
+    
+    https://doi.org/10.6073/pasta/5bdbbc8c2c9ae67ef5dfbc4e00ed7ac7
+      
+        Lake Mendota is located in the Yahara River watershed within Dane County. It is a drainage lake with predominantly muck substrate. It has a surface area of 3961 hectare, 33.8 kilometers of highly developed shoreline and a maximum depth of 25.3 meters. NTL LTER sampling location is at 43.09885, -89.40545 Detailed Info: Surface Area (km2): 39.6, Mean Depth (m): 12.8, Maximum Depth (m): 25.3, Volume (m3): 506,880,000, Shoreline Length (km): 33.8, Landscape Position: Low, Development on shoreline: High, Duration of ice cover (days): 119, pH: 8.4, ANC (µeq/L): 3665, Conductivity (µS/cm): 412, Total P (µg/l): 109.5, Total N (µg/l): 860, SiO2 (µg/l): 711, Secchi Depth (m): 3, Chlorophyll (µg/l): 4.8, Number of fish species: 43
+        
+          -89.4837
+          -89.3673
+          43.146
+          43.0766
+          
+            259
+            259
+            meter
+          
+        
+      
+      
+        Crystal Lake is located within the Northern Highland-American Legion State Forest, Vilas County. It is a seepage lake with predominantly sand substrate. It has a surface area of 36.7 hectare, 2.3 kilometers of mostly undeveloped (campground) developed shoreline and a maximum depth of 20.4 meters. Crystal Lake represents one extreme in the groundwater input gradient, with a marked predominance of precipitation inputs. Groundwater accounts for only 5% of input water, yet, because groundwater is more concentrated chemically than precipitation, groundwater accounts for substantial amounts of incoming solutes. For example, about 50% of the silica budget comes into the lake via groundwater, exerting a major influence on primary production. The lake is an oligotrophic, dimictic lake high in the landscape with minimal groundwater input, a light attenuation coefficient of 0.24 per meter (average ice-free Secchi depth of 8 m), a mean depth of 11.4 m, and a maximum depth of 20.4 m. Crystal Lake is circular with a shoreline development factor very close to 1.0. The littoral zone is fairly homogenous and is dominated by sandy substrate with low macrophyte and coarse woody habitat densities. The fish community has been historically dominated by pelagic yellow perch. However, yellow perch drastically declined after the detection of rainbow smelt in 1985. Detailed Info: Surface area (km2): 0.375, Mean Depth (m): 10.4, Maximum Depth (m): 20.4, Volume (m3): 3,900,000, Shoreline Length (km): 2.3, Development on shoreline: low (campground), Landscape Position: high, Catchment Area (km2): 0.8625, Residence Time: 12.7, Duration of ice cover (days): 138, Water Temperature (C): 21.0, pH: 6.1, ANC (µeq/L): 23, Conductivity (µS/cm): 13, Total P (µg/l): 8.3, Total N (µg/l): 210, SiO2 (µg/l): 48, Secchi Depth (m): 7.5, Chlorophyll (µg/l): 1.8, Number of fish species: 24
+        
+          -89.6191
+          -89.6082
+          46.0047
+          45.9989
+          
+            502
+            502
+            meter
+          
+        
+      
+      
+        Mary Lake
+        
+        
+          -89.9
+          -89.9
+          46.25
+          46.25
+        
+      
+      
+        Crystal Bog (27-2) is located within the Northern Highland-American Legion State Forest, Vilas County. It is a small and shallow bog lake. It has a surface area of 0.5 hectare, mostly undeveloped shoreline and a maximum depth of 2.5 meters. Bog lakes are isolated to a large extent from surrounding groundwater flow systems. However, they exhibit a similar pattern, across landscapes, to that exhibited by other lakes in general. The proportional input of groundwater to the bogs' hydrologic inputs increases with decreasing elevation in the landscape. More detailed studies of Crystal Bog reveal a complex interplay between conditions in the lake and in the surrounding wetland due to the groundwater flow regime and resulting chemical transfers. Detailed Info: Surface Area (km2): 0.006, Mean Depth (m): 1.7, Maximum Depth (m): 2.5, Volume (m3): 10,200, Shoreline Length (km): 0.285, Development on shoreline: low, Landscape Position: high, Duration of ice cover (days): 152, Water Temperature (C): 19.9, pH: 5.2, ANC (µeq/L): 14, Conductivity (µS/cm): 11, Total P (µg/l): 18.2, Total N (µg/l): 722, SiO2 (µg/l): 834, Secchi Depth (m): 1.5, Chlorophyll (µg/l): 9.9, Number of fish species: 1
+        
+          -89.6068
+          -89.6057
+          46.008
+          46.0071
+          
+            503
+            503
+            meter
+          
+        
+      
+      
+        
+          
+            2000-01-24
+          
+          
+            2002-02-28
+          
+        
+      
+    
+    
+      
+        completed 
+      
+    
+    
+      NTL LTER
+      			680 North Park Street
+			Madison, WI 53706  United States
+      ntl.infomgr@gmail.com
+      04gq8q482
+    
+    
+    Environmental Data Initiativeinfo@edirepository.orghttps://edirepository.org0330j0z60Environmental Data Initiative
+    
+      
+        
+          this is a summary dataset based on knb-lter-ntl.45, knb-later-ntl.50, and
+							knb-lter-ntl.51 where the methods are described in detail. in addition bacterial cell
+							counts were optained from epifluorescence microscopy using DAPI cell stain. 
+        
+      
+    
+    
+      Comparative Study of a Suite of Lakes in Wisconsin
+      
+        Stephen Carpenter
+        PI
+      
+      
+        National Science Foundation LTER 
+        9632853
+        Comparative Study of a Suite of Lakes in Wisconsin
+      
+    
+    
+      microbial_activity_summary_q1
+      Summary of Microbial Activity
+      
+        microbialactivitysummaryq1.csv
+        16923
+        a9dde739303d9f6e2859ef8226d19a1c
+        
+          
+            1
+            \r\n
+            column
+            
+              ,
+              "
+            
+          
+        
+        
+          
+            https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/46/5/6874bf2400aae62daf999ddc341d90d9
+          
+        
+      
+      
+        
+          lakeid
+          lake name abbreviation
+          lake name abbreviation
+          string
+          
+            
+              
+                
+                  
+                    CB
+                    Bog 27-2  (Crystal Bog)
+                  
+                  
+                    CR
+                    Crystal Lake
+                  
+                  
+                    MA
+                    Mary Lake
+                  
+                  
+                    ME
+                    Lake Mendota
+                  
+                
+              
+            
+          
+        
+        
+          year4
+          year
+          year
+          float
+          
+            
+              
+                nominalYear
+              
+              1
+              
+                real
+              
+            
+          
+        
+        
+          sampledate
+          sample date
+          sample date
+          date
+          
+            
+              YYYY-MM-DD
+            
+          
+        
+        
+          daynum
+          day of year
+          day of year
+          float
+          
+            
+              
+                nominalDay
+              
+              1
+              
+                real
+                
+                  1
+                  366
+                
+              
+            
+          
+        
+        
+          min_depth
+          minimum depth of sample
+          minimum depth of sample: epilimnetic integrated sample unless noted
+          float
+          
+            
+              
+                meter
+              
+              
+                real
+              
+            
+          
+        
+        
+          max_depth
+          maximum depth of sample
+          maximum depth of sample;  epilimnetic integrated sample unless noted
+          float
+          
+            
+              
+                meter
+              
+              
+                real
+              
+            
+          
+        
+        
+          treatment
+          sample treatment type
+          sample treatment type
+          string
+          
+            
+              
+                
+                  
+                    1
+                    sample prefiltered through a 1 micron polycarbonate track-etched (PCTE) filter
+                  
+                  
+                    70
+                    sample prefiltered through a 70 micron Nitex mesh in the field 
+                  
+                
+              
+            
+          
+        
+        
+          epi_depth
+          epilimnion from LTER profile
+          depth of epilimnion determined from LTER base crew profile
+          float
+          
+            
+              
+                meter
+              
+              
+                real
+              
+            
+          
+        
+        
+          epi_wtemp
+          epilimnetic water temperature
+          epilimnetic water temperature
+          float
+          
+            
+              
+                celsius
+              
+              
+                real
+              
+            
+          
+        
+        
+          incubat_temp
+          temperature of incubations
+          temperature of incubations for respiration and bacterial production
+          float
+          
+            
+              
+                celsius
+              
+              
+                real
+              
+            
+          
+        
+        
+          titr_c
+          planktonic resp - titration
+          planktonic respiration by titration method
+          float
+          
+            
+              
+                milligramPerLiterPerHour
+              
+              
+                real
+              
+            
+          
+        
+        
+          titr_c_sd
+          std dev for TITR_C
+          standard deviation for TITR_C
+          float
+          
+            
+              
+                milligramPerLiterPerHour
+              
+              
+                real
+              
+            
+          
+        
+        
+          flags_titr
+          flags for titration plank resp
+          flags for titration planktonic respiration data
+          string
+          
+            
+              
+                
+                  
+                    A 
+                    coefficient of variation for live samples greater than 0.35
+                  
+                  
+                    C 
+                    value of poison control exceptionally high (> 600 DPM)
+                  
+                  
+                    D 
+                    more than two flags (see original data sheets)
+                  
+                  
+                    E 
+                    sample suspect
+                  
+                  
+                    F 
+                    sample lost
+                  
+                  
+                    G 
+                    no sample taken
+                  
+                  
+                    H 
+                    outside of standard range
+                  
+                  
+                    I 
+                    non standard routine followed
+                  
+                  
+                    J 
+                    data suspect
+                  
+                  
+                    K 
+                    incubation time unknown
+                  
+                
+              
+            
+          
+        
+        
+          spec_c
+          planktonic resp - spect
+          planktonic respiration by spectroscopy method
+          float
+          
+            
+              
+                milligramPerLiterPerHour
+              
+              
+                real
+              
+            
+          
+        
+        
+          spec_c_sd
+          stdev for SPEC_C
+          standard deviation for SPEC_C
+          float
+          
+            
+              
+                milligramPerLiterPerHour
+              
+              
+                real
+              
+            
+          
+        
+        
+          flags_spec
+          flags for spect plank resp
+          flags for spectrophotometric planktonic respiration data
+          string
+          
+            
+              
+                
+                  
+                    A 
+                    coefficient of variation for live samples greater than 0.35
+                  
+                  
+                    C 
+                    value of poison control exceptionally high (> 600 DPM)
+                  
+                  
+                    D 
+                    more than two flags (see original data sheets)
+                  
+                  
+                    E 
+                    sample suspect
+                  
+                  
+                    F 
+                    sample lost
+                  
+                  
+                    G 
+                    no sample taken
+                  
+                  
+                    H 
+                    outside of standard range
+                  
+                  
+                    I 
+                    non standard routine followed
+                  
+                  
+                    J 
+                    data suspect
+                  
+                  
+                    K 
+                    incubation time unknown
+                  
+                
+              
+            
+          
+        
+        
+          bp_leu
+          bacterial  production
+          bacterial  production in nanomaoles of leucine incorporated per liter per day
+          float
+          
+            
+              
+                nanomolePerLiterPerDay
+              
+              
+                real
+              
+            
+          
+        
+        
+          bp_leu_se
+          std err - resp bact prod
+          standard error (standard deviation of the mean) of replicate bacterial production measurements in leucine units
+          float
+          
+            
+              
+                nanomolePerLiterPerDay
+              
+              
+                real
+              
+            
+          
+        
+        
+          bp_c
+          bacterial production
+          bacterial  production in micrograms of carbon incorporated per liter per day
+          float
+          
+            
+              
+                milligramPerLiterPerDay
+              
+              
+                real
+              
+            
+          
+        
+        
+          bp_c_se
+          std err - resp bact prod
+          standard error (standard deviation of the mean) of replicate  bacterial  production measurements in carbon units
+          float
+          
+            
+              
+                milligramPerLiterPerDay
+              
+              
+                real
+              
+            
+          
+        
+        
+          flags_bp
+          flags for bact prod samples
+          flags for bacterial produciton samples
+          string
+          
+            
+              
+                
+                  
+                    A 
+                    coefficient of variation for live samples greater than 0.35
+                  
+                  
+                    C 
+                    value of poison control exceptionally high (> 600 DPM)
+                  
+                  
+                    D 
+                    more than two flags (see original data sheets)
+                  
+                  
+                    E 
+                    sample suspect
+                  
+                  
+                    F 
+                    sample lost
+                  
+                  
+                    G 
+                    no sample taken
+                  
+                  
+                    H 
+                    outside of standard range
+                  
+                  
+                    I 
+                    non standard routine followed
+                  
+                  
+                    J 
+                    data suspect
+                  
+                  
+                    K 
+                    incubation time unknown
+                  
+                
+              
+            
+          
+        
+        
+          cells_per_ml
+          bacterial cells per milliliter
+          bacterial cells per milliliter from DAPI stained microscope counts
+          float
+          
+            
+              
+                numberPerMilliliter
+              
+              
+                real
+              
+            
+          
+        
+        
+          cells_se
+          std err - bact cell counts
+          standard error (standard deviation of the mean) for bacterial cell counts
+          float
+          
+            
+              
+                numberPerMilliliter
+              
+              
+                real
+              
+            
+          
+        
+        
+          apa_lt_pt2
+          calc alk phosph lt pt2 um
+          calculated alkaline phosphatase turn over in nanomoles per hour for less than 0.2 um filtered lake water
+          float
+          
+            
+              
+                nanomolePerHour
+              
+              
+                real
+              
+            
+          
+        
+        
+          apa_lt_pt2_se
+          std err of reps lt pt2 um
+          standard error of replicate with less than 0.2 um filtered lake water
+          float
+          
+            
+              
+                nanomolePerHour
+              
+              
+                real
+              
+            
+          
+        
+        
+          apa_lt_1
+          calc alk phosph lt 1 um
+          calculated alkaline phosphatase turn over in nanomoles per hour for less than 1 um filtered lake water
+          float
+          
+            
+              
+                nanomolePerHour
+              
+              
+                real
+              
+            
+          
+        
+        
+          apa_lt_1_se
+          std err of reps lt 1 um
+          standard error of replicate with less than 1 um filtered lake water
+          float
+          
+            
+              
+                nanomolePerHour
+              
+              
+                real
+              
+            
+          
+        
+        
+          apa_lt_70
+          calc alk phosph lt 70 um
+          calculated alkaline phosphatase turn over in nanomoles per hour for less than 70 um filtered lake water
+          float
+          
+            
+              
+                nanomolePerHour
+              
+              
+                real
+              
+            
+          
+        
+        
+          apa_lt_70_se
+          std err of reps lt 70 um
+          standard error of replicate with less than 70 um filtered lake water
+          float
+          
+            
+              
+                nanomolePerHour
+              
+              
+                real
+              
+            
+          
+        
+        
+          flags_apa
+          flags for APA data.
+          flags for APA data.
+          string
+          
+            
+              
+                
+                  
+                    A 
+                    coefficient of variation for live samples greater than 0.35
+                  
+                  
+                    C 
+                    value of poison control exceptionally high (> 600 DPM)
+                  
+                  
+                    D 
+                    more than two flags (see original data sheets)
+                  
+                  
+                    E 
+                    sample suspect
+                  
+                  
+                    F 
+                    sample lost
+                  
+                  
+                    G 
+                    no sample taken
+                  
+                  
+                    H 
+                    outside of standard range
+                  
+                  
+                    I 
+                    non standard routine followed
+                  
+                  
+                    J 
+                    data suspect
+                  
+                  
+                    K 
+                    incubation time unknown
+                  
+                
+              
+            
+          
+        
+      
+      208
+    
+  
+  
+    
+      
+        
+        
+        
+        
+      
+    
+  

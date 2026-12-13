@@ -1,0 +1,1267 @@
+
+   
+      
+         uid=NTL,o=EDI,dc=edirepository,dc=org
+         all
+      
+      
+         public
+         read
+      
+   
+   
+      doi:10.6073/pasta/eeaa2a029eda1683f004d06da5d8d808North Temperate Lakes LTER: Physical Limnology of Primary Study Lakes 1981 - current
+      
+         John Magnuson
+         University of Wisconsin
+         john.magnuson@wisc.edu
+      
+      
+         Stephen Carpenter
+         University of Wisconsin
+         steve.carpenter@wisc.edu
+         0000-0001-8097-8700
+      
+      
+         Emily Stanley
+         University of Wisconsin
+         ehstanley@wisc.edu
+         0000-0003-4922-8121
+      
+      2026-05-04
+      
+         Parameters characterizing the physical limnology of the eleven primary lakes (Allequash, Big Muskellunge, Crystal, Sparkling, Trout, bog lakes 27-02 [Crystal Bog] and 12-15 [Trout Bog], Mendota, Monona, Wingra and Fish) are measured at one station in the deepest part of each lake at 0.25 m to 1 m depth intervals depending on the lake. Measured parameters in the data set include water temperature, vertical penetration of photosynthetically active radiation (PAR), dissolved oxygen in mg/L and percent saturation. Sampling Frequency: fortnightly during ice-free season - every 6 weeks during ice-covered season for the northern lakes. The southern lakes are similar except that sampling occurs monthly during the fall and typically only once during the winter (depending on ice conditions). Number of sites: 11.
+         More information on NTL’s primary study lakes can be found at: https://portal.edirepository.org/nis/mapbrowse?scope=knb-lter-ntl&identifier=434. 
+         Please consult NTL's website (https://lter.limnology.wisc.edu) for information on experimental lake manipulations and the Wisconsin DNR's website (https://dnr.wisconsin.gov/) for management activities.
+         
+      
+      
+         Primary Production
+         Core Areas
+      
+      
+         dissolved oxygen
+         metabolism
+         photosynthetically active radiation
+         water temperature
+         LTER Controlled Vocabulary
+      
+      
+         light penetration
+         PAR
+         percent oxygen saturation
+         NTL Keywords
+      
+      
+         NTL Core Datasets
+         physical (all)
+         light
+         physical limnology
+         NTL Themes
+      
+      This information is released under the Creative Commons license - Attribution - CC BY (https://creativecommons.org/licenses/by/4.0/). The consumer of these data ("Data User" herein) is required to cite it appropriately in any publication that results from its use. The Data User should realize that these data may be actively used by others for ongoing research and that coordination may be necessary to prevent duplicate publication. The Data User is urged to contact the authors of these data if any questions about methodology or results occur. Where appropriate, the Data User is encouraged to consider collaboration or co-authorship with the authors. The Data User should realize that misinterpretation of data may occur if used out of context of the original study. While substantial efforts are made to ensure the accuracy of data and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are made available "as is." The Data User should be aware, however, that data are updated periodically and it is the responsibility of the Data User to check for new versions of the data. The data authors and the repository where these data were obtained shall not be liable for damages resulting from any use or misinterpretation of the data. Thank you.
+      https://doi.org/10.6073/pasta/eeaa2a029eda1683f004d06da5d8d808
+         
+            Allequash Lake is located within the Northern Highland-American Legion State Forest, Vilas County. T41N-R7E, Sections 16, 17, 20, 21. 398 acres. (detailed lake description by the WDNR)It is a drainage lake with predominantly sand and gravel substrate. It has a surface area of 168.4 hectare, 9.5 kilometers of mostly undeveloped shoreline and a maximum depth of 8 meters.
+            
+               -89.6458
+               -89.6124
+               46.0481
+               46.0252
+               
+                  494
+                  494
+                  meter
+               
+            
+         
+         
+            Big Muskellunge Lake is located within the Northern Highland-American Legion State Forest, Vilas County.It is a seepage lake with predominantly sand and gravel substrate. It has a surface area of 396.3 hectare, 16.1 kilometers of moderately developed shoreline and a maximum depth of 21.3 meters. Detailed Info: Surface Area (km2): 3.634, Mean Depth (m): 7.5, Maximum Depth (m): 21.3, Volume (m3): 27,255,000, Shoreline Length (km): 16.1, Landscape Position: intermediate, Development on shoreline: moderate, Duration of ice cover (days): 141, Water Temperature (C): 21.2, pH: 7.3, ANC (µeq/L): 390, Conductivity (µS/cm): 50, Total P (µg/l): 17.5, Total N (µg/l): 441, SiO2 (µg/l): 309, Secchi Depth (m): 6.6, Chlorophyll (µg/l): 2.9, Number of fish species: 34
+            
+               -89.6335
+               -89.5935
+               46.0273
+               46.0051
+               
+                  500
+                  500
+                  meter
+               
+            
+         
+         
+            Crystal Lake is located within the Northern Highland-American Legion State Forest, Vilas County. It is a seepage lake with predominantly sand substrate. It has a surface area of 36.7 hectare, 2.3 kilometers of mostly undeveloped (campground) developed shoreline and a maximum depth of 20.4 meters. Crystal Lake represents one extreme in the groundwater input gradient, with a marked predominance of precipitation inputs. Groundwater accounts for only 5% of input water, yet, because groundwater is more concentrated chemically than precipitation, groundwater accounts for substantial amounts of incoming solutes. For example, about 50% of the silica budget comes into the lake via groundwater, exerting a major influence on primary production. The lake is an oligotrophic, dimictic lake high in the landscape with minimal groundwater input, a light attenuation coefficient of 0.24 per meter (average ice-free Secchi depth of 8 m), a mean depth of 11.4 m, and a maximum depth of 20.4 m. Crystal Lake is circular with a shoreline development factor very close to 1.0. The littoral zone is fairly homogenous and is dominated by sandy substrate with low macrophyte and coarse woody habitat densities. The fish community has been historically dominated by pelagic yellow perch. However, yellow perch drastically declined after the detection of rainbow smelt in 1985. Detailed Info: Surface area (km2): 0.375, Mean Depth (m): 10.4, Maximum Depth (m): 20.4, Volume (m3): 3,900,000, Shoreline Length (km): 2.3, Development on shoreline: low (campground), Landscape Position: high, Catchment Area (km2): 0.8625, Residence Time: 12.7, Duration of ice cover (days): 138, Water Temperature (C): 21.0, pH: 6.1, ANC (µeq/L): 23, Conductivity (µS/cm): 13, Total P (µg/l): 8.3, Total N (µg/l): 210, SiO2 (µg/l): 48, Secchi Depth (m): 7.5, Chlorophyll (µg/l): 1.8, Number of fish species: 24
+            
+               -89.6191
+               -89.6082
+               46.0047
+               45.9989
+               
+                  502
+                  502
+                  meter
+               
+            
+         
+         
+            Sparkling Lake is located within the Northern Highland-American Legion State Forest, Vilas County. It is a seepage lake with predominantly sand and gravel substrate. It has a surface area of 64 hectare, 4.3 kilometers of moderately developed shoreline and a maximum depth of 20 meters. Detailed Info: Surface Area (km2): 0.637, Mean Depth (m): 10.9, Maximum Depth (m): 20, Volume (m3): 6943300, Shoreline Length (km): 4.3, Development on shoreline: moderate, Landscape Position: intermediate, Catchment Area (km2): 21.5102, Duration of ice cover (days): 136, Water Temperature (C): 21.1, pH: 7.4, ANC (µeq/L): 631, Conductivity (µS/cm): 86, Total P (µg/l): 15.0, Total N (µg/l): 371, SiO2 (µg/l): 7217, Chlorophyll (µg/l): 2.2, Secchi Depth (m): 6.2, Number of fish species: 30
+            
+               -89.7045
+               -89.6945
+               46.0158
+               46.0024
+               
+                  495
+                  495
+                  meter
+               
+            
+         
+         
+            Trout Lake is located within the Northern Highland-American Legion State Forest, Vilas County. It is a drainage lake with predominantly gravel and sand substrate. It has a surface area of 1607.9 hectare, 25.9 kilometers of mostly undeveloped shoreline and a maximum depth of 35.7 meters. Detailed Info: Surface Area (km2): 15.651, Mean Depth (m): 14.6, Maximum Depth (m): 35.7, Volume (m3): 228,504,600, Shoreline Length (km): 25.9, Development on shoreline: moderate, Landscape Position: low, Duration of ice cover (days): 135, Water Temperature (C): 20.1, pH: 7.6, ANC (µeq/L): 846, Conductivity (µS/cm): 96, Total P (µg/l): 15.0, Total N (µg/l): 247, SiO2 (µg/l): 9529, Secchi Depth (m): 4.7, Chlorophyll (µg/l): 3.1, Number of fish species: 42
+            
+               -89.7038
+               -89.6464
+               46.079
+               46.0131
+               
+                  492
+                  492
+                  meter
+               
+            
+         
+         
+            Crystal Bog (27-2) is located within the Northern Highland-American Legion State Forest, Vilas County. It is a small and shallow bog lake. It has a surface area of 0.5 hectare, mostly undeveloped shoreline and a maximum depth of 2.5 meters. Bog lakes are isolated to a large extent from surrounding groundwater flow systems. However, they exhibit a similar pattern, across landscapes, to that exhibited by other lakes in general. The proportional input of groundwater to the bogs' hydrologic inputs increases with decreasing elevation in the landscape. More detailed studies of Crystal Bog reveal a complex interplay between conditions in the lake and in the surrounding wetland due to the groundwater flow regime and resulting chemical transfers. Detailed Info: Surface Area (km2): 0.006, Mean Depth (m): 1.7, Maximum Depth (m): 2.5, Volume (m3): 10,200, Shoreline Length (km): 0.285, Development on shoreline: low, Landscape Position: high, Duration of ice cover (days): 152, Water Temperature (C): 19.9, pH: 5.2, ANC (µeq/L): 14, Conductivity (µS/cm): 11, Total P (µg/l): 18.2, Total N (µg/l): 722, SiO2 (µg/l): 834, Secchi Depth (m): 1.5, Chlorophyll (µg/l): 9.9, Number of fish species: 1
+            
+               -89.6068
+               -89.6057
+               46.008
+               46.0071
+               
+                  503
+                  503
+                  meter
+               
+            
+         
+         
+            Trout Bog (12-15) is located within the Northern Highland-American Legion State Forest, Vilas County. It is a small bog lake. It has a surface area of 1.1 hectare, a mostly undeveloped shoreline and a maximum depth of 7.9 meters. Detailed Info: Surface Area (km2): 0.001, Mean Depth (m): 5.6, Maximum Depth (m): 7.9, Volume (m3): 5,600, Shoreline Length (km): 0.369, Landscape Position: high, Development on shoreline: low, Duration of ice cover (days): 154, Water Temperature (C): 17.9, pH: 4.8, ANC (µeq/L): 11, Conductivity (µS/cm): 23, Total P (µg/l): 46.6, Total N (µg/l): 961, SiO2 (µg/l): 1927, Secchi Depth (m): 1.1, Chlorophyll (µg/l): 16.2, Number of fish species: 3
+            
+               -89.6869
+               -89.6854
+               46.0417
+               46.0407
+               
+                  499
+                  499
+                  meter
+               
+            
+         
+         
+            Fish Lake is located in the Yahara River watershed within Dane County.It is a seepage lake with predominantly sand and muck substrate. It has a surface area of 87.4 hectare, 4.3 kilometers of highly developed shoreline and a maximum depth of 18.9 meters.NTL LTER sampling location is at 43.09885, -89.40545 Detailed Info: Surface Area (km2): 0.8, Mean Depth (m): 6.6, Maximum Depth (m): 18.9, Shoreline Length (km): 4.3, Landscape Position: High, Development on shoreline: HIgh, pH: 8.1, ANC (µeq/L): 2921, Conductivity (µS/cm): 280, Total P (µg/l): 22.4, Total N (µg/l): 835, SiO2 (µg/l): 367, Secchi Depth (m): 2.4, Chlorophyll (µg/l): 5.1, Number of fish species: 26, Volume (m3): 5,280,000
+            
+               -89.6622
+               -89.6439
+               43.2922
+               43.2821
+               
+                  261
+                  261
+                  meter
+               
+            
+         
+         
+            Lake Mendota is located in the Yahara River watershed within Dane County. It is a drainage lake with predominantly muck substrate. It has a surface area of 3961 hectare, 33.8 kilometers of highly developed shoreline and a maximum depth of 25.3 meters. NTL LTER sampling location is at 43.09885, -89.40545 Detailed Info: Surface Area (km2): 39.6, Mean Depth (m): 12.8, Maximum Depth (m): 25.3, Volume (m3): 506,880,000, Shoreline Length (km): 33.8, Landscape Position: Low, Development on shoreline: High, Duration of ice cover (days): 119, pH: 8.4, ANC (µeq/L): 3665, Conductivity (µS/cm): 412, Total P (µg/l): 109.5, Total N (µg/l): 860, SiO2 (µg/l): 711, Secchi Depth (m): 3, Chlorophyll (µg/l): 4.8, Number of fish species: 43
+            
+               -89.4837
+               -89.3673
+               43.146
+               43.0766
+               
+                  259
+                  259
+                  meter
+               
+            
+         
+         
+            Lake Monona is located in the Yahara River watershed within Dane County.It is a drainage lake with muck, sand and gravel substrate. It has a surface area of 1324 hectare, 20.9 kilometers of highly developed shoreline and a maximum depth of 22.5 meters.NTL LTER sampling location is at 43.06337, -89.36086 Detailed Info: Surface Area (km2): 13.6, Mean Depth (m): 8.2, Maximum Depth (m): 22.5, Shoreline Length (km): 20.9, Landscape Position: Low, Development on shoreline: High, Duration of ice cover (days): 107, pH: 8.5, ANC (µeq/L): 3547, Conductivity (µS/cm): 434, Total P (µg/l): 73.5, Total N (µg/l): 845, SiO2 (µg/l): 454, Secchi Depth (m): 2.4, Chlorophyll (µg/l): 8.1, Number of fish species: 41, Volume (m3): 111,520,000
+            
+               -89.4001
+               -89.3251
+               43.0905
+               43.0451
+               
+                  258
+                  258
+                  meter
+               
+            
+         
+         
+            
+               
+                  1981-06-30
+               
+               
+                  2025-12-31
+               
+            
+         
+      
+      
+         ongoing
+      
+      
+         NTL LTER
+         			680 North Park Street
+			Madison, WI 53706  United States
+         ntl.infomgr@gmail.com
+         04gq8q482
+      
+      
+         Environmental Data Initiative
+         info@edirepository.org
+         https://edirepository.org
+         0330j0z60
+      
+      Environmental Data Initiative
+      
+         
+            
+               Oxygen and Temperature: We sample at the deepest part of the lake, taking a temperature and oxygen profile at meter intervals from the surface to within 1 meter of the bottom using a YSI Pro-ODO temp-DO meter on a depth calibrated line. We sample biweekly during open water and approximately every five weeks during ice cover. Protocol Log: Prior to 2011, we used a YSI Model 58 temp-DO meter. Oxygen is reported in both mg/L and % saturation based on the measured water temperature and salinity = 0. 
+               Photosynthetically active radiation (PAR) is measured using a LI-1400 Data Logger with a underwater quantum sensor (LI-192SA). An additional LI-192SA is used at the surface (deck) to measure surface light while underwater readings are being collected. The light profiles are taken on the sunny side of the boat. For the surface reading, the sensor is held just below the water surface. For winter light profiles taken beneath the ice, a boom arm is used to keep the sensor away from the ice hold (to prevent light contamination). The first light data are taken at the bottom of the ice cover. The depth of uppermost light value is equal to the depth of the ice adjusted by the water level in the sample hole, i.e., the depth below the surface of the water. The water level can be at, above or below the surface of the ice. For light data collected prior to March, 2007, light values less than 3.0 (micromolesPerMeterSquaredPerSec) are excluded. For light data collected starting in March 2007, light values less than 1.0 (micromolesPerMeterSquaredPerSec) are excluded. 
+               
+            
+         
+      
+      
+         Comparative Studies of a Suite of Lakes in Wisconsin
+         
+            John Magnuson
+            PI
+         
+         
+            National Science Foundation LTER
+            8012313
+            Comparative Studies of a Suite of Lakes in Wisconsin
+         
+         
+            Comparative Studies of a Suite of Lakes in Wisconsin
+            
+               John Magnuson
+               PI
+            
+            
+               National Science Foundation LTER
+               8514330
+               Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+               John Magnuson
+               PI
+            
+            
+               National Science Foundation LTER
+               9011660
+               LTER: Comparative Studies of a Suite of Lakes in Wisconsin
+            
+         
+         
+            Comparative Study of a Suite of Lakes in Wisconsin
+            
+               Stephen Carpenter
+               PI
+            
+            
+               National Science Foundation LTER
+               9632853
+               Comparative Study of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Study of a Suite of Lakes in Wisconsin
+            
+               Stephen Carpenter
+               PI
+            
+            
+               National Science Foundation LTER
+               0217533
+               LTER: Comparative Study of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Study of a Suite of Lakes in Wisconsin
+            
+               Emily Stanley
+               PI
+            
+            
+               National Science Foundation LTER
+               0822700
+               LTER: Comparative Study of a Suite of Lakes in Wisconsin
+            
+         
+         
+            LTER: Comparative Study of a Suite of Lakes in Wisconsin
+            
+               Emily Stanley
+               PI
+            
+            
+               National Science Foundation LTER
+               1440297
+               LTER: Comparative Study of a Suite of Lakes in Wisconsin
+            
+         
+      
+      
+         Physical Limnology of the North Temperate Lakes Primary Study Lakes
+         Physical Limnology of the North Temperate Lakes Primary Study Lakes
+         
+            ntl29_v15.csv
+            8994692
+            8d889a2b785fc9c173af92d493abaab4
+            
+               
+                  1
+                  \r\n
+                  column
+                  
+                     ,
+                     "
+                  
+               
+            
+            
+               
+                  https://pasta.lternet.edu/package/data/eml/knb-lter-ntl/29/38/03e232a1b362900e0f059859abe8eb97
+               
+            
+         
+         
+            
+               lakeid
+               lake name abbreviation
+               string
+               
+                  
+                     
+                        
+                           
+                              AL
+                              Allequash Lake
+                           
+                           
+                              BM
+                              Big Muskellunge Lake
+                           
+                           
+                              CB
+                              Bog 27-2 (Crystal Bog)
+                           
+                           
+                              CR
+                              Crystal Lake
+                           
+                           
+                              FI
+                              Fish Lake
+                           
+                           
+                              ME
+                              Lake Mendota
+                           
+                           
+                              MO
+                              Lake Monona
+                           
+                           
+                              SP
+                              Sparkling Lake
+                           
+                           
+                              TB
+                              Bog 12-15 (Trout Bog)
+                           
+                           
+                              TR
+                              Trout Lake
+                           
+                           
+                              WI
+                              Lake Wingra
+                           
+                           
+                              LR
+                              Little Rock
+                           
+                           
+                              KE
+                              Kegonsa
+                           
+                           
+                              WA
+                              Waubesa
+                           
+                        
+                     
+                  
+               
+            
+            
+               year4
+               year
+               float
+               
+                  
+                     
+                        nominalYear
+                     
+                     
+                        natural
+                        
+                           1981
+                           2021
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/YR
+               
+            
+            
+               sampledate
+               sample date
+               date
+               
+                  
+                     YYYY-MM-DD
+                  
+               
+            
+            
+               depth
+               depth at which the sample or measurement was taken
+               float
+               
+                  
+                     
+                        meter
+                     
+                     
+                        real
+                        
+                           0
+                           35
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/M
+               
+            
+            
+               rep
+               replicate number
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               sta
+               station number
+               string
+               
+                  
+                     
+                        
+                           text
+                        
+                     
+                  
+               
+            
+            
+               event
+               sampling event
+               string
+               
+                  
+                     
+                        
+                           
+                              Quarterly
+                              Samples are taken during one of the four quarterly sampling events
+                           
+                           
+                              Chem
+                              Samples are taken during one of the monthly (but non-quarterly) chemistry profile sampling events
+                           
+                           
+                              Non-chem
+                              Samples not taken during one of the monthly chemistry profile sampling events
+                           
+                        
+                     
+                  
+               
+            
+            
+               wtemp
+               water temperature
+               float
+               
+                  
+                     
+                        celsius
+                     
+                     
+                        real
+                        
+                           -1.5
+                           31.9
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/DEG_C
+               
+            
+            
+               o2
+               oxygen
+               float
+               
+                  
+                     
+                        milligramPerLiter
+                     
+                     
+                        real
+                        
+                           -0.1
+                           28.9
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MilliGM-PER-L
+               
+            
+            
+               o2sat
+               percent dissolved oxygen saturation
+               float
+               
+                  
+                     
+                        percent
+                     
+                     
+                        real
+                        
+                           -0.9
+                           236.4
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/PERCENT
+               
+            
+            
+               deck
+               light at the surface
+               float
+               
+                  
+                     
+                        micromolePerMeterSquaredPerSecond
+                     
+                     
+                        natural
+                        
+                           12
+                           3011
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroMOL-PER-M2-SEC
+               
+            
+            
+               light
+               light at depth
+               float
+               
+                  
+                     
+                        micromolePerMeterSquaredPerSecond
+                     
+                     
+                        real
+                        
+                           0
+                           2308
+                        
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/MicroMOL-PER-M2-SEC
+               
+            
+            
+               frlight
+               fraction of surface light
+               float
+               
+                  
+                     
+                        number
+                     
+                     
+                        real
+                     
+                  
+               
+               
+                  http://qudt.org/schema/qudt/hasUnit
+                  http://qudt.org/vocab/unit/NUM
+               
+            
+            
+               flagdepth
+               data flag for depth
+               data flag for depth
+               string
+               
+                  
+                     
+                        
+                           
+                              E
+                              Average of duplicate analyses
+                           
+                           
+                              F
+                              Duplicate analyses in error
+                           
+                           
+                              G
+                              Analysed late
+                           
+                           
+                              H
+                              Outside of standard range
+                           
+                           
+                              I
+                              Outside of data entry constraints
+                           
+                           
+                              J
+                              Non standard routine followed
+                           
+                           
+                              K
+                              Data suspect
+                           
+                           
+                              L
+                              Data point and blind value differ by more than 15%
+                           
+                           
+                              M
+                              More than t
+                           
+                           
+                              N
+                              Sample retested
+                           
+                           
+                              O
+                              Value suspect but total pigment(CHL + PHAEO) value accurate
+                           
+                           
+                              P
+                              TPM uncorrected for humidity change between filter weighing
+                           
+                           
+                              Q
+                              Quality control comments on SLOH lab sheet
+                           
+                           
+                              R
+                              Value between LOD and LOQ
+                           
+                           
+                              S
+                              Value below detection limit; set to zero
+                           
+                           
+                              T
+                              Sample contaminated; data not reported
+                           
+                           
+                              U
+                              Equipment malfunction produced bad value; value set to missing;
+                           
+                           
+                              V
+                              Could not be computed; set to missing
+                           
+                           
+                              W
+                              negative light value; set to zero
+                           
+                           
+                              X
+                              Value below detection limit (non-SLOH data)
+                           
+                        
+                     
+                  
+               
+            
+            
+               flagwtemp
+               data flag for ph
+               data flag for ph
+               string
+               
+                  
+                     
+                        
+                           
+                              E
+                              Average of duplicate analyses
+                           
+                           
+                              F
+                              Duplicate analyses in error
+                           
+                           
+                              G
+                              Analysed late
+                           
+                           
+                              H
+                              Outside of standard range
+                           
+                           
+                              I
+                              Outside of data entry constraints
+                           
+                           
+                              J
+                              Non standard routine followed
+                           
+                           
+                              K
+                              Data suspect
+                           
+                           
+                              L
+                              Data point and blind value differ by more than 15%
+                           
+                           
+                              M
+                              More than t
+                           
+                           
+                              N
+                              Sample retested
+                           
+                           
+                              O
+                              Value suspect but total pigment(CHL + PHAEO) value accurate
+                           
+                           
+                              P
+                              TPM uncorrected for humidity change between filter weighing
+                           
+                           
+                              Q
+                              Quality control comments on SLOH lab sheet
+                           
+                           
+                              R
+                              Value between LOD and LOQ
+                           
+                           
+                              S
+                              Value below detection limit; set to zero
+                           
+                           
+                              T
+                              Sample contaminated; data not reported
+                           
+                           
+                              U
+                              Equipment malfunction produced bad value; value set to missing;
+                           
+                           
+                              V
+                              Could not be computed; set to missing
+                           
+                           
+                              W
+                              negative light value; set to zero
+                           
+                           
+                              X
+                              Value below detection limit (non-SLOH data)
+                           
+                        
+                     
+                  
+               
+            
+            
+               flago2
+               data flag for phair
+               data flag for phair
+               string
+               
+                  
+                     
+                        
+                           
+                              E
+                              Average of duplicate analyses
+                           
+                           
+                              F
+                              Duplicate analyses in error
+                           
+                           
+                              G
+                              Analysed late
+                           
+                           
+                              H
+                              Outside of standard range
+                           
+                           
+                              I
+                              Outside of data entry constraints
+                           
+                           
+                              J
+                              Non standard routine followed
+                           
+                           
+                              K
+                              Data suspect
+                           
+                           
+                              L
+                              Data point and blind value differ by more than 15%
+                           
+                           
+                              M
+                              More than t
+                           
+                           
+                              N
+                              Sample retested
+                           
+                           
+                              O
+                              Value suspect but total pigment(CHL + PHAEO) value accurate
+                           
+                           
+                              P
+                              TPM uncorrected for humidity change between filter weighing
+                           
+                           
+                              Q
+                              Quality control comments on SLOH lab sheet
+                           
+                           
+                              R
+                              Value between LOD and LOQ
+                           
+                           
+                              S
+                              Value below detection limit; set to zero
+                           
+                           
+                              T
+                              Sample contaminated; data not reported
+                           
+                           
+                              U
+                              Equipment malfunction produced bad value; value set to missing;
+                           
+                           
+                              V
+                              Peak absorbance not near 665 nm
+                           
+                           
+                              W
+                              negative light value; set to zero
+                           
+                           
+                              X
+                              Value below detection limit (non-SLOH data)
+                           
+                        
+                     
+                  
+               
+            
+            
+               flago2sat
+               data flag for alk
+               data flag for alkalinity
+               string
+               
+                  
+                     
+                        
+                           
+                              K
+                              Data suspect
+                           
+                           
+                              NAL
+                              Sample retested; Data point and blind value differ by more that 15%
+                           
+                        
+                     
+                  
+               
+            
+            
+               flagdeck
+               data flag for dic
+               data flag for dissolved inorganic carbon
+               string
+               
+                  
+                     
+                        
+                           
+                              E
+                              Average of duplicate analyses
+                           
+                           
+                              F
+                              Duplicate analyses in error
+                           
+                           
+                              G
+                              Analysed late
+                           
+                           
+                              H
+                              Outside of standard range
+                           
+                           
+                              I
+                              Outside of data entry constraints
+                           
+                           
+                              J
+                              Non standard routine followed
+                           
+                           
+                              K
+                              Data suspect
+                           
+                           
+                              L
+                              Data point and blind value differ by more than 15%
+                           
+                           
+                              M
+                              More than t
+                           
+                           
+                              N
+                              Sample retested
+                           
+                           
+                              O
+                              Value suspect but total pigment(CHL + PHAEO) value accurate
+                           
+                           
+                              P
+                              TPM uncorrected for humidity change between filter weighing
+                           
+                           
+                              Q
+                              Quality control comments on SLOH lab sheet
+                           
+                           
+                              R
+                              Value between LOD and LOQ
+                           
+                           
+                              S
+                              Value below detection limit; set to zero
+                           
+                           
+                              T
+                              Sample contaminated; data not reported
+                           
+                           
+                              U
+                              Equipment malfunction produced bad value; value set to missing;
+                           
+                           
+                              V
+                              Could not be computed; set to missing
+                           
+                           
+                              W
+                              negative light value; set to zero
+                           
+                           
+                              X
+                              Value below detection limit (non-SLOH data)
+                           
+                        
+                     
+                  
+               
+            
+            
+               flaglight
+               data flag for tic
+               data flag for total inorganic carbon
+               string
+               
+                  
+                     
+                        
+                           
+                              E
+                              Average of duplicate analyses
+                           
+                           
+                              F
+                              Duplicate analyses in error
+                           
+                           
+                              G
+                              Analysed late
+                           
+                           
+                              H
+                              Outside of standard range
+                           
+                           
+                              I
+                              Outside of data entry constraints
+                           
+                           
+                              J
+                              Non standard routine followed
+                           
+                           
+                              K
+                              Data suspect
+                           
+                           
+                              L
+                              Data point and blind value differ by more than 15%
+                           
+                           
+                              M
+                              More than t
+                           
+                           
+                              N
+                              Sample retested
+                           
+                           
+                              O
+                              Value suspect but total pigment(CHL + PHAEO) value accurate
+                           
+                           
+                              P
+                              TPM uncorrected for humidity change between filter weighing
+                           
+                           
+                              Q
+                              Quality control comments on SLOH lab sheet
+                           
+                           
+                              R
+                              Value between LOD and LOQ
+                           
+                           
+                              S
+                              Value below detection limit; set to zero
+                           
+                           
+                              T
+                              Sample contaminated; data not reported
+                           
+                           
+                              U
+                              Equipment malfunction produced bad value; value set to missing;
+                           
+                           
+                              V
+                              Could not be computed; set to missing
+                           
+                           
+                              W
+                              negative light value; set to zero
+                           
+                           
+                              X
+                              Value below detection limit (non-SLOH data)
+                           
+                        
+                     
+                  
+               
+            
+            
+               flagfrlight
+               data flag for doc
+               data flag for dissolved organic carbon
+               string
+               
+                  
+                     
+                        
+                           
+                              E
+                              Average of duplicate analyses
+                           
+                           
+                              F
+                              Duplicate analyses in error
+                           
+                           
+                              G
+                              Analysed late
+                           
+                           
+                              H
+                              Outside of standard range
+                           
+                           
+                              I
+                              Outside of data entry constraints
+                           
+                           
+                              J
+                              Non standard routine followed
+                           
+                           
+                              K
+                              Data suspect
+                           
+                           
+                              L
+                              Data point and blind value differ by more than 15%
+                           
+                           
+                              M
+                              More than t
+                           
+                           
+                              N
+                              Sample retested
+                           
+                           
+                              O
+                              Value suspect but total pigment(CHL + PHAEO) value accurate
+                           
+                           
+                              P
+                              TPM uncorrected for humidity change between filter weighing
+                           
+                           
+                              Q
+                              Quality control comments on SLOH lab sheet
+                           
+                           
+                              R
+                              Value between LOD and LOQ
+                           
+                           
+                              S
+                              Value below detection limit; set to zero
+                           
+                           
+                              T
+                              Sample contaminated; data not reported
+                           
+                           
+                              U
+                              Equipment malfunction produced bad value; value set to missing;
+                           
+                           
+                              V
+                              Could not be computed; set to missing
+                           
+                           
+                              W
+                              negative light value; set to zero
+                           
+                           
+                              X
+                              Value below detection limit (non-SLOH data)
+                           
+                        
+                     
+                  
+               
+            
+         
+         no
+         133911
+      
+   
+   
+      
+         
+      
+   
+   
+      
+         
+      
+   
+   
+      
+         
+      
+   

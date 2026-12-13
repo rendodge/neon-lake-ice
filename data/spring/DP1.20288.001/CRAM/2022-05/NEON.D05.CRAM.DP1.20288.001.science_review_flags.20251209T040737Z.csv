@@ -1,0 +1,2 @@
+srfID,startDateTime,endDateTime,domainID,siteID,dpID,fieldName,horizontalPosition,verticalPosition,srfValue,srfValueJustification,createDateTime,lastUpdateDateTime
+56601,2022-05-03T12:00:00Z,2022-07-14T00:00:00Z,D05,CRAM,DP1.20288.001,turbidityFinalQFSciRvw,103,100,1,"Probe was reading negative due to bad calibration",2022-08-30T17:17:53Z,2022-08-30T17:17:53Z

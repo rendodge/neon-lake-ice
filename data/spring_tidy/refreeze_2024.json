@@ -1,0 +1,128 @@
+{
+ "LIRO": {
+  "cooling_16_to_21_march_by_depth_C": {
+   "1.5": 1.66,
+   "2.0": 1.61,
+   "2.5": 1.6,
+   "3.0": 1.58,
+   "3.5": 1.53,
+   "4.5": 1.46,
+   "5.5": 1.37,
+   "6.5": 1.27,
+   "7.5": 1.15,
+   "8.5": 0.12
+  },
+  "upper_water_C": {
+   "before": 4.57,
+   "open": 4.32,
+   "refrozen": 4.33
+  },
+  "coldest_day_upper_C": 3.41,
+  "light_median_umol": {
+   "170.100": {
+    "before": 2.7,
+    "open": 50.0,
+    "refrozen": 3.3
+   },
+   "180.100": {
+    "before": 59.0,
+    "open": 61.6,
+    "refrozen": 29.0
+   }
+  },
+  "light_pct_of_above": {
+   "170.100": {
+    "before": 3.2,
+    "open": 48.8,
+    "refrozen": 6.7
+   },
+   "180.100": {
+    "before": 69.7,
+    "open": 60.1,
+    "refrozen": 48.7
+   }
+  },
+  "light_above_umol": {
+   "before": 82.7,
+   "open": 93.8,
+   "refrozen": 53.3
+  }
+ },
+ "CRAM": {
+  "cooling_16_to_21_march_by_depth_C": {
+   "2.4": 1.62,
+   "3.8": 1.39,
+   "4.8": 1.24,
+   "8.8": 0.43,
+   "10.8": 0.33,
+   "12.8": 0.35,
+   "14.8": 0.38
+  },
+  "upper_water_C": {
+   "before": 4.28,
+   "open": 3.9,
+   "refrozen": 3.55
+  },
+  "coldest_day_upper_C": 2.82,
+  "light_median_umol": {
+   "170.100": {
+    "before": 64.4,
+    "open": 79.1,
+    "refrozen": 15.4
+   },
+   "180.100": {
+    "before": 33.7,
+    "open": 41.9,
+    "refrozen": 13.0
+   }
+  },
+  "light_pct_of_above": {
+   "170.100": {
+    "before": 35.1,
+    "open": 53.6,
+    "refrozen": 19.7
+   },
+   "180.100": {
+    "before": 17.7,
+    "open": 30.7,
+    "refrozen": 16.5
+   }
+  },
+  "light_above_umol": {
+   "before": 189.8,
+   "open": 151.0,
+   "refrozen": 78.2
+  }
+ },
+ "oxygen_values_removed_over_20_mgL": 5,
+ "deep_oxygen_5_to_22_days_after_ice_off": {
+  "CRAM": {
+   "2017": 7.6,
+   "2018": 0.1,
+   "2023": 2.3,
+   "2024": 7.9,
+   "2025": 6.2,
+   "2026": 1.0
+  },
+  "LIRO": {
+   "2017": 3.5,
+   "2018": 0.4,
+   "2019": 1.0,
+   "2021": 4.1,
+   "2022": 4.2,
+   "2023": 6.5,
+   "2024": 8.6,
+   "2025": 8.2,
+   "2026": 0.9
+  }
+ },
+ "crampton_buoy_chlorophyll_ugL": {
+  "1-5 April, iced": 14.3,
+  "20-30 April, open": 6.1,
+  "share_flagged_1-5_April": 0.66
+ },
+ "buoy_in_water_from": {
+  "LIRO": "2024-03-14T00:00:00Z",
+  "CRAM": "2024-03-21T00:00:00Z"
+ }
+}

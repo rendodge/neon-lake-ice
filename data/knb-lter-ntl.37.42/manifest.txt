@@ -1,0 +1,5 @@
+Manifest file for knb-lter-ntl.37.42.zip created on Sun Dec 13 00:06:10 UTC 2026
+ntl37_v15.csv (3035820 bytes)
+knb-lter-ntl.37.42.xml (30724 bytes)
+knb-lter-ntl.37.42.txt (15677 bytes)
+knb-lter-ntl.37.42.report.xml (32288 bytes)

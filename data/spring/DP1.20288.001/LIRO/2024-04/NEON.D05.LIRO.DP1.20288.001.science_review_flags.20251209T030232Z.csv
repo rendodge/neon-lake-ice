@@ -1,0 +1,11 @@
+srfID,startDateTime,endDateTime,domainID,siteID,dpID,fieldName,horizontalPosition,verticalPosition,srfValue,srfValueJustification,createDateTime,lastUpdateDateTime
+96101,2024-04-05T08:52:00Z,2024-04-08T21:00:00Z,D05,LIRO,DP1.20288.001,sensorDepthFinalQFSciRvw,103,100,1,"Profiler winch broke, sonde stuck in sediment at bottom of lake.",2024-04-10T14:17:48Z,2024-04-10T14:17:48Z
+96102,2024-04-05T08:52:00Z,2024-04-08T21:00:00Z,D05,LIRO,DP1.20288.001,dissolvedOxygenFinalQFSciRvw,103,100,1,"Profiler winch broke, sonde stuck in sediment at bottom of lake.",2024-04-10T14:17:48Z,2024-04-10T14:17:48Z
+96121,2024-04-05T08:52:00Z,2024-04-08T21:00:00Z,D05,LIRO,DP1.20288.001,specificCondFinalQFSciRvw,103,100,1,"Profiler winch broke, sonde stuck in sediment at bottom of lake.",2024-04-10T14:17:48Z,2024-04-10T14:17:48Z
+96141,2024-04-05T08:52:00Z,2024-04-08T21:00:00Z,D05,LIRO,DP1.20288.001,pHFinalQFSciRvw,103,100,1,"Profiler winch broke, sonde stuck in sediment at bottom of lake.",2024-04-10T14:17:48Z,2024-04-10T14:17:48Z
+96142,2024-04-05T08:52:00Z,2024-04-08T21:00:00Z,D05,LIRO,DP1.20288.001,chlorophyllFinalQFSciRvw,103,100,1,"Profiler winch broke, sonde stuck in sediment at bottom of lake.",2024-04-10T14:17:48Z,2024-04-10T14:17:48Z
+96143,2024-04-05T08:52:00Z,2024-04-08T21:00:00Z,D05,LIRO,DP1.20288.001,seaLevelDOSatFinalQFSciRvw,103,100,1,"Profiler winch broke, sonde stuck in sediment at bottom of lake.",2024-04-10T14:17:48Z,2024-04-10T14:17:48Z
+96144,2024-04-05T08:52:00Z,2024-04-08T21:00:00Z,D05,LIRO,DP1.20288.001,localDOSatFinalQFSciRvw,103,100,1,"Profiler winch broke, sonde stuck in sediment at bottom of lake.",2024-04-10T14:17:48Z,2024-04-10T14:17:48Z
+96161,2024-04-05T08:52:00Z,2024-04-08T21:00:00Z,D05,LIRO,DP1.20288.001,turbidityFinalQFSciRvw,103,100,1,"Profiler winch broke, sonde stuck in sediment at bottom of lake.",2024-04-10T14:17:48Z,2024-04-10T14:17:48Z
+96181,2024-04-05T08:52:00Z,2024-04-08T21:00:00Z,D05,LIRO,DP1.20288.001,chlaRelFluoroFinalQFSciRvw,103,100,1,"Profiler winch broke, sonde stuck in sediment at bottom of lake.",2024-04-10T14:17:49Z,2024-04-10T14:17:49Z
+96201,2024-04-05T08:52:00Z,2024-04-08T21:00:00Z,D05,LIRO,DP1.20288.001,fDOMFinalQFSciRvw,103,100,1,"Profiler winch broke, sonde stuck in sediment at bottom of lake.",2024-04-10T14:18:27Z,2024-04-10T14:18:27Z

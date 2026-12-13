@@ -1,0 +1,4 @@
+uid,startDate,endDate,domainID,siteID,namedLocation,maintenanceScheduled,maintenanceInterval,buoyInspected,buoySondeCleaned,buoySondeCalibrated,s1StreamInspected,s1StreamSondeCalibrated,s1StreamSondeCleaned,s2StreamInspected,s2StreamSondeCleaned,s2StreamSondeCalibrated
+"c12fda04-b680-49ff-b1ad-c402e3dce3ad","2022-05-17T17:31Z","2022-05-17T17:31Z","D05","CRAM","CRAM","Scheduled","Annual","Y",,,,,,,,
+"63f3cce0-16f3-4284-9817-01fad497f9de","2022-05-18T18:46Z","2022-05-18T18:46Z","D05","CRAM","CRAM","Scheduled","Annual","N",,,,,,,,
+"b98f31ee-3d2c-4504-a641-d676a6b612ea","2022-05-19T14:19Z","2022-05-19T14:19Z","D05","CRAM","CRAM","Scheduled","Annual","N",,,,,,,,

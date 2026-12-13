@@ -1,0 +1,5 @@
+Manifest file for knb-lter-ntl.76.4.zip created on Sat Dec 12 17:42:05 UTC 2026
+mosnap.csv (336800235 bytes)
+knb-lter-ntl.76.4.xml (33764 bytes)
+knb-lter-ntl.76.4.txt (17813 bytes)
+knb-lter-ntl.76.4.report.xml (32487 bytes)
